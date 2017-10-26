@@ -1,4 +1,24 @@
 
-pi<Noun-Verb> for the namespace.
+piNounVerb for the namespace.
+
+The recipe is currently a structure, and may become a class. 
+
+Current functions are
+
+%    piRecipe(fname, ...)
+%
+% This function parses the scene pbrt file and returns critical
+% rendering information in the "recipe". This struct contains all the
+% essential information on how to render the given scene. We can
+% modify the recipe programmatically to generate multiple renderings. 
+%
+%     piWrite(outputFileName)
+%
+% The function piWrite uses the recipe to write out a PBRT file that
+% can be used to implement the specifics of the recipe.  The function
+% piRender uses the PBRT scene file and the recipe to execute the PBRT
+% docker image and produce the rendered output (in an ISET scene or oi
+% format).
+
 
 
