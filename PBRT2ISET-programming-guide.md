@@ -1,6 +1,9 @@
 
 piNounVerb for the namespace.
 
+PBRT is left handed. 
+Z is up.
+
 The recipe is currently a structure, and may become a class. 
 
 Current functions are
@@ -12,7 +15,7 @@ Current functions are
 % essential information on how to render the given scene. We can
 % modify the recipe programmatically to generate multiple renderings. 
 %
-%     piWrite(outputFileName)
+%     piWrite(recipe,outputFileName,'overwrite',true/false)
 %
 % The function piWrite uses the recipe to write out a PBRT file that
 % can be used to implement the specifics of the recipe.  The function
