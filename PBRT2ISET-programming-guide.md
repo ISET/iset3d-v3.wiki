@@ -6,6 +6,7 @@ PBRT is left handed. Z is up.
 The recipe is currently a structure, and may become a class. 
 
 TODO - When a file has an 'Include' in it, we need to copy the reference over to the location of the render.
+       Get the specification for the format in the .pbrt files that Trisha needs.  I think it is mainly a blank line after each block and four spaces before the parameter/value lists.
 
 Current functions include
 
