@@ -1,12 +1,16 @@
 
 piNounVerb for the namespace.
 
-PBRT is left handed. 
-Z is up.
+PBRT is left handed. Z is up.
 
 The recipe is currently a structure, and may become a class. 
 
-Current functions are
+Current functions include
+
+piLensGet() ...
+
+piDockerConfig
+
 ```
 %    thisRecipe = piRead(fname, ...)
 %
