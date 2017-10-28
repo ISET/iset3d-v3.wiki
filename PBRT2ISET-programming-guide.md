@@ -5,6 +5,8 @@ PBRT is left handed. Z is up.
 
 The recipe is currently a structure, and may become a class. 
 
+TODO - When a file has an 'Include' in it, we need to copy the reference over to the location of the render.
+
 Current functions include
 
 piLensGet() ...
