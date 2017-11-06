@@ -61,9 +61,11 @@ vcAddObject(scene); sceneWindow; sceneSet(scene,'gamma',0.5);
 
 ### Relationship to RenderToolbox4
 
-The difference between these functions and the RenderToolbox4 functions concern the starting point.  The RTB methods start with OBJ and MTL files, import them using the mexximp tools, modify them using the utilities there, sweep out across parameters to create Conditions files and Mapping files, and finally write out the mexximp representation into a sequence of PBRT specific renderings.  That is a much more complicated and elaborate task.
+The RenderToolbox4 has much more generality, starting with its ability to use OBJ and MTL files.  These can be imported using the mexximp tools, and the parameters modified and through a range of values to create Conditions files and Mapping files.  These are written out to produce a sequence of PBRT or Mitsuba renderings.  That process is much more complicated and requires deeper understanding than this pbrt2ISET toolbox.
 
-The routines here are simpler because we begin with PBRT-V2 files, and we don't concern ourselves with the Conditions and Mappings just yet.  We will loop in the future, but not now.
+The simplifications are that we (a) begin with PBRT-V2 scene files, and (b) don't concern ourselves with the Conditions and Mappings, and (c) only use PBRT. 
+
+We do plan to use RenderToolbox4 to produce PBRT example data sets that can be used here.
 
 ### PBRT V3
 
@@ -71,7 +73,7 @@ We plan to move to PBRT V3, but this will take a couple of months.
 
 ### Cloud computing
 
-Along with this repository, we are going to start one that helps us do this processing in Alibaba-Cloud and Google-Cloud. That work is underway, separately, and will be pulled out of the RenderToolbox4 repository.
+We are creating tools to do this processing in Alibaba-Cloud and Google-Cloud. That work is underway in the cloud branch of the RenderToolbox4 repository.  It will be extracted from there into a separate repository.
 
 
 
