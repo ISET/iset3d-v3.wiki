@@ -1,7 +1,7 @@
 
 The **pbrt2ISET** repository is renders PBRT files into ISET scenes and optical images. The code is simpler than RenderToolbox4. Having a simple subset of the processing stream seemed important to us for some experiments and processing experiments.  
 
-The functions in pbrt2ISET read the PBRT scene file, parsing its contents into an object that defines the critical elements of the PBRT scene file (piRead()).  This function returns an object we call a 'recipe'. The user can set the recipe object properties to adjust how the scene will be rendered. The data are written (piWrite) to a directory, and the pbrt-v2-spectral docker image is invoked (piRender()).
+The functions in **pbrt2ISET** read the PBRT scene file, parsing its contents into an object that defines the critical elements of the PBRT scene file (**piRead**).  This function returns an object we call a 'recipe'. The user can set the recipe object properties to adjust how the scene will be rendered. The data are written (**piWrite**) to a directory, and the pbrt-v2-spectral docker image is invoked (**piRender**).
 
 Three scripts illustrate the process
 
