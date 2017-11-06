@@ -5,9 +5,9 @@ The functions in pbrt2ISET read the PBRT scene file, parsing its contents into a
 
 Three scripts illustrate the process
 
-    s_piReadRender shows how to render using pinhole optics and generate an ISET scene
-    s_piReadRenderLens shows how to add a lens file to generate an ISET optical image, and 
-    s_piReadRenderLF shows how to add a microlens array to generate an optical image that can be used to simulate a light field camera.
+    s_piReadRender - renders using pinhole optics and generate an ISET scene
+    s_piReadRenderLens - adds a lens file and focuses, generating an ISET optical image
+    s_piReadRenderLF - add a microlens array generating an optical image for a light field camera.
 
 ### Conceptual overview
 
@@ -56,6 +56,8 @@ scene = piRender(oname);
 % Show it in ISET
 vcAddObject(scene); sceneWindow; sceneSet(scene,'gamma',0.5);  
 ```
+
+## Notes
 
 ### Relationship to RenderToolbox4
 
