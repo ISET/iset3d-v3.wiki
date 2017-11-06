@@ -1,17 +1,61 @@
 
-The utilities in the pbrt2ISET repository are designed to render ISET data (scenes and oi) from PBRT files.  This is a simpler task than the tasks managed by RenderToolbox4.  We thought it was worthwhile to separate out this task.
+The **pbrt2ISET** repository is renders PBRT files into ISET scenes and optical images. The code is simpler than RenderToolbox4. Having a simple subset of the processing stream seemed important to us for some experiments and processing experiments.  
 
-The premise is that we have a PBRT scene file that has some initial general blocks, a WorldBegin/WorldEnd block.  The piRead() function comprises a set of utilities that read the blocks in that file and make it possible to adjust parameters from within a Matlab script.  Among the features are incorporating a lens file, setting up the light field camera with multiple microlenses or pinholes, or setting up a pinhole camera.
+The functions in pbrt2ISET read the PBRT scene file, parsing its contents into an object that defines the critical elements of the PBRT scene file (piRead()).  This function returns an object we call a 'recipe'. The user can set the recipe object properties to adjust how the scene will be rendered. The data are then saved out and the pbrt-v2-spectral docker image is invoked.
+
+Three scripts illustrate the process
+
+    s_piReadRender shows how to render using pinhole optics and generate an ISET scene
+    s_piReadRenderLens shows how to add a lens file to generate an ISET optical image, and 
+    s_piReadRenderLF shows how to add a microlens array to generate an optical image that can be used to simulate a light field camera.
 
 ### Conceptual overview
 
-Then piWrite() function creates the small collection of files that reflect the edits (and brings in the lens file).  Some work remains to complete this in sufficient generality.  In particular, there can be problems with integrating all of the directories (the 'Include' files needed for textures, brdfs, geometry).
+The basic processing begins by initializing the Docker and ISET systems
 
-The function piDockerConfig and piRender() configures and invokes the pbrt-v2-spectral docker command. The docker run command in piRender is invoked (system(cmd)). Thus, you must have docker installed on your computer.
+```
+%% Set up ISET and Docker
+ieInit;
+if ~piDockerExists, piDockerConfig; end
+```
 
-The rendered data are gathered up and placed in an ISET structure that can be used for simulating different sensor models.
+We expect that the PBRT scene and its related files are curated into a directory three has a main scene file (<fname>.pbrt) and several directories (geometry, brdfs, textures, spds). These directories contain necessary auxiliary data for the PBRT rendering. Some simple examples are contained in the directory data/teapot-area and data/bunny.  We read the scene file and parse it into a recipe, called thisR in the snippet below
 
-Some small examples will be in included here, and more extensive examples in rtbScenes.
+```
+%% Specify the pbrt scene file and its dependencies
+fname = fullfile(piRootPath,'data','teapot-area','teapot-area-light.pbrt');
+if ~exist(fname,'file'), error('File not found'); end
+thisR = piRead(fname);
+```
+
+The recipe parameters can be set in various ways, explained elsewhere.
+
+Then the recipe and the piWrite() function are used to copy the data into a directory that will be mounted by the Docker image.  If the recipe includes a lens, the return is an optical image (see s_piReadRenderLens.m).  If a pinhole camera is used, as in this case the return is an ISET scene.
+
+```
+%% Set up Docker 
+
+% Docker will mount the volume specified by the working directory
+workingDirectory = fullfile(piRootPath,'local');
+
+% We copy the pbrt scene directory to the working directory
+[p,n,e] = fileparts(fname); 
+copyfile(p,workingDirectory);
+
+% Now write out the edited pbrt scene file, based on thisR, to the working
+% directory.
+oname = fullfile(workingDirectory,[n,e]);
+piWrite(thisR, oname, 'overwrite', true);
+```
+
+The data are rendered using the docker image for pbrt-v2-spectra. 
+```
+%% Render with the Docker container
+scene = piRender(oname);
+
+% Show it in ISET
+vcAddObject(scene); sceneWindow; sceneSet(scene,'gamma',0.5);  
+```
 
 ### Relationship to RenderToolbox4
 
