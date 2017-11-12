@@ -1,17 +1,11 @@
 
-The **pbrt2ISET** repository is renders PBRT files into ISET scenes and optical images. The code is simpler than RenderToolbox4. Having a simple subset of the processing stream seemed important to us for some experiments and processing experiments.  
+The **pbrt2ISET** repository is renders PBRT files into ISET scenes and optical images. The goal here is to create a simpler subset of RenderToolbox4 to speed up our processing experiments.  
 
 The functions in **pbrt2ISET** read the PBRT scene file, parsing its contents into an object that defines the critical elements of the PBRT scene file (**piRead**).  This function returns an object we call a 'recipe'. The user can set the recipe object properties to adjust how the scene will be rendered. The data are written (**piWrite**) to a directory, and the pbrt-v2-spectral docker image is invoked (**piRender**).
 
-Three scripts illustrate the process
-
-    s_piReadRender - renders using pinhole optics and generate an ISET scene
-    s_piReadRenderLens - adds a lens file and focuses, generating an ISET optical image
-    s_piReadRenderLF - add a microlens array generating an optical image for a light field camera.
-
 ### Conceptual overview
 
-The basic processing begins by initializing the Docker and ISET systems
+The basic processing begins by initializing the Docker and ISET systems.  This only needs to be run once for any Matlab session.
 
 ```
 %% Set up ISET and Docker
@@ -19,43 +13,29 @@ ieInit;
 if ~piDockerExists, piDockerConfig; end
 ```
 
-We expect that the PBRT scene and its related files are curated into a directory three has a main scene file (<fname>.pbrt) and several directories (geometry, brdfs, textures, spds). These directories contain necessary auxiliary data for the PBRT rendering. Some simple examples are contained in the directory data/teapot-area and data/bunny.  We read the scene file and parse it into a recipe, called thisR in the snippet below
+We expect that the PBRT scene and its related files are curated into a directory three has a main scene file (<fname>.pbrt) and several directories (geometry, brdfs, textures, spds). These directories contain necessary auxiliary data for the PBRT rendering. Some simple examples are contained in the directory data, such as in the directory teapot-area.  
 
-```
-%% Specify the pbrt scene file and its dependencies
-fname = fullfile(piRootPath,'data','teapot-area','teapot-area-light.pbrt');
-if ~exist(fname,'file'), error('File not found'); end
-thisR = piRead(fname);
-```
+Then, we read the PBRT scene and return a rendering recipe, thisR. 
 
-The recipe parameters can be set in various ways, explained elsewhere.
+    thisR = piRead(pbrtSceneInput) 
 
-Then the recipe and the piWrite() function are used to copy the data into a directory that will be mounted by the Docker image.  If the recipe includes a lens, the return is an optical image (see s_piReadRenderLens.m).  If a pinhole camera is used, as in this case the return is an ISET scene.
+The piRead function analyzes the contents of the pbrt scene file and creates a rendering recipe. Only the contents outside of the World block are analyzed.
 
-```
-%% Set up Docker 
+Next, we edit the rendering recipe parameters.
 
-% Docker will mount the volume specified by the working directory
-workingDirectory = fullfile(piRootPath,'local');
+     thisR.set(parameter,value) 
 
-% We copy the pbrt scene directory to the working directory
-[p,n,e] = fileparts(fname); 
-copyfile(p,workingDirectory);
+The output location where the modified file will be saved for running the docker container should always be set here.
 
-% Now write out the edited pbrt scene file, based on thisR, to the working
-% directory.
-oname = fullfile(workingDirectory,[n,e]);
-piWrite(thisR, oname, 'overwrite', true);
-```
+Next, use 
 
-The data are rendered using the docker image for pbrt-v2-spectra. 
-```
-%% Render with the Docker container
-scene = piRender(oname);
+    piWrite(thisR)
 
-% Show it in ISET
-vcAddObject(scene); sceneWindow; sceneSet(scene,'gamma',0.5);  
-```
+to save out an edited version of the file. In addition to editing the scene PBRT file, piWrite copies the auxiliary information in the pbrt scene directory to the working directory that will be mounted by the docker image. It also copies the lens file, if needed.  Our lens files are stored in data/lens directory.
+    
+Finally, invoke the docker image to render the image and return an ISET structure. If the optics are pinhole, then a scene structure will be returned;  if the optics are lens or light field, then an optical image will be returned.
+
+    ieObject = piRender(thisR)
 
 ## Notes
 
