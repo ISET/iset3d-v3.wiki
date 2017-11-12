@@ -1,6 +1,10 @@
 The pbrt2ISET scripts have a common architecture described in the HOME page.
 
+Three scripts illustrate the process
 
+    s_piReadRender - renders using pinhole optics and generate an ISET scene
+    s_piReadRenderLens - adds a lens file and focuses, generating an ISET optical image
+    s_piReadRenderLF - add a microlens array generating an optical image for a light field camera.
 
 Read the PBRT scene, which is represented as a pbrt file in a directory that contains all of its dependencies (textures, brdfs, geometry, spds). 
 
