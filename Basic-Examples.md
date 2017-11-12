@@ -6,13 +6,13 @@ Three example scripts that follow the same basic format are illustrated below. T
 
 We are starting to place PBRT scenes on a Cloud site that can be accessed using piFetchPBRT.  That example is explained in the next page.
 
-## Pinhole example - teapot-area
+### Pinhole example
 
-## Lens example
+### Lens example
 
-## Light field example
+### Light field example
 
-## Pinhole example - sanmiguel
+
 
 
 
