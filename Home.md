@@ -1,17 +1,15 @@
 
-The **pbrt2ISET** repository is renders PBRT files into ISET scenes and optical images. The code is simpler than RenderToolbox4. Having a simple subset of the processing stream seemed important to us for some experiments and processing experiments.  
+We use the **pbrt2ISET** repository to render PBRT files into ISET scenes and optical images. 
 
-The functions in **pbrt2ISET** read the PBRT scene file, parsing its contents into an object that defines the critical elements of the PBRT scene file (**piRead**).  This function returns an object we call a 'recipe'. The user can set the recipe object properties to adjust how the scene will be rendered. The data are written (**piWrite**) to a directory, and the pbrt-v2-spectral docker image is invoked (**piRender**).
+The functions in **pbrt2ISET** read a PBRT scene file, parse its contents into a 'recipe' object that defines the critical elements of the PBRT scene file (**piRead**).  The user adjusts the recipe properties to set how the rendering. The adjusted scene pbrt file is saved to a directory (**piWrite**) that the pbrt-v2-spectral docker image mounts to render the scene (**piRender**).
 
-Three scripts illustrate the process
+The paragraphs below are a conceptual overview.  More detailed examples are in the [Local data examples](Local-data-examples) page.
 
-    s_piReadRender - renders using pinhole optics and generate an ISET scene
-    s_piReadRenderLens - adds a lens file and focuses, generating an ISET optical image
-    s_piReadRenderLF - add a microlens array generating an optical image for a light field camera.
+## Overview
 
-### Conceptual overview
+### Initializing the compute environment
 
-The basic processing begins by initializing the Docker and ISET systems
+The basic processing begins by initializing the Docker and ISET systems.  This only needs to be run once for any Matlab session.
 
 ```
 %% Set up ISET and Docker
@@ -19,59 +17,38 @@ ieInit;
 if ~piDockerExists, piDockerConfig; end
 ```
 
-We expect that the PBRT scene and its related files are curated into a directory three has a main scene file (<fname>.pbrt) and several directories (geometry, brdfs, textures, spds). These directories contain necessary auxiliary data for the PBRT rendering. Some simple examples are contained in the directory data/teapot-area and data/bunny.  We read the scene file and parse it into a recipe, called thisR in the snippet below
+### The PBRT scene file and data
 
-```
-%% Specify the pbrt scene file and its dependencies
-fname = fullfile(piRootPath,'data','teapot-area','teapot-area-light.pbrt');
-if ~exist(fname,'file'), error('File not found'); end
-thisR = piRead(fname);
-```
+We expect that the PBRT scene and its related files are curated into a directory three has a main scene file (<fname>.pbrt).  Typically this file include auxiliary files stored in local sub-directories (geometry, brdfs, textures, spds). Some simple examples are contained in the directory data, such as in the directory teapot-area, and a relatively complex example of the sanmiguel scene is available on the [Cloud data examples](Cloud-data-examples).
 
-The recipe parameters can be set in various ways, explained elsewhere.
+### Reading the scene
 
-Then the recipe and the piWrite() function are used to copy the data into a directory that will be mounted by the Docker image.  If the recipe includes a lens, the return is an optical image (see s_piReadRenderLens.m).  If a pinhole camera is used, as in this case the return is an ISET scene.
+We read the PBRT scene and return a rendering recipe, thisR. 
 
-```
-%% Set up Docker 
+    thisR = piRead(pbrtSceneInput) 
 
-% Docker will mount the volume specified by the working directory
-workingDirectory = fullfile(piRootPath,'local');
+The piRead function analyzes the contents of the pbrt scene file and creates a rendering recipe. Only the contents outside of the World block are analyzed.
 
-% We copy the pbrt scene directory to the working directory
-[p,n,e] = fileparts(fname); 
-copyfile(p,workingDirectory);
+### Editing the scene properties
+Next, we edit the rendering recipe parameters.
 
-% Now write out the edited pbrt scene file, based on thisR, to the working
-% directory.
-oname = fullfile(workingDirectory,[n,e]);
-piWrite(thisR, oname, 'overwrite', true);
-```
+     thisR.set(parameter,value) 
 
-The data are rendered using the docker image for pbrt-v2-spectra. 
-```
-%% Render with the Docker container
-scene = piRender(oname);
+The output location where the modified file will be saved for running the docker container should always be set here.
 
-% Show it in ISET
-vcAddObject(scene); sceneWindow; sceneSet(scene,'gamma',0.5);  
-```
+### Saving the scene to the working directory
 
-## Notes
+Next, use 
 
-### Relationship to RenderToolbox4
+    piWrite(thisR)
 
-The difference between these functions and the RenderToolbox4 functions concern the starting point.  The RTB methods start with OBJ and MTL files, import them using the mexximp tools, modify them using the utilities there, sweep out across parameters to create Conditions files and Mapping files, and finally write out the mexximp representation into a sequence of PBRT specific renderings.  That is a much more complicated and elaborate task.
+to save out an edited version of the file. In addition to editing the scene PBRT file, piWrite copies the auxiliary information in the pbrt scene directory to the working directory that will be mounted by the docker image. It also copies the lens file, if needed.  Our lens files are stored in data/lens directory.
 
-The routines here are simpler because we begin with PBRT-V2 files, and we don't concern ourselves with the Conditions and Mappings just yet.  We will loop in the future, but not now.
+### Rendering the scene
+    
+Finally, invoke the docker image to render the image and return an ISET structure. If the optics are pinhole, then a scene structure will be returned;  if the optics are lens or light field, then an optical image will be returned.
 
-### PBRT V3
-
-We plan to move to PBRT V3, but this will take a couple of months.
-
-### Cloud computing
-
-Along with this repository, we are going to start one that helps us do this processing in Alibaba-Cloud and Google-Cloud. That work is underway, separately, and will be pulled out of the RenderToolbox4 repository.
+    ieObject = piRender(thisR)
 
 
 
