@@ -1,28 +1,18 @@
-The pbrt2ISET scripts have a common architecture described in the HOME page.
-
-Three scripts illustrate the process
+Three example scripts that follow the same basic format are illustrated below. These example differ in how the rendering recipe parameters.
 
     s_piReadRender - renders using pinhole optics and generate an ISET scene
     s_piReadRenderLens - adds a lens file and focuses, generating an ISET optical image
     s_piReadRenderLF - add a microlens array generating an optical image for a light field camera.
 
-Read the PBRT scene, which is represented as a pbrt file in a directory that contains all of its dependencies (textures, brdfs, geometry, spds). 
+We are starting to place PBRT scenes on a Cloud site that can be accessed using piFetchPBRT.  That example is explained in the next page.
 
-    thisR = piRead(pbrtSceneInput) 
+## Pinhole example - teapot-area
 
-The piRead function analyzes the pbrt scene file and creates a rendering recipe.  We often use the symbol thisR for the object that continas the recipe.
+## Lens example
 
-Edit the recipe parameters to your liking.  We use 
+## Light field example
 
-     thisR.set(parameter,value) 
+## Pinhole example - sanmiguel
 
-to adjust the recipe parameters, including the location where the modified file will be saved for running the docker container.
 
-Save out the information.  This function copies all of the information in the pbrt scene directory to the working directory where the docker image will run.  It also copies the lens file, if needed.  Lens files are stored in data/lens directory.
-    
-    piWrite(thisR)
-
-Finally, invoke the docker image to render.  If the optics are pinhole, then a scene will be returned.  If the optics are lens or light field, then an optical image will be returned.
-
-    ieObject = piRender(thisR)
 
