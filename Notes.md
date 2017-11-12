@@ -13,6 +13,3 @@ We do plan to use RenderToolbox4 to produce PBRT example data sets that can be u
 
 We plan to move to PBRT V3, but this will take a couple of months.
 
-### Cloud computing
-
-We are creating tools to do this processing in Alibaba-Cloud and Google-Cloud. That work is underway in the cloud branch of the RenderToolbox4 repository.  It will be extracted from there into a separate repository.
