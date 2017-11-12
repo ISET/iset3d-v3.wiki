@@ -17,20 +17,10 @@ We will illustrate this function with something more interesting than the white 
  vcAddObject(scene); sceneWindow;
 ```
 
-If you would like to try this, you can download the sanmiguel scene and run the script s_sanmiguel.m
+If you would like to try this, you can download the sanmiguel scene and run the script s_sanmiguel.m.  The base commands for doing this are:
 
 ```
-rdt = RdtClient('isetbio');               % Open the connection
- a = rdt.searchArtifacts('sanmiguel');     % Root name of the artifact
-
- % Where you put the file and how you set it up is your choice. 
- destinationFolder = fullfile(piRootPath,'local');
- rdt.readArtifact(a,'destinationFolder',destinationFolder);
- fnameZIP = fullfile(destinationFolder,'sanmiguel.zip'); 
- unzip(fnameZIP);
-
- %  Make the fname below consistent with what you did above.  Might be this.
- fname = fullfile(destinationFolder,'sanmiguel','sanmiguel.pbrt'); 
+aName = 'sanmiguel';
+[fnameZIP, artifact] = piFetchPBRT(aName);
 ```
 
-Sanmiguel example.  whiteScene example.  Anything else?
