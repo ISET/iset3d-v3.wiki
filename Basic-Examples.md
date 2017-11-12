@@ -1,4 +1,6 @@
-The pbrt2ISET scripts have a common architecture.
+The pbrt2ISET scripts have a common architecture described in the HOME page.
+
+
 
 Read the PBRT scene, which is represented as a pbrt file in a directory that contains all of its dependencies (textures, brdfs, geometry, spds). 
 
