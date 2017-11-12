@@ -1,16 +1,118 @@
-Three example scripts that follow the same basic format are illustrated below. These example differ in how the rendering recipe parameters.
+Three example scripts that follow the same basic format but change the rendering parameters are illustrated below. All of these use the relatively small teapot-area-light data that are kept in the pbrt2ISET repository.
 
     s_piReadRender - renders using pinhole optics and generate an ISET scene
     s_piReadRenderLens - adds a lens file and focuses, generating an ISET optical image
     s_piReadRenderLF - add a microlens array generating an optical image for a light field camera.
+    s_piReadRenderLLookAt - change the camera position for a pinhole camera.
 
-We are starting to place PBRT scenes on a Cloud site that can be accessed using piFetchPBRT.  That example is explained in the next page.
+We are starting to place PBRT scenes on a Cloud site that can be accessed using **piFetchPBRT**.  An example based on the relatively large sanmiguel scene is explained in the [Cloud data examples](Cloud-data-examples) page.
+
+## Examples
+
+All of the examples begin by initializing ISET and configuring the Docker environment.  Then, they read the scene PBRT file.
+
+```
+%% Set up ISET and Docker
+ieInit;
+if ~piDockerExists, piDockerConfig; end
+
+% Read the scene pbrt file
+% We organize the pbrt files with its includes (textures, brdfs, spds, geometry)
+% in a single directory.
+fname = fullfile(piRootPath,'data','teapot-area','teapot-area-light.pbrt');
+if ~exist(fname,'file'), error('File not found'); end
+
+% Read the main scene pbrt file.  Return it as a recipe
+thisR = piRead(fname);
+```
+
+At this point, the recipe is in thisR.  We may manipulate the parameters, write out the modified data into the docker working directory, and render.
 
 ### Pinhole example
 
+In this case, we use the defaults.  The camera model is the pinhole with a particular thisR.lookAt.  All we do is write out the information into a local directory that the docker container will mount, and then render.
+
+```
+% Write out the pbrt scene file, based on thisR.  The working directory is the directory where we
+% set up the outputFile.
+[p,n,e] = fileparts(fname); 
+thisR.set('outputFile',fullfile(piRootPath,'local',[n,e]));
+
+%% Recipe modifications would take place here
+% None needed for the pinhole case. 
+piWrite(thisR);
+
+%% Render with the Docker container
+scene = piRender(thisR);
+
+% Show it in ISET
+vcAddObject(scene); sceneWindow; sceneSet(scene,'gamma',0.5);   
+```
 ### Lens example
+To insert a lens, and thus return an optical image, we use this code.  You can also specify the lens file.  The default is a double gauss lens file with 12.5 mm focal length.
+```
+%% Modify the recipe, thisR, to adjust the rendering
+thisR.set('camera','realistic');
+thisR.set('aperture',2);  % The number of rays should go up with the aperture 
+thisR.set('film resolution',256);
+thisR.set('rays per pixel',128);
+```
+Notice the need to set up the camera distance so the lens can get a decent focus
+```
+% We need to move the camera far enough away so we get a decent view.
+objDist = thisR.get('object distance');
+thisR.set('object distance',3.5*objDist);
+thisR.set('autofocus',true);
+
+%% Set up Docker directory
+[p,n,e] = fileparts(fname); 
+thisR.set('outputFile',fullfile(piRootPath,'local',[n,e]));
+piWrite(thisR);
+
+%% Render the output file with the Docker container
+oi = piRender(thisR,'meanilluminance',10,'renderType','both');
+
+% Show it in ISET
+vcAddObject(oi); oiWindow; oiSet(oi,'gamma',0.5);   
+```
 
 ### Light field example
+To create a light field camera, we adjust the recipe this way.
+```
+%% Modify the recipe, thisR, to adjust the rendering
+
+thisR.set('camera','light field');
+thisR.set('n microlens',[128 128]);
+thisR.set('n subpixels',[7, 7]);
+thisR.set('microlens',1);   % Not sure about on or off
+thisR.set('aperture',50);
+thisR.set('rays per pixel',128);
+thisR.set('light field film resolution',true);
+
+% We need to move the camera far enough away so we get a decent focus.
+thisR.set('object distance',35);   % I guess about 10 mm away because the scene is tiny
+thisR.set('autofocus',true);
+```
+
+### Camera position and direction
+
+After reading the pbrt scene file, you can adjust the position of the camera or the direction that it is looking towards.  
+
+```
+%%  Make an image with a camera positioned adjacent to the original
+
+% This is the original
+lookAt = thisR.get('lookAt');
+
+% We reset
+thisR.set('from',lookAt.from + [1 0 0]);
+
+% Write and render and show
+piWrite(thisR);
+ieObject = piRender(thisR);
+vcAddObject(ieObject); sceneWindow; sceneSet(ieObject,'gamma',0.5);   
+```
+
 
 
 
