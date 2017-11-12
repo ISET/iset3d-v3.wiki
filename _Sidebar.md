@@ -1,4 +1,4 @@
 * [Introduction](Home)
-* [Local data examples](Basic-Examples)
-* [Cloud data examples](Cloud-Examples)
+* [Local data examples](Local-data-examples)
+* [Cloud data examples](Cloud-data-examples)
 * [Cloud computing](Cloud-computing)
