@@ -1,2 +1,3 @@
 * [Introduction](Home)
-* [Basic Examples](Basic-Examples)
+* [Basic examples](Basic-Examples)
+* [Cloud examples](Cloud-Examples)
