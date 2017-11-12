@@ -5,7 +5,9 @@ The functions in **pbrt2ISET** read a PBRT scene file, parse its contents into a
 
 The paragraphs below are a conceptual overview.  More detailed examples are in the [Local data examples](Local-data-examples) page.
 
-### Conceptual overview
+## Overview
+
+### Initializing the compute environment
 
 The basic processing begins by initializing the Docker and ISET systems.  This only needs to be run once for any Matlab session.
 
@@ -15,47 +17,38 @@ ieInit;
 if ~piDockerExists, piDockerConfig; end
 ```
 
-We expect that the PBRT scene and its related files are curated into a directory three has a main scene file (<fname>.pbrt) and several directories (geometry, brdfs, textures, spds). These directories contain necessary auxiliary data for the PBRT rendering. Some simple examples are contained in the directory data, such as in the directory teapot-area.  
+### The PBRT scene file and data
 
-Then, we read the PBRT scene and return a rendering recipe, thisR. 
+We expect that the PBRT scene and its related files are curated into a directory three has a main scene file (<fname>.pbrt).  Typically this file include auxiliary files stored in local sub-directories (geometry, brdfs, textures, spds). Some simple examples are contained in the directory data, such as in the directory teapot-area, and a relatively complex example of the sanmiguel scene is available on the [Cloud data examples](Cloud-data-examples).
+
+### Reading the scene
+
+We read the PBRT scene and return a rendering recipe, thisR. 
 
     thisR = piRead(pbrtSceneInput) 
 
 The piRead function analyzes the contents of the pbrt scene file and creates a rendering recipe. Only the contents outside of the World block are analyzed.
 
+### Editing the scene properties
 Next, we edit the rendering recipe parameters.
 
      thisR.set(parameter,value) 
 
 The output location where the modified file will be saved for running the docker container should always be set here.
 
+### Saving the scene to the working directory
+
 Next, use 
 
     piWrite(thisR)
 
 to save out an edited version of the file. In addition to editing the scene PBRT file, piWrite copies the auxiliary information in the pbrt scene directory to the working directory that will be mounted by the docker image. It also copies the lens file, if needed.  Our lens files are stored in data/lens directory.
+
+### Rendering the scene
     
 Finally, invoke the docker image to render the image and return an ISET structure. If the optics are pinhole, then a scene structure will be returned;  if the optics are lens or light field, then an optical image will be returned.
 
     ieObject = piRender(thisR)
-
-## Notes
-
-### Relationship to RenderToolbox4
-
-The RenderToolbox4 has much more generality, starting with its ability to use OBJ and MTL files.  These can be imported using the mexximp tools, and the parameters modified and through a range of values to create Conditions files and Mapping files.  These are written out to produce a sequence of PBRT or Mitsuba renderings.  That process is much more complicated and requires deeper understanding than this pbrt2ISET toolbox.
-
-The simplifications are that we (a) begin with PBRT-V2 scene files, and (b) don't concern ourselves with the Conditions and Mappings, and (c) only use PBRT. 
-
-We do plan to use RenderToolbox4 to produce PBRT example data sets that can be used here.
-
-### PBRT V3
-
-We plan to move to PBRT V3, but this will take a couple of months.
-
-### Cloud computing
-
-We are creating tools to do this processing in Alibaba-Cloud and Google-Cloud. That work is underway in the cloud branch of the RenderToolbox4 repository.  It will be extracted from there into a separate repository.
 
 
 
