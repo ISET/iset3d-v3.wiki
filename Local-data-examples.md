@@ -49,7 +49,7 @@ scene = piRender(thisR);
 vcAddObject(scene); sceneWindow; sceneSet(scene,'gamma',0.5);   
 ```
 ### Lens example
-To insert a lens, and thus return an optical image, we use this code.  You can also specify the lens file.  The default is a double gauss lens file with 12.5 mm focal length.
+To insert a lens, and thus return an optical image, we specify a realistic camera with a lens.  The default lens is a double gauss lens file with 12.5 mm focal length, but other lenses are defined in data/lens.  This is how we modify the recipe to use a lens.
 ```
 %% Modify the recipe, thisR, to adjust the rendering
 thisR.set('camera','realistic');
@@ -57,13 +57,15 @@ thisR.set('aperture',2);  % The number of rays should go up with the aperture
 thisR.set('film resolution',256);
 thisR.set('rays per pixel',128);
 ```
-Notice the need to set up the camera distance so the lens can get a decent focus
+This is how we set up the camera distance so the lens can focus
 ```
 % We need to move the camera far enough away so we get a decent view.
 objDist = thisR.get('object distance');
 thisR.set('object distance',3.5*objDist);
 thisR.set('autofocus',true);
-
+```
+Then we run as usual
+```
 %% Set up Docker directory
 [p,n,e] = fileparts(fname); 
 thisR.set('outputFile',fullfile(piRootPath,'local',[n,e]));
@@ -80,7 +82,6 @@ vcAddObject(oi); oiWindow; oiSet(oi,'gamma',0.5);
 To create a light field camera, we adjust the recipe this way.
 ```
 %% Modify the recipe, thisR, to adjust the rendering
-
 thisR.set('camera','light field');
 thisR.set('n microlens',[128 128]);
 thisR.set('n subpixels',[7, 7]);
@@ -93,21 +94,19 @@ thisR.set('light field film resolution',true);
 thisR.set('object distance',35);   % I guess about 10 mm away because the scene is tiny
 thisR.set('autofocus',true);
 ```
+Then run as usual.
 
 ### Camera position and direction
-
-After reading the pbrt scene file, you can adjust the position of the camera or the direction that it is looking towards.  
-
+To adjust the position of the camera or the direction that it is looking towards, use this code  
 ```
 %%  Make an image with a camera positioned adjacent to the original
-
 % This is the original
 lookAt = thisR.get('lookAt');
 
-% We reset
+% We reset the camera position using the 'from' variable
 thisR.set('from',lookAt.from + [1 0 0]);
 
-% Write and render and show
+% Write and render and show as usual
 piWrite(thisR);
 ieObject = piRender(thisR);
 vcAddObject(ieObject); sceneWindow; sceneSet(ieObject,'gamma',0.5);   
