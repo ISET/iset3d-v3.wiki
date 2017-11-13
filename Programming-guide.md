@@ -1,3 +1,4 @@
+I will work on this during the week.  Much to be done.
 
 ## Syntax - general
 piNounVerb for the namespace.
