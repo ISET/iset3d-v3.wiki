@@ -1,26 +1,24 @@
 
+## Syntax - general
 piNounVerb for the namespace.
 
+## Coordinate frame notes
 PBRT is left handed. Z is up.
 
-The recipe is currently a structure, and may become a class. 
-
-Repository dependencies
+## Repository dependencies
 
 ## Notes about pbrt files
 
 Where they can be downloaded for V2
+
+The RemoteDataToolbox routines piFetchPBRT.
 
 ### Programming TODO 
 
 When a file has an 'Include' in it, we need to copy the reference over to the location of the render.
 Get the specification for the format in the .pbrt files that Trisha needs.  I think it is mainly a blank line after each block and four spaces before the parameter/value lists.
 
-### Convert the names of critical slots
-
-These should align with the names of the PBRT parameters.
-
-### Current functions that are important
+## Important functions
 
 piLensGet() ...
 
