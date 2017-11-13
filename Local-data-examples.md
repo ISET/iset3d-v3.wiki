@@ -1,9 +1,9 @@
 Three example scripts that follow the same basic format but change the rendering parameters are illustrated below. All of these use the relatively small teapot-area-light data that are kept in the pbrt2ISET repository.
 
-    s_piReadRender - renders using pinhole optics and generate an ISET scene
-    s_piReadRenderLens - adds a lens file and focuses, generating an ISET optical image
-    s_piReadRenderLF - a microlens array for dual pixel autofocus or a light field camera
-    s_piReadRenderLLookAt - change the camera position for a pinhole camera.
+    s_piReadRender - renders using a pinhole, generating an ISET scene
+    s_piReadRenderLens - renders with a lens and autofocus, generating an ISET optical image
+    s_piReadRenderLF - add a microlens array on the sensor for dual pixel autofocus or a light field camera
+    s_piReadRenderLLookAt - change the camera position and lookat direction
 
 We are starting to place PBRT scenes on a Cloud site that can be accessed using **piFetchPBRT**.  An example based on the relatively large sanmiguel scene is explained in the [Cloud data examples](Cloud-data-examples) page.
 
