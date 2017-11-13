@@ -2,7 +2,7 @@ Three example scripts that follow the same basic format but change the rendering
 
     s_piReadRender - renders using pinhole optics and generate an ISET scene
     s_piReadRenderLens - adds a lens file and focuses, generating an ISET optical image
-    s_piReadRenderLF - add a microlens array generating an optical image for a light field camera.
+    s_piReadRenderLF - a microlens array for dual pixel autofocus or a light field camera
     s_piReadRenderLLookAt - change the camera position for a pinhole camera.
 
 We are starting to place PBRT scenes on a Cloud site that can be accessed using **piFetchPBRT**.  An example based on the relatively large sanmiguel scene is explained in the [Cloud data examples](Cloud-data-examples) page.
