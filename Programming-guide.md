@@ -20,7 +20,7 @@ Get the specification for the format in the .pbrt files that Trisha needs.  I th
 
 ## Important functions
 
-piLensGet() ...
+    recipe.set and recipe.get
 
 ```
 %    thisRecipe = piRead(fname, ...)
@@ -30,7 +30,7 @@ piLensGet() ...
 % essential information on how to render the given scene. We can
 % modify the recipe programmatically to generate multiple renderings. 
 
-%     piWrite(recipe,outputFileName,'overwrite',true/false)
+%     piWrite(recipe,'overwritefile',true/false,'overwritedir',true/false)
 %
 % The function piWrite uses the recipe to write out a PBRT file that
 % can be used to implement the specifics of the recipe.  The function
@@ -49,9 +49,4 @@ piDockerConfig
 piRender - Runs the docker container
 
 ```
-## Critical Examples
-
-% s_piReadRender
-
-% We need a light field example that illustrates what is happening
 
