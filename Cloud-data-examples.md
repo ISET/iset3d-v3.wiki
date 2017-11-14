@@ -29,6 +29,7 @@ You can download the complex sanmiguel scene and run s_sanmiguel.m.
 [fnameZIP, artifact] = piFetchPBRT('sanmiguel');
 
 % Assumes the scene pbrt file is in piRootPath/data
+% And places the output in piRootPath/local
 s_sanmiguel;
 ```
 
