@@ -7,20 +7,32 @@ This week we will document how to find the files that are on the cloud (only abo
 We will illustrate this function with something more interesting than the white scene.
 
 ```
- aName = 'whiteScene';
- [fnameZIP, artifact] = piFetchPBRT(aName);
- [p,n,e] = fileparts(fnameZIP); 
- pbrtFile = fullfile(p,n,[n,'.pbrt']);
- thisR = piRead(pbrtFile);
- thisR.outputFile = pbrtFile;
- scene = piRender(thisR);
- vcAddObject(scene); sceneWindow;
-```
-
-If you would like to try this, you can download the sanmiguel scene and run the script s_sanmiguel.m.  The base commands for doing this are:
-
-```
-aName = 'sanmiguel';
+% Specify the file and download it
+aName = 'whiteScene';
 [fnameZIP, artifact] = piFetchPBRT(aName);
+[p,n,e] = fileparts(fnameZIP);
+
+% Specify the PBRT scene file, which is inside the directory
+pbrtFile = fullfile(p,n,[n,'.pbrt']);
+
+% Read the recipe
+thisR = piRead(pbrtFile);
+
+% Render it
+thisR.outputFile = pbrtFile;
+scene = piRender(thisR);
+
+% View it
+vcAddObject(scene); sceneWindow;
+```
+
+You can download the complex sanmiguel scene and run s_sanmiguel.m.
+
+```
+% By default, this places the data in piRootPath/data
+[fnameZIP, artifact] = piFetchPBRT('sanmiguel');
+
+% Assumes the scene pbrt file is in piRootPath/data
+s_sanmiguel;
 ```
 
