@@ -7,19 +7,19 @@ This week we will document how to find the files that are on the cloud (only abo
 We will illustrate this function with something more interesting than the white scene.
 
 ```
-% Specify the file and download it
-aName = 'whiteScene';
-[fnameZIP, artifact] = piFetchPBRT(aName);
+% Specify the file, download it, and name the scene file and the directory containing it
+[fnameZIP, artifact] = piFetchPBRT('whiteScene');
 [p,n,e] = fileparts(fnameZIP);
+dname = fullfile(p,n); fname = [n,'.pbrt'];
 
 % Specify the PBRT scene file, which is inside the directory
-pbrtFile = fullfile(p,n,[n,'.pbrt']);
+pbrtFile = fullfile(dname,fname);
 
-% Read the recipe
+% Read the recipe from the pbrt scene file
 thisR = piRead(pbrtFile);
 
-% Render it
-thisR.outputFile = pbrtFile;
+% Render the results to the piRootPath/local output directory
+thisR.outputFile = fullfile(piRootPath,'local',fname); 
 scene = piRender(thisR);
 
 % View it
