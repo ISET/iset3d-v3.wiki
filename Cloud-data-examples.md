@@ -12,11 +12,8 @@ We will illustrate this function with something more interesting than the white 
 [p,n,e] = fileparts(fnameZIP);
 dname = fullfile(p,n); fname = [n,'.pbrt'];
 
-% Specify the PBRT scene file, which is inside the directory
-pbrtFile = fullfile(dname,fname);
-
 % Read the recipe from the pbrt scene file
-thisR = piRead(pbrtFile);
+thisR = piRead(fullfile(dname,fname));
 
 % Render the results to the piRootPath/local output directory
 thisR.outputFile = fullfile(piRootPath,'local',fname); 
@@ -29,7 +26,8 @@ vcAddObject(scene); sceneWindow;
 You can download the complex sanmiguel scene and run s_sanmiguel.m.
 
 ```
-% By default, this places the data in piRootPath/data
+% By default, this places the data in piRootPath/data.  
+% You could set the 'deletezip', true parameter.
 [fnameZIP, artifact] = piFetchPBRT('sanmiguel');
 
 % Assumes the scene pbrt file is in piRootPath/data
