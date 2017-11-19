@@ -39,6 +39,6 @@ This is the light field (irradiance) at the sensor.  This image is simulated wit
 
 ![Teapot lightfield irradiance](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLF.png)
 
-We use ISET to model a sensor response (RGB, Bayer mosaic) with a pixel size matched to the image
+We use ISET to model an RGB Bayer sensor with a pixel size matched to the light field irradiance
 
-![Teapot sensor irradiance](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLFSensor.png)
+![Teapot sensor responses](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLFSensor.png)
