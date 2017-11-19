@@ -1,0 +1,31 @@
+### Lens example
+We insert a lens and return an optical image by specifying a "realistic" camera type and the name of a lens file.  The default lens is a double gauss lens file with 12.5 mm focal length; other lenses are defined in data/lens.  
+
+This is how we modify the recipe to use a lens.
+```
+%% Modify the recipe, thisR, to adjust the rendering
+thisR.set('camera','realistic');
+thisR.set('aperture',2);  % The number of rays should go up with the aperture 
+thisR.set('film resolution',256);
+thisR.set('rays per pixel',128);
+```
+We use autofocus to set up the camera distance
+```
+% We need to move the camera far enough away so we get a decent view.
+objDist = thisR.get('object distance');
+thisR.set('object distance',3.5*objDist);
+thisR.set('autofocus',true);
+```
+Then we write out the new PBRT file, run the docker command, and show the result in an ISET window
+```
+%% Set up Docker directory
+[p,n,e] = fileparts(fname); 
+thisR.set('outputFile',fullfile(piRootPath,'local',[n,e]));
+piWrite(thisR);
+
+%% Render the output file with the Docker container
+oi = piRender(thisR,'meanilluminance',10,'renderType','both');
+
+% Show it in ISET
+vcAddObject(oi); oiWindow; oiSet(oi,'gamma',0.5);   
+```
