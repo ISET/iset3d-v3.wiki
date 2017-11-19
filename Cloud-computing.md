@@ -1,4 +1,4 @@
-We integrate google cloud and aliyun computing here.
+We will describe how we integrate google cloud and aliyun computing here.  This is mainly for the Stanford folks who have Cloud accounts on Alibaba and Google.
 
 ### Cloud computing
 
