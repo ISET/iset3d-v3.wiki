@@ -11,3 +11,6 @@ lookAt = thisR.get('lookAt');
 % We reset the camera position using the 'from' variable
 thisR.set('from',lookAt.from + [1 0 0]);
 ```
+
+![Teapot view 1](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotView1.png)
+![Teapot view 2](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotView2.png)
