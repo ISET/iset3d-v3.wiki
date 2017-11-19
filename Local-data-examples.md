@@ -11,43 +11,7 @@ We are starting to place additional PBRT scenes on a Cloud site that can be acce
 
 All of the examples begin by initializing ISET and configuring the Docker environment.  Then, they read the scene PBRT file.
 
-```
-%% Set up ISET and Docker
-ieInit;
-if ~piDockerExists, piDockerConfig; end
 
-% Read the scene pbrt file
-% We organize the pbrt files with its includes (textures, brdfs, spds, geometry)
-% in a single directory.
-fname = fullfile(piRootPath,'data','teapot-area','teapot-area-light.pbrt');
-if ~exist(fname,'file'), error('File not found'); end
-
-% Read the main scene pbrt file.  Return it as a recipe
-thisR = piRead(fname);
-```
-
-At this point, the recipe is in thisR.  We may manipulate the parameters, write out the modified data into the docker working directory, and render.
-
-### Pinhole example
-
-In this case, we use the defaults.  The camera model is the pinhole with a particular thisR.lookAt.  All we do is write out the information into a local directory that the docker container will mount, and then render.
-
-```
-% Write out the pbrt scene file, based on thisR.  The working directory is the directory where we
-% set up the outputFile.
-[p,n,e] = fileparts(fname); 
-thisR.set('outputFile',fullfile(piRootPath,'local',[n,e]));
-
-%% Recipe modifications would take place here
-% None needed for the pinhole case. 
-piWrite(thisR);
-
-%% Render with the Docker container
-scene = piRender(thisR);
-
-% Show it in ISET
-vcAddObject(scene); sceneWindow; sceneSet(scene,'gamma',0.5);   
-```
 ### Lens example
 We insert a lens and return an optical image by specifying a "realistic" camera type and the name of a lens file.  The default lens is a double gauss lens file with 12.5 mm focal length; other lenses are defined in data/lens.  
 
