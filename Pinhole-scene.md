@@ -1,4 +1,4 @@
-**s_piReadRender** - renders using a pinhole, generating an ISET scene
+**s_piReadRender** - renders using a pinhole, generating an ISET scene.  Runs in about 10 sec on a Macbook pro.
 
 ### Pinhole example
 
