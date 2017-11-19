@@ -39,3 +39,7 @@ scene = piRender(thisR);
 % Show it in ISET
 vcAddObject(scene); sceneWindow; sceneSet(scene,'gamma',0.5);   
 ```
+
+The ISET scene output window is this
+
+![Teapot Scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotScene.png)
