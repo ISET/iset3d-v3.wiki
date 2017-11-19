@@ -3,7 +3,6 @@ The example scripts described here follow the same basic format but change the r
     s_piReadRender - renders using a pinhole, generating an ISET scene
     s_piReadRenderLens - renders with a lens and autofocus, generating an ISET optical image
     s_piReadRenderLF - add a microlens array on the sensor for dual pixel autofocus or a light field camera
-    s_piReadRenderLLookAt - change the camera position and lookat direction
 
 We are starting to place additional PBRT scenes on a Cloud site that can be accessed using the function **piFetchPBRT**.  An example based on the relatively large sanmiguel scene is explained in the [Cloud data examples](Cloud-data-examples) page.
 
