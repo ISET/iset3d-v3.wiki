@@ -12,5 +12,5 @@ lookAt = thisR.get('lookAt');
 thisR.set('from',lookAt.from + [1 0 0]);
 ```
 
-![Teapot view 1](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotView1.png)
+![Teapot view 1](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotView3.png)
 ![Teapot view 2](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotView2.png)
