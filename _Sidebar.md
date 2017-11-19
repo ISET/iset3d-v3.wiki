@@ -3,7 +3,7 @@
 * [Conceptual overview](Conceptual-example)
   * [Local data examples](Local-data-examples)
   * [Scene (pinhole)](Pinhole-scene-example)
-  * [Realistic lens](Realistic-lens-example)
+  * [Realistic lens](Realistic-lens)
   * [Light field](Lightfield-example)
 * [Programming overview](Programming-guide)
   * [Docker](Docker-functions)
