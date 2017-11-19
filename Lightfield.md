@@ -1,8 +1,23 @@
 
-
-
 ### Light field example
-To create a light field camera, we adjust the recipe this way.
+
+Again, we initialize ISET, Docker, and load the teapot-area data into a recipe.
+
+```
+%% Set up ISET and Docker
+ieInit;
+if ~piDockerExists, piDockerConfig; end
+
+% Read the scene pbrt file
+% We organize the pbrt files with its includes (textures, brdfs, spds, geometry)
+% in a single directory.
+fname = fullfile(piRootPath,'data','teapot-area','teapot-area-light.pbrt');
+if ~exist(fname,'file'), error('File not found'); end
+
+% Read the main scene pbrt file.  Return it as a recipe
+thisR = piRead(fname);
+```
+We modify the recipe to use a light field camera
 ```
 %% Modify the recipe for a light field camera
 thisR.set('camera','light field');
@@ -17,16 +32,6 @@ thisR.set('light field film resolution',true);
 thisR.set('object distance',35);   % I guess about 10 mm away because the scene is tiny
 thisR.set('autofocus',true);
 ```
-Then run write the file, run the docker container, and show as above.
+Then write the file, run the docker container, and show the ISET oi window.
 
-### Camera position and direction
-To adjust the position of the camera or the direction that it is looking towards, we vary the lookAt variable.  This type of code can be used to create a stereo pair.
-  
-```
-%%  Make an image with a camera positioned adjacent to the original
-% This is the original
-lookAt = thisR.get('lookAt');
 
-% We reset the camera position using the 'from' variable
-thisR.set('from',lookAt.from + [1 0 0]);
-```
