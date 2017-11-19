@@ -1,35 +1,19 @@
 We use the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) to download scenes from the cloud. You will have to add that toolbox to your path before running these examples.
 
-This is a small calibration scene (white) that we download manually.
+This is a Chess Set pbrt scene we like.  You can download the PBRT scene into your data folder with this command
+
+    piFetchPBRT('ChessSet');
+
+The data come down as a zip file, the routine unzips the file but leaves the zip file by default.  If you want the zip file to be deleted automatically use
+
+    piFetchPBRT('ChessSet','deletezip',true);
+
+You can run the script s_ChessSet.m to render one version of the chess set scene.
+
+To see a list of the files on the remote data site, you can list the artifacts this way
 
 ```
-% Specify the scene name, download it, and render it
-% By default, the download is to piRootPath/data
-[fnameZIP, artifact] = piFetchPBRT('whiteScene');
-[p,n,e] = fileparts(fnameZIP);
-dname = fullfile(p,n); fname = [n,'.pbrt'];
-
-% Read the recipe from the pbrt scene file, 
-% which is contained inside a directory of the same name
-thisR = piRead(fullfile(dname,fname));
-
-% Render the output to the piRootPath/local output directory
-thisR.outputFile = fullfile(piRootPath,'local',fname); 
-scene = piRender(thisR);
-
-% View it
-vcAddObject(scene); sceneWindow;
+rdt = RdtClient('isetbio');
+rdt.crp('/resources/scenes/pbrt');
+rdt.listArtifacts('print',true);
 ```
-
-You can download the complex sanmiguel scene and run s_sanmiguel.m.
-
-```
-% By default, this places the data in piRootPath/data.  
-% You could set the 'deletezip', true parameter.
-[fnameZIP, artifact] = piFetchPBRT('sanmiguel');
-
-% Assumes the scene pbrt file is in piRootPath/data
-% And places the output in piRootPath/local
-s_sanmiguel;
-```
-
