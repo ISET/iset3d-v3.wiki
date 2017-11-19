@@ -35,4 +35,10 @@ thisR.set('autofocus',true);
 ```
 Then write the file, run the docker container, and show the ISET oi window.
 
+This is the light field (irradiance) at the sensor.  This image is simulated with the double gauss lens, 128 x 128 microlenses, and 7x7 array under each microlens. 
 
+![Teapot lightfield irradiance](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLF.png)
+
+We use ISET to model a sensor response (RGB, Bayer mosaic) with a pixel size matched to the image
+
+![Teapot sensor irradiance](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLFSensor.png)
