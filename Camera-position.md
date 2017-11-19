@@ -1,3 +1,5 @@
+**s_piReadRenderLookAt** - change the camera position and lookat direction
+
 ### Camera position and direction
 To adjust the position of the camera or the direction that it is looking towards, we vary the lookAt variable.  This type of code can be used to create a stereo pair.
   
