@@ -10,7 +10,7 @@
   * [Read/Write](File-functions)
   * [Recipes](Recipe-class)
 * [Cloud overview](Cloud-overview)
-  * [Cloud data](Cloud-data-examples)
+  * [Cloud data](Cloud-data)
   * [Cloud computing](Cloud-computing)
 
 
