@@ -20,11 +20,11 @@ Scripts are included mainly to illustrate certain basic operations.  When we fin
 The critical object for pbrt2ISET is the rendering recipe (see @recipe).  This object contains the information describing how to write out the scene pbrt file that will be rendered.
 
 ## Repository dependencies
-We plan to use pbrt2ISET with ISET (ask wandell) or [ISETBIO](https://github.com/isetbio/isetbio/wiki) (open-source).  
+We plan to use pbrt2ISET with ISET (for people working with camera) or [ISETBIO](https://github.com/isetbio/isetbio/wiki) (for people working with human vision). ISETBIO is freely available for download.  ISET is available through ImageVal; its pricing differs between corporate and university labs. 
 
-The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) will be used to store larger files that should not be in the github repository itself.  Most people will not need more than 
+The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is used to store large data files that are useful but not appropriate for the github repository.  Most people will only need to use these two functions to download the files we are storing on the cloud.
 
-    piPBRTList;
+    piPBRTList;     % Returns the list of current scene names
     piPBRTFetch("sceneName")
 
 ## Notes about pbrt files
