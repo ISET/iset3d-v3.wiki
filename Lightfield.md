@@ -1,7 +1,8 @@
+**s_piReadRenderLF** - add a microlens array on the sensor for dual pixel autofocus or a light field camera
 
 ### Light field example
 
-Again, we initialize ISET, Docker, and load the teapot-area data into a recipe.
+As in the other examples, we initialize ISET, Docker, and load the teapot-area data into a recipe.
 
 ```
 %% Set up ISET and Docker
