@@ -10,7 +10,7 @@ The data come down as a zip file, the routine unzips the file but leaves the zip
 
 You can run the script s_ChessSet.m to render one version of the chess set scene.
 
-To see a list of the files on the remote data site, you can list the artifacts this way
+To see a current list of the files on the remote data site, use this Remote Data Toolbox code
 
 ```
 rdt = RdtClient('isetbio');
