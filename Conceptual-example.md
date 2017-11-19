@@ -2,13 +2,9 @@ The example scripts in this section follow the same basic format but change the 
 
 We are starting to place additional PBRT scenes on a Cloud site that can be accessed using the function **piFetchPBRT**.  An example based on the relatively large Sanmiguel scene is explained in the [Cloud data](Cloud-data) page.
 
-## Examples
-
-All of the examples begin by initializing ISET and configuring the Docker environment.  Then, they read the scene PBRT file.
-
 ### Initializing the compute environment
 
-The basic processing begins by initializing the Docker and ISET systems.  This only needs to be run once for any Matlab session.
+All of the examples begin by initializing ISET and configuring the Docker environment. This only needs to be run once for any Matlab session.
 
 ```
 %% Set up ISET and Docker
