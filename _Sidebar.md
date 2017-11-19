@@ -5,6 +5,7 @@
   * [Scene (pinhole)](Pinhole-scene)
   * [Realistic lens](Realistic-lens)
   * [Light field](Lightfield)
+  * [Camera position](Camera-position)
 * [Programming overview](Programming-guide)
   * [Docker](Docker-functions)
   * [Read/Write](File-functions)
