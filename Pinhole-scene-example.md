@@ -1,4 +1,8 @@
-s_piReadRender
+### Pinhole example
+
+This script converts the PBRT scene using pinhole optics, effectively producing an ISET scene.  If the scene is far away, or largely confined to a narrow plane, then you can use ISET optical image methods to convert the scene to an optical image.
+
+The s_piReadRender script is based on the teapot-area-light pbrt scene file.
 
 ```
 %% Set up ISET and Docker
@@ -16,8 +20,6 @@ thisR = piRead(fname);
 ```
 
 At this point, the recipe is in thisR.  We may manipulate the parameters, write out the modified data into the docker working directory, and render.
-
-### Pinhole example
 
 In this case, we use the defaults.  The camera model is the pinhole with a particular thisR.lookAt.  All we do is write out the information into a local directory that the docker container will mount, and then render.
 
