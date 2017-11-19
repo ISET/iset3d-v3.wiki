@@ -3,7 +3,23 @@
 ### Lens example
 We insert a lens and return an optical image by specifying a "realistic" camera type and the name of a lens file.  The default lens is a double gauss lens file with 12.5 mm focal length; other lenses are defined in [data/lens](https://github.com/RenderToolbox/pbrt2ISET/tree/master/data/lens).  That directory includes both lens files and information about how their focal length varies with object distance.
 
-This is how we modify the recipe to use a lens.
+Again, we initialize ISET, Docker, and load the teapot-area data into a recipe.
+
+```
+%% Set up ISET and Docker
+ieInit;
+if ~piDockerExists, piDockerConfig; end
+
+% Read the scene pbrt file
+% We organize the pbrt files with its includes (textures, brdfs, spds, geometry)
+% in a single directory.
+fname = fullfile(piRootPath,'data','teapot-area','teapot-area-light.pbrt');
+if ~exist(fname,'file'), error('File not found'); end
+
+% Read the main scene pbrt file.  Return it as a recipe
+thisR = piRead(fname);
+```
+We modify the recipe to use a lens.
 ```
 %% Modify the recipe, thisR, to adjust the rendering
 thisR.set('camera','realistic');
@@ -18,7 +34,7 @@ objDist = thisR.get('object distance');
 thisR.set('object distance',3.5*objDist);
 thisR.set('autofocus',true);
 ```
-Then we write out the new PBRT file, run the docker command, and show the result in an ISET window
+We write out the new PBRT file, run the docker command, and show the result in an ISET window
 ```
 %% Set up Docker directory
 [p,n,e] = fileparts(fname); 
