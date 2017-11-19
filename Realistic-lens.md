@@ -47,3 +47,7 @@ oi = piRender(thisR,'meanilluminance',10,'renderType','both');
 % Show it in ISET
 vcAddObject(oi); oiWindow; oiSet(oi,'gamma',0.5);   
 ```
+
+The ISET optics image (oi) output window showing the sensor irradiance is this
+
+![Teapot Scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLens.png)
