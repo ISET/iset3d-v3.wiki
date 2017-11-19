@@ -14,7 +14,9 @@ if ~piDockerExists, piDockerConfig; end
 
 ### The PBRT scene file and data
 
-We expect that the PBRT scene and its related files are curated into a directory three has a main scene file (<fname>.pbrt).  Typically this file include auxiliary files stored in local sub-directories (geometry, brdfs, textures, spds). Some simple examples are contained in the directory data, such as in the directory teapot-area, and a relatively complex example of the sanmiguel scene is available on the [Cloud data examples](Cloud-data-examples).
+Next, the examples all read the scene PBRT file. 
+
+The piRead() function expects that the PBRT scene and its related files are curated into a directory that has a main scene file (<fname>.pbrt).  Typically this file points to auxiliary files stored in local sub-directories (geometry, brdfs, textures, spds). Some simple examples are contained in the directory data, such as in the directory teapot-area, and a relatively complex example of the sanmiguel scene is available on the [Cloud data examples](Cloud-data-examples).
 
 ### Reading the scene
 
@@ -22,7 +24,7 @@ We read the PBRT scene and return a rendering recipe, thisR.
 
     thisR = piRead(pbrtSceneInput) 
 
-The piRead function analyzes the contents of the pbrt scene file and creates a rendering recipe. Only the contents outside of the World block are analyzed.
+The piRead function analyzes the contents of the pbrt scene file and creates a rendering recipe. Only the file contents outside of the World block are analyzed.
 
 ### Editing the scene properties
 Next, we edit the rendering recipe parameters.
