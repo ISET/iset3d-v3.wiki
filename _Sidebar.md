@@ -1,7 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
 * [Conceptual overview](Conceptual-example)
-  * [Local data examples](Local-data-examples)
   * [Scene (pinhole)](Pinhole-scene)
   * [Realistic lens](Realistic-lens)
   * [Light field](Lightfield)
