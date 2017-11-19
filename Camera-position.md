@@ -1,0 +1,11 @@
+### Camera position and direction
+To adjust the position of the camera or the direction that it is looking towards, we vary the lookAt variable.  This type of code can be used to create a stereo pair.
+  
+```
+%%  Make an image with a camera positioned adjacent to the original
+% This is the original
+lookAt = thisR.get('lookAt');
+
+% We reset the camera position using the 'from' variable
+thisR.set('from',lookAt.from + [1 0 0]);
+```
