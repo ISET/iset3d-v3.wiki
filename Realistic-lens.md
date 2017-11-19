@@ -1,3 +1,5 @@
+**s_piReadRenderLens** - renders with a lens and autofocus, generating an ISET optical image
+
 ### Lens example
 We insert a lens and return an optical image by specifying a "realistic" camera type and the name of a lens file.  The default lens is a double gauss lens file with 12.5 mm focal length; other lenses are defined in data/lens.  
 
