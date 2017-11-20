@@ -1,12 +1,10 @@
 ## An example
 
-The script **s_sanmiguel** is an example of the kind of scene you should be able to render.  This scene is a bit large, so you shouldn't start with it.  But it exists.
+The script **s_sanmiguel** is an example of the kind of scene you should be able to render.  This scene is a bit large, so you shouldn't start with it.  But it exists. We place the larger PBRT scenes on a Cloud site that can be accessed using the function **piFetchPBRT**.  An example based on the relatively large Sanmiguel scene is explained in the [Cloud data](Cloud-data) page.
 
 ![Teapot Scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/sanmiguelRendering.png)
 
-The various example scripts follow the same basic format but change the rendering parameters. The scripts use the relatively small teapot-area-light data that are kept in the **pbrt2ISET** repository.
-
-We are placing larger PBRT scenes on a Cloud site that can be accessed using the function **piFetchPBRT**.  An example based on the relatively large Sanmiguel scene is explained in the [Cloud data](Cloud-data) page.
+The example scripts in this section follow the same basic computation as in s_sanmiguel script, but they change the rendering parameters. These scripts use the relatively small teapot-area-light data from the **pbrt2ISET** repository.
 
 ### Initializing the compute environment
 
