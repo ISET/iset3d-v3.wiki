@@ -1,11 +1,13 @@
 
 The **pbrt2ISET** repository contains methods to render PBRT files into ISET (or ISETBIO) scenes and optical images.  This is an example of the images we are rendering.
 
-![Chess set scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/chessSet.png =300pix)
+<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/chessSet.png" width="200" height="200" />
 
 We assume that **pbrt2ISET** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
 
 The **pbrt2ISET** functions read a PBRT scene file, parsing its contents into a 'recipe' object that defines the critical elements of the PBRT scene file (**piRead**).  The user adjusts the recipe properties (**recipe.set()**) to determine how the PBRT scene will be rendered. The adjusted scene pbrt file is saved to a directory (**piWrite**) that the docker image (vistalab/pbrt-v2-spectral) renders (**piRender**).
+
+
 
 ### Development cycle
 
