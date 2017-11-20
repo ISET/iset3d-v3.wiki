@@ -46,3 +46,10 @@ to save out an edited version of the file. In addition to editing the scene PBRT
 Finally, invoke the docker image to render the image and return an ISET structure. If the optics are pinhole, then a scene structure will be returned;  if the optics are lens or light field, then an optical image will be returned.
 
     ieObject = piRender(thisR)
+
+
+## An example
+
+The script **s_sanmiguel** is an example of the kind of scene you should be able to render.  This scene is a bit large, so you shouldn't start with it.  But it exists.
+
+![Teapot Scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/sanmiguelRendered.png)
