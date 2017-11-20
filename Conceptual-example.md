@@ -52,4 +52,4 @@ Finally, invoke the docker image to render the image and return an ISET structur
 
 The script **s_sanmiguel** is an example of the kind of scene you should be able to render.  This scene is a bit large, so you shouldn't start with it.  But it exists.
 
-![Teapot Scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/sanmiguelRendered.png)
+![Teapot Scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/sanmiguelRendering.png)
