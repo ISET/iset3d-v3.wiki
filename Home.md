@@ -7,7 +7,7 @@ The goal of the toolbox is to help people start with a PBRT scene file (V2 now, 
 
 We assume this code will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
 
-During the initial development, which will probably extend to the summer of 2018, we will be experimenting with different methods and functions. We hope this toolbox will stabilize by then.
+During the initial development, we will experiment with methods and functions. We hope this toolbox will stabilize by the summer of 2018.  We are already using it, with the understanding that it continues to change substantially.
 
 The two main criteria are to (a) provide functionality and (b) write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.
 
