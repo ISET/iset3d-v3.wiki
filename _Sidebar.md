@@ -9,7 +9,7 @@
   * [Docker](Docker-functions)
   * [Read/Write](Read-Write-functions)
   * [Recipes](Recipe-class)
-* [Lenses]
+* [Lenses](Lenses)
 * [Cloud overview](Cloud-overview)
   * [Cloud data](Cloud-data)
   * [Cloud computing](Cloud-computing)
