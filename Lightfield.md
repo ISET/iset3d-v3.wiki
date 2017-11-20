@@ -33,12 +33,12 @@ thisR.set('light field film resolution',true);
 thisR.set('object distance',35);   % I guess about 10 mm away because the scene is tiny
 thisR.set('autofocus',true);
 ```
-Then write the file, run the docker container, and show the ISET oi window.
-
-This is the light field (irradiance) at the sensor.  This image is simulated with the double gauss lens, 128 x 128 microlenses, and 7x7 array under each microlens. 
+After writing the file and rendering, as in the other examples, we are returned an optical image of the irradiance at the sensor.  This image is simulated with the double gauss imaging lens, 128 x 128 microlenses, and 7x7 array under each microlens.
 
 ![Teapot lightfield irradiance](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLF.png)
 
-We use ISET to model an RGB Bayer sensor with a pixel size matched to the light field irradiance
+Using ISET we model an RGB Bayer sensor with a pixel size matched to the light field irradiance to compute the sensor voltages.
 
 ![Teapot sensor responses](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLFSensor.png)
+
+The script further image processes the data to produce a light field structure that can be manipulated using Don Dansereau's Lightfield Toolbox.
