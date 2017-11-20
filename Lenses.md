@@ -1,1 +1,1 @@
-The lens class described.
+The lens class and related ray class and surface class will be described here.
