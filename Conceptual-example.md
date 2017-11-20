@@ -4,7 +4,7 @@ The script **s_sanmiguel** is an example of the kind of scene you should be able
 
 ![Teapot Scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/sanmiguelRendering.png)
 
-The example scripts in this section follow the same basic computation as in s_sanmiguel script, but they change the rendering parameters. These scripts use the relatively small teapot-area-light data from the **pbrt2ISET** repository.
+The example scripts in this section follow the same basic computation as **s_sanmiguel.m**, but they change the rendering parameters and the use the relatively small teapot-area-light data from the **pbrt2ISET/data** repository.
 
 ### Initializing the compute environment
 
