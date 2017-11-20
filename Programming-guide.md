@@ -8,7 +8,7 @@ Please let us know if you have a function we should include, or you have clearer
 
 ## Naming conventions 
 
-We use 'pi' in many of our function names for the name space (Pbrt2Iset).
+We use 'pi' in many of our function names for the name space (**P**brt2**I**set).
 
 ### Functions
 We try to use "piNounVerb" for functions.  As an example, piCameraCreate, rather than piCreateCamera.  In some cases, we use only "piVerb", such as piRead(fname), piWrite(recipe), piRender(recipe).
