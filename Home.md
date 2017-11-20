@@ -1,7 +1,7 @@
 
 The **pbrt2ISET** repository contains methods to render PBRT files into ISET (or ISETBIO) scenes and optical images.  This is an example of the images we are rendering.
 
-![Chess set scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/chessSet.png)
+![Chess set scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/chessSet.png =300pix)
 
 We assume that **pbrt2ISET** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
 
