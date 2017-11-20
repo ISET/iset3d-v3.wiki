@@ -1,8 +1,6 @@
 **s_piReadRenderLens** - renders with a lens and autofocus, generating an ISET optical image
 
 ### Lens example
-We insert a lens and return an optical image by specifying a "realistic" camera type and the name of a lens file.  The default lens is a double gauss lens file with 12.5 mm focal length; other lenses are defined in [data/lens](https://github.com/RenderToolbox/pbrt2ISET/tree/master/data/lens).  That directory includes both lens files and information about how their focal length varies with object distance.
-
 Again, we initialize ISET, Docker, and load the teapot-area data into a recipe.
 
 ```
@@ -19,7 +17,8 @@ if ~exist(fname,'file'), error('File not found'); end
 % Read the main scene pbrt file.  Return it as a recipe
 thisR = piRead(fname);
 ```
-We modify the recipe to use a lens.
+In this example, we insert a lens by specifying a "realistic" camera type.  The default lens is a double gauss lens file with 12.5 mm focal length; other lenses are defined in [data/lens](https://github.com/RenderToolbox/pbrt2ISET/tree/master/data/lens).  That directory includes both lens files and information about how their focal length varies with object distance.
+
 ```
 %% Modify the recipe, thisR, to adjust the rendering
 thisR.set('camera','realistic');
@@ -34,7 +33,7 @@ objDist = thisR.get('object distance');
 thisR.set('object distance',3.5*objDist);
 thisR.set('autofocus',true);
 ```
-We write out the new PBRT file, run the docker command, and show the result in an ISET window
+We write out the new PBRT file, run the docker command, and show the result.  The data returned describe the irradiance at the sensor surface, which ISET calls an optical image (oi). 
 ```
 %% Set up Docker directory
 [p,n,e] = fileparts(fname); 
@@ -47,7 +46,6 @@ oi = piRender(thisR,'meanilluminance',10,'renderType','both');
 % Show it in ISET
 vcAddObject(oi); oiWindow; oiSet(oi,'gamma',0.5);   
 ```
-
 The ISET optics image (oi) output window showing the sensor irradiance is this
 
 ![Teapot sensor irradiance](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLens.png)
