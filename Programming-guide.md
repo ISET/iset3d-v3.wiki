@@ -1,24 +1,23 @@
 ## General approach
 
-The goal of the toolbox is to help people start with a PBRT scene file (V2 now, V3 later) and convert the PBRT scene using our PBRT docker image into either an ISET scene (pinhole optics) or an ISET optical image (including lens model).
-
 We assume this code will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
 
-During the initial development, which will probably extend to the summer of 2018, we will be experimenting with different methods and functions. We hope this toolbox will stabilize by then.
+The two main criteria are to (a) provide functionality for converting from PBRT scene files to ISET data, and (b) write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.  
 
-The two main criteria are to (a) provide functionality and (b) write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.
+Please let us know if you have a function we should include, or you have clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.
 
 ## Naming conventions 
+
+We use 'pi' in many of our function names for the name space (Pbrt2Iset).
 
 ### Functions
 We try to use "piNounVerb" for functions.  As an example, piCameraCreate, rather than piCreateCamera.  In some cases, we use only "piVerb", such as piRead(fname), piWrite(recipe), piRender(recipe).
 
 ### Scripts
-Scripts are included mainly to illustrate certain basic operations.  When we find ourselves doing the same thing in many script, we usually turn that action into a function.
+Scripts are typically denoted by s_<mainName>. These are included to illustrate basic operations.  When we find ourselves doing the same thing in many scripts, we turn that action into a function.
 
 ### Objects
-The critical object for pbrt2ISET is the rendering recipe (see @recipe).  This object contains the information describing how to write out the scene pbrt file that will be rendered.
-
+The critical object for pbrt2ISET is the rendering recipe (see @recipe).  This object contains the information describing how to write out the scene pbrt file that will be rendered.  We are also planning on importing a @lens and related objects from CISET.
 
 ## Notes about pbrt files
 
