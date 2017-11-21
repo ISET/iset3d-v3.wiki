@@ -9,7 +9,7 @@
   * [Docker](Docker-functions)
   * [Read/Write](Read-Write-functions)
   * [Recipes](Recipe-class)
-  * [Object transforms](Object transforms)
+  * [Object transforms](Object-transforms)
 * [Optics](Optics)
   * [Lenses](Lenses)
   * [Ray trace utilities](Ray-trace-utilities)
