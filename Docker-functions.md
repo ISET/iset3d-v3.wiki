@@ -4,10 +4,10 @@ Installation and compilation of this code is challenging.  To insure that users 
 
 There are three small functions in Matlab that check that Docker is configured to run from your Matlab environment.  Their names express what they do.
 
-piDockerExists - Does the docker command exist on your path?
+**piDockerExists** - Does the docker command exist on your path?
 
-piDockerTest - Can we run a small docker container (Hello World!)
+**piDockerTest** - Can we run a small docker container (Hello World!)
 
-piDockerConfig - On some systems (notably the Apple platform), bringing up Matlab by clicking on an icon does not run the user's standard terminal .bashrc or .bash_profile script.  This script generally contains critical information for docker to run.  Consequently, if you bring up Matlab through the terminal docker will run from the Matlab prompt.  But if you bring up Matlab by clicking on an icon, it may not.  This configuration script sets the docker environmental variables, as near as we can tell, for most configurations.
+**piDockerConfig** - On some systems (notably the Apple platform), bringing up Matlab by clicking on an icon does not run the user's standard terminal .bashrc or .bash_profile script.  This script generally contains critical information for docker to run.  Consequently, if you bring up Matlab through the terminal docker will run from the Matlab prompt.  But if you bring up Matlab by clicking on an icon, it may not.  This configuration script sets the docker environmental variables, as near as we can tell, for most configurations.
 
 
