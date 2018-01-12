@@ -9,7 +9,7 @@ Next, we have one row for every spherical surface in the lens. The first row cor
 Here is a picture of a similar, double-gaussian lens to the one you attached. I've labeled the 11 surfaces:
 
 <p align="center">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/lensFormat.png" width="541" height="453">
+<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/lensFormat.png" width="378" height="317">
 </p>
 
 Note that the 6th surface is actually the aperture.
