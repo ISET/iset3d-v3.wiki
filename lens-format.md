@@ -1,25 +1,21 @@
-* Lens file format
-* Accompanying files
-
-***
-
-Lens files are stored in a simple text format that is used by PBRT V2.   The convention is to have the text file extension by '.dat'. A number of lens files are stored in piRootPath/data/lens.  (We may need to adjust the format as we start using PBRT V3, right TL?). An example of a very simple lens file is
+Lens files are stored in a text format that is used by PBRT V2.   By convention the text file extension is '.dat'. A number of lens files are stored in piRootPath/data/lens. An example of a very simple lens file is
 ```
 # 2 Element simple lens		
-#    focal length (in mm)     
+# Focal length (in mm)     
 50					
-#    radius	 axpos	   N	aperture
-     67	          1.5	  1.65	  25
-     0	          1.5	  1.65	  25
-    -67	           0	  1	  25
+#    radius (mm)	 axpos	   N	aperture
+       67                 1.5	  1.65	  25
+        0	          1.5	  1.65	  25
+      -67	          0	  1	  25
 ```
 
-"#" is a comment and won't be read in my the parser. 
+A leading "#" is a comment and won't be read by the parser. 
  
-The first number (50 in this example) is the effective focal length of the lens.
+The first number (50) is the effective focal length of the lens (mm).
+
 The next comment line typically defines the four lens parameters.
 
-There is one row for every spherical surface in the multi-element lens.  The first row corresponds to the surface closest to the scene and the last row to the surface closest to the sensor (film).  For each surface we have 4 values. 
+There is one row for every spherical surface in the multi-element lens.  The first row corresponds to the surface closest to the scene; the last row is the surface closest to the sensor (film). For each surface we have 4 parameters. 
 
 1. The radius of curvature (the reciprocal of the curvature), the axis position, the index of refraction (N) and the lens aperture. A positive radius means the element is curved toward the sensor while a negative one means its curved toward the scene. Note that his is a convention chosen by us, and the convention used in other lens files might be different, so definitely double check. Units are millimeters. 
 
