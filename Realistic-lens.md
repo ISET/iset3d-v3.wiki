@@ -1,5 +1,5 @@
 * **s_piReadRenderLens** - renders with a lens and autofocus, generating an ISET optical image
-* [Lens file format](lens-format) 
+* [Lens file format](lens-description) 
 
 ***
 
