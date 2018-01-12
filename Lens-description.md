@@ -13,15 +13,17 @@ A leading "#" is a comment and won't be read by the parser.
  
 The first number (50) is the effective focal length of the lens (mm).
 
-The next comment line typically defines the four lens parameters.
+The next comment line defines the four lens parameters.
 
-There is one row for every spherical surface in the multi-element lens.  The first row corresponds to the surface closest to the scene; the last row is the surface closest to the sensor (film). For each surface we have 4 parameters. 
+Each row defines four parameters for each surface or aperture in the multi-element lens. The radius of curvature (the reciprocal of the curvature), the axis position, the index of refraction (N) and the lens aperture.
 
-1. The radius of curvature (the reciprocal of the curvature), the axis position, the index of refraction (N) and the lens aperture. A positive radius means the element is curved toward the sensor while a negative one means its curved toward the scene. Note that his is a convention chosen by us, and the convention used in other lens files might be different, so definitely double check. Units are millimeters. 
+The first row defines the surface closest to the scene; the last row is the surface closest to the sensor (film). 
 
-2. The second value, labeled "axpos" is also known as the "thickness" in Zemax in millimeters. It's the distance between the current surface and the next one to its right (toward the sensor). This distance is measured along the optical axis. The total lens thickness would therefore be the sum of this column. Note that the final thickness for the 11th surface is 0, because there's nothing to the right of it. The distance between the last lens element and the sensor is specified as the "filmDistance" parameter in pbrt-v2-spectral. 
+1.  A positive radius means the element is curved toward the sensor while a negative one means its curved toward the scene. Note that his is a convention chosen by us, and the convention used in other lens files might be different, so definitely double check. Units are millimeters. 
 
-3. The third value, labeled "N" is the index of refraction of the material to the right of the current surface. Note that the 11th surface has a index of refraction of 1, since we assume the medium between the lens and the sensor is air. By default we assume the medium to the left of the first element is also air. 
+2. The second value, labeled "axpos" is also known as the "thickness" in Zemax in millimeters. It's the distance between the current surface and the one to its right (toward the sensor). This distance is measured along the optical axis. The total lens thickness is the sum of this column. The thickness for the 11th surface is 0, because there's nothing to the right of it. The distance between the last lens element and the sensor is specified as the "filmDistance" parameter in pbrt-v2-spectral. 
+
+3. The third value, labeled "N" is the index of refraction of the material to the right of the current surface. Note that the 11th surface has a index of refraction N = 1, since we assume the medium between the lens and the sensor is air. By default we assume the medium to the left of the first element is also N = 1. 
  
 4. The fourth and final value, labeled "aperture" is also known as the "clear semi-diameter" in Zemax. It's essentially the vertical size of the surface; how tall or short it is in millimeters. 
 
@@ -30,11 +32,6 @@ Here is a picture of a more complex lens, a double-gaussian lens that contains 1
 <p align="center">
 <img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/lensFormat.png" width="378" height="317">
 </p>
-
-
- 
-
- 
 
 One last thing to note is the lens aperture is also treated as a surface. It's the 6th element in this lens. It's identified by it's radius of 0 and it has an index of refraction of 0 (we assume the material to the right of the aperture is the same as the one to the left of it.)
  
