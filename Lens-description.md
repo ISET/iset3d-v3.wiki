@@ -25,7 +25,7 @@ The first row defines the surface closest to the scene; the last row is the surf
 
 3. The third value, labeled "N" is the index of refraction of the material to the right of the current surface. Note that the 11th surface has a index of refraction N = 1, since we assume the medium between the lens and the sensor is air. By default we assume the medium to the left of the first element is also N = 1. 
  
-4. The fourth and final value, labeled "aperture" is also known as the "clear semi-diameter" in Zemax. It's essentially the vertical size of the surface; how tall or short it is in millimeters. 
+4. The fourth value, "aperture", is called "clear semi-diameter" in Zemax. It's essentially the vertical size of the surface; how tall or short it is in millimeters. 
 
 Here is a picture of a more complex lens, a double-gaussian lens that contains 11 surfaces. In this example, the 6th surface is actually the aperture.
 
