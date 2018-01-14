@@ -26,5 +26,5 @@ rdt.listArtifacts('print',true);
 ### Cloud compute
 We currently have an interface in this repository that permits HB to upload his jobs and run them on a Kubernetes (k8s) cluster on GCP.
 
-ZL started a repository, matlab2cloud, that generalizes the original work. That repository sets up the Google Compoute Platform (GCP) for Wandell lab projects.  We have a running version, but it has not been extensively tested. We plan on using this for several projects in the Wandell Lab.  We hope that repository will be of use to other Matlab users who want to use the GCP.
+ZL started a repository, [matlab2cloud](https://github.com/RenderToolbox/matlab2cloud/wiki), that generalizes the original work. That repository sets up the Google Compoute Platform (GCP) for Wandell lab projects.  We have a running version, but it has not been extensively tested. We plan on using this for several projects in the Wandell Lab.  We hope that repository will be of use to other Matlab users who want to use the GCP.
 
