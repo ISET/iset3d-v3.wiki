@@ -23,3 +23,9 @@ rdt = RdtClient('isetbio');
 rdt.crp('/resources/scenes/pbrt');
 rdt.listArtifacts('print',true);
 ```
+### Cloud compute
+We currently have an interface in this repository that permits HB to upload his jobs and run them on a Kubernetes (k8s) cluster on GCP.
+
+We started a separate repository, matlab2cloud, and the cloud-related code will move there.  That repository will generalize the processes used here so that we can use GCP for projects in addition to PBRT.  Zhenyi Liu and Brian have started this, and we hope to have a running draft by January 1, 2018.
+
+(We did an Alibaba Cloud implementation, but their infrastructure was more challenging and hard to use purely programmatically. So we decided to set it aside for now).
