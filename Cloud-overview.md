@@ -26,6 +26,5 @@ rdt.listArtifacts('print',true);
 ### Cloud compute
 We currently have an interface in this repository that permits HB to upload his jobs and run them on a Kubernetes (k8s) cluster on GCP.
 
-We started a separate repository, matlab2cloud, and the cloud-related code will move there.  That repository will generalize the processes used here so that we can use GCP for projects in addition to PBRT.  Zhenyi Liu and Brian have started this, and we hope to have a running draft by January 1, 2018.
+ZL started a repository, matlab2cloud, that generalizes the original work. That repository sets up the Google Compoute Platform (GCP) for Wandell lab projects.  We have a running version, but it has not been extensively tested. We plan on using this for several projects in the Wandell Lab.  We hope that repository will be of use to other Matlab users who want to use the GCP.
 
-(We did an Alibaba Cloud implementation, but their infrastructure was more challenging and hard to use purely programmatically. So we decided to set it aside for now).
