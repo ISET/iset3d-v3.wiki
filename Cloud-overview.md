@@ -1,3 +1,6 @@
+[Cloud computing](Cloud-compute) - Using kubernetes to compute at scale
+[Cloud data](Cloud-data) - PBRT scene files stored on the remote server
+***
 
 
 ### Cloud compute
