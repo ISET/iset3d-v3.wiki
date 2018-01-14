@@ -14,7 +14,8 @@
   * [Lenses](Lenses)
   * [Ray trace utilities](Ray-trace-utilities)
 * [Cloud overview](Cloud-overview)
-
+  * [Data](Cloud-data)
+  * [Compute](Cloud-compute)
 
 ***
 * [Notes](Notes)
