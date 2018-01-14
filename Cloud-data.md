@@ -3,7 +3,7 @@ We use the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki
 ## Fetching PBRT scenes
 To fetch the data, install the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) and add it to your path. You do not need an account (the site is open for download).
 
-The example on the [Cloud overview](Cloud-overview) page is about as much as you need to know. To list the zip files that are stored on the site create an RdtClient object, list the zip files, and choose the name of the zip file you would like to download.  For example, in the early days we had only a few scene files and the listing looked like this
+To list the zip files that are on the remote site create an RdtClient object, list the zip files. For example, in the early days we had only a few scene files and the listing looked like this
 ```
 rdt = RdtClient('isetbio');
 rdt.crp('/resources/scenes/pbrt');
@@ -26,10 +26,12 @@ rdt.listArtifacts('print',true);
     'whiteScene'        'zip'    'resources/scenes/pbrt'
 
 ```
-You could then download the ChessSet using 
+You can download a particular file, say the ChessSet, using this command
 ```
 piPBRTFetch('ChessSet','deletezip',true)
 ```
+This command downloads the ChessSet zip file to your local drive in piRootPath/data. It unzips the file.  The 'deletezip' argument removes the zip file.  Otherwise, the zip file is left in place.
+
 ## Pushing PBRT scenes
 To push data, you need to have credentials on the remote site.  These can be obtained only from David Brainard.
 
