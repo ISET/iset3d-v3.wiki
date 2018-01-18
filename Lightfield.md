@@ -1,4 +1,4 @@
-**s_piReadRenderLF** - add a microlens array on the sensor for dual pixel autofocus or a light field camera
+**s_piReadRenderLF** - Script illustrating how to build a light field camera simulation
 
 ***
 
