@@ -1,5 +1,24 @@
 **s_piReadRenderLF** - add a microlens array on the sensor for dual pixel autofocus or a light field camera
 
+***
+
+### Light field camera parameters
+
+These notes will be completed in the next few days.  We hope.
+
+The camera becomes a light field camera when you specify two additional parameters,
+
+    thisR.set('n microlens',[128 128]);
+    thisR.set('n subpixels',[7, 7]);
+
+These parameters specify how many microlenses (or pinholes) are present in the microlens array near the sensor surface and the number of pixels that are imaged through each microlens (or pinhole).  This effectively sets the spatial sampling of the sensor irradiance.  In addition, these two quantities determine the spacing between the microlens array and the sensor plane.
+
+    thisR.set('microlens',1);   % Determines whether we are simulating a pinhole or lens
+
+The microlens f/# is always chosen to bring the image into focus on the sensor/film plane?  Or maybe it is hard coded, and the distance between the sensor and microlens is set to bring the microlens into focus.
+
+Also, what's up with the pinhole?  How does that determine the amount of light that passes through?
+
 ### Light field example
 
 As in the other examples, we initialize ISET, Docker, and load the teapot-area data into a recipe.
