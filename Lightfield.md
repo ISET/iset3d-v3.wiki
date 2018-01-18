@@ -4,20 +4,20 @@
 
 ### Light field camera parameters
 
-These notes will be completed in the next few days.  We hope.
+(These notes will be completed in the next few days.  We hope.)
 
-The camera becomes a light field camera when you specify two additional parameters,
+To create a light field camera specify these additional parameters,
 
     thisR.set('n microlens',[128 128]);
     thisR.set('n subpixels',[7, 7]);
 
-These parameters specify how many microlenses (or pinholes) are present in the microlens array near the sensor surface and the number of pixels that are imaged through each microlens (or pinhole).  This effectively sets the spatial sampling of the sensor irradiance.  In addition, these two quantities determine the spacing between the microlens array and the sensor plane.
+The 'n microlens' specify the number of row/col microlenses (or pinholes) in the microlens array.  The 'n subpixels' specifies the the number of pixels illuminated by each microlens (or pinhole). Together, these parameters set the spatial sampling of the spectral irradiance.  
+
+It is possible to simulate a pinhole or a microlens by setting this parameter.
 
     thisR.set('microlens',1);   % Determines whether we are simulating a pinhole or lens
 
-The microlens f/# is always chosen to bring the image into focus on the sensor/film plane?  Or maybe it is hard coded, and the distance between the sensor and microlens is set to bring the microlens into focus.
-
-Also, what's up with the pinhole?  How does that determine the amount of light that passes through?
+The microlens f/# is set to bring the image into focus on the sensor/film plane, which is always XX mm behind the microlens array (we think).
 
 ### Light field example
 
