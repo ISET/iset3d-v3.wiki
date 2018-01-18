@@ -61,7 +61,7 @@ After writing the file and rendering, as in the other examples, we are returned 
 Using ISET we model an RGB Bayer sensor with a pixel size matched to the light field irradiance to compute the sensor voltages.
 
 <p align="center">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLFSensor.png" width="350" height="350">
+<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLFSensor.png" width="550" height="550">
 </p>
 
 The script further image processes the data to produce a light field structure that can be manipulated using Don Dansereau's Lightfield Toolbox.
