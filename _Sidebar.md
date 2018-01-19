@@ -11,6 +11,7 @@
   * [Recipes](Recipe-class)
   * [Object transforms](Object-transforms)
 * [Optics](Optics)
+  * [Lens description](Lens-description)
   * [Lenses](Lenses)
   * [Ray trace utilities](Ray-trace-utilities)
 * [Cloud overview](Cloud-overview)
