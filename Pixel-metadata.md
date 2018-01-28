@@ -34,7 +34,8 @@ thisR.set('camera','pinhole');
 [p,n,e] = fileparts(fname); 
 thisR.set('outputFile',fullfile(piRootPath,'local',[n,e]));
 piWrite(thisR);
-% A 2D image with the material indices
+
+% A 2D image whose integer values are the material index at each pixel
 matImage = piRender(thisR,'renderType','material'); 
 
 vcNewGraphWin;
