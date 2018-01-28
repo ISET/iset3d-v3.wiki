@@ -2,7 +2,7 @@
 * [Lens file format](lens-description) 
 
 ***
-Again, we initialize ISET, Docker, and load the teapot-area data into a recipe.
+To render with a realistic lens, we initialize ISET, Docker, and load the teapot-area data into a recipe.
 
 ```
 %% Set up ISET and Docker
@@ -18,7 +18,8 @@ if ~exist(fname,'file'), error('File not found'); end
 % Read the main scene pbrt file.  Return it as a recipe
 thisR = piRead(fname);
 ```
-In this example, we insert a lens by specifying a "realistic" camera type.  The default lens is a double gauss lens file with 12.5 mm focal length; other lenses are defined in [data/lens](https://github.com/RenderToolbox/pbrt2ISET/tree/master/data/lens).  That directory includes both lens files and information about how their focal length varies with object distance.
+#### Add the lens specification
+Then, we insert a lens by specifying a "realistic" camera type.  The default lens is a double gauss lens file with 12.5 mm focal length; other lenses are defined in [data/lens](https://github.com/RenderToolbox/pbrt2ISET/tree/master/data/lens).  That directory includes both lens files and information about how their focal length varies with object distance.
 
 ```
 %% Modify the recipe, thisR, to adjust the rendering
@@ -27,6 +28,7 @@ thisR.set('aperture',2);  % The number of rays should go up with the aperture
 thisR.set('film resolution',256);
 thisR.set('rays per pixel',128);
 ```
+#### Set the focus
 We use autofocus to set up the camera distance
 ```
 % We need to move the camera far enough away so we get a decent view.
@@ -34,6 +36,7 @@ objDist = thisR.get('object distance');
 thisR.set('object distance',3.5*objDist);
 thisR.set('autofocus',true);
 ```
+#### Render
 We write out the new PBRT file, run the docker command, and show the result.  The data returned describe the irradiance at the sensor surface, which ISET calls an optical image (oi). 
 ```
 %% Set up Docker directory
