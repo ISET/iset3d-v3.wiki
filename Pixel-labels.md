@@ -4,13 +4,9 @@
 
 There are applications, say machine-learning, in which we want to label the image content.  We have modified PBRT to be able to return pixel-wise labels of certain parameters at each pixel.  In pbrt2ISET, these labels (also called metadata) can be returned using the *piRender* function has a key/value parameter 'renderType'.  Setting this parameter selects a specific type of label (metadata) at each pixel.
 
-At present, the there are three 'renderType' values for PBRT-V2 
+At present, the there are four 'renderType' values 
 
-    {'depth','mesh','material'}
-
-and one for PBRT-V3
-
-    {'coordinates'}
+    {'depth','mesh','material','coordinates'}
 
 In this case, the return is an image with numerical values of the metadata at each pixel. Example calls for the metadata types are
 ```
