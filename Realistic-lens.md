@@ -2,8 +2,6 @@
 * [Lens file format](lens-description) 
 
 ***
-
-### Lens example
 Again, we initialize ISET, Docker, and load the teapot-area data into a recipe.
 
 ```
