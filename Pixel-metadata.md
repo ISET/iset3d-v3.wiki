@@ -15,6 +15,6 @@ meshImage  = piRender(thisR,'renderType','mesh'); % This just returns a 2D image
 matImage   = piRender(thisR,'renderType','material'); % This just returns a 2D image
 
 % coordinates is only available for PBRT-V3 at present
-coordImage   = piRender(thisR,'renderType','coordinates'); % This just returns a 2D image
+coordImage = piRender(thisR,'renderType','coordinates'); % This just returns a 2D image
 
 ```
