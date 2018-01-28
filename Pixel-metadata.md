@@ -23,10 +23,10 @@ coordImage = piRender(thisR,'renderType','coordinates'); % This just returns a 2
 The *s_metadataExamples.m* script shows how to compute the different types of metadata, and you can try it with several scenes.  The images here show the numbersAtDepth.pbrt scene example.  The scene radiance, materials, and mesh identity images are below.
 
 <p align="left">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataScene.png" width="300" height="300">
+<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataScene.png" width="250" height="250">
 <align="center">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataMaterial.png" width="300" height="300">
+<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataMaterial.png" width="250" height="250">
 <align="right">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataMesh.png" width="300" height="300">
+<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataMesh.png" width="250" height="250">
 </p>
 
