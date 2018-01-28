@@ -9,7 +9,4 @@ The simplifications are that we (a) begin with PBRT-V2 scene files, and (b) don'
 
 We do plan to use RenderToolbox4 to produce PBRT example data sets that can be used here.
 
-### PBRT V3
-
-We plan to move to PBRT V3, but this will take a couple of months.
 
