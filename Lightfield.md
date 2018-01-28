@@ -58,6 +58,7 @@ piWrite(thisR);
 
 % Render with the Docker container
 [oi,results] = piRender(thisR,'mean illuminance',10);
+vcAddObject(oi); oiWindow; oiSet(oi,'gamma',0.5);
 ```
 We are returned an optical image of the irradiance at the sensor.  The image here was simulated with the double gauss imaging lens, 128 x 128 microlenses, and 7x7 array under each microlens.
 
