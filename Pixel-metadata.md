@@ -13,8 +13,11 @@ Examples of the calls for the different metadata types are
 depthImage = piRender(thisR,'renderType','depth'); % This just returns a 2D image
 meshImage  = piRender(thisR,'renderType','mesh'); % This just returns a 2D image
 matImage   = piRender(thisR,'renderType','material'); % This just returns a 2D image
-
-% coordinates is only available for PBRT-V3 at present
-coordImage = piRender(thisR,'renderType','coordinates'); % This just returns a 2D image
-
 ```
+The renderType of 'coordinates' is only available for PBRT-V3 at present
+```
+coordImage = piRender(thisR,'renderType','coordinates'); % This just returns a 2D image
+```
+
+## Example
+The *s_metadataExamples.m* script shows how to compute the different types of metadata, and you can try it with several scenes.  The images here show the numbersAtDepth.pbrt scene example.  The scene radiance, materials, and mesh identity images are below.
