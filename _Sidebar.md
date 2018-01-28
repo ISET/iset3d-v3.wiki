@@ -4,7 +4,7 @@
   * [Scene (pinhole)](Pinhole-scene)
   * [Realistic lens](Realistic-lens)
   * [Light field](Lightfield)
-  * [Pixel labels](Pixel-metadata)
+  * [Pixel labels](Pixel-labels)
   * [Camera position](Camera-position)
 * [Programming overview](Programming-guide)
   * [Docker](Docker-functions)
