@@ -59,9 +59,24 @@ After writing the file and rendering, as in the other examples, we are returned 
 
 ### Sensor model
 The ISET sensor is set to have a pixel size that matches the spatial resolution of the light field irradiance.  This produces an image where we can see the shading of the pixels behind each of the microlenses. 
-
-The example script performs some simple light field image processing by converting the sensor data to the light field structure used in Don Dansereau's Lightfield Toolbox.
+```
+sensor = sensorCreate('light field',oi);
+sensor = sensorSet(sensor,'exp time',0.01);  % 10 ms.
+sensor = sensorCompute(sensor,oi);
+```
 
 <p align="center">
 <img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLFSensor.png" width="447" height='499'>
 </p>
+
+The example script performs some simple light field image processing by converting the sensor data to the light field structure used in Don Dansereau's Lightfield Toolbox.
+
+```
+ip = ipCreate;
+ip = ipCompute(ip,sensor);
+
+% Pack the rgb image into Dansereau's lightfield structure and make a video
+nPinholes  = thisR.get('n microlens');  
+lightfield = ip2lightfield(ip,'pinholes',nPinholes,'colorspace','srgb');
+LFDispVidCirc(lightfield.^(1/2.2));
+```
