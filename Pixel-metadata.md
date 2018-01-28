@@ -6,7 +6,7 @@
 
 In many applications, say machine-learning, we want to know the metadata that gave rise to the radiance at each pixel.  The *piRender* function has a parameter 'renderType', that allows you to return a file with a specific type of metadata, rather than the radiance or irradiance data. The optional renderType parameters are
 
-   {'depth','mesh','material','coordinates'}
+    {'depth','mesh','material','coordinates'}
 
 Examples of the calls for the different metadata types are
 ```
