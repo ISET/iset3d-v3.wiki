@@ -49,7 +49,17 @@ thisR.set('light field film resolution',true);
 thisR.set('object distance',35);   % I guess about 10 mm away because the scene is tiny
 thisR.set('autofocus',true);
 ```
-After writing the file and rendering, as in the other examples, we are returned an optical image of the irradiance at the sensor.  This image is simulated with the double gauss imaging lens, 128 x 128 microlenses, and 7x7 array under each microlens.
+#### Render
+Rendering at this resolution can take a few minutes
+```
+[p,n,e] = fileparts(fname); 
+thisR.set('outputFile',fullfile(piRootPath,'local','teapot',[n,e]));
+piWrite(thisR);
+
+% Render with the Docker container
+[oi,results] = piRender(thisR,'mean illuminance',10);
+```
+We are returned an optical image of the irradiance at the sensor.  The image here was simulated with the double gauss imaging lens, 128 x 128 microlenses, and 7x7 array under each microlens.
 
 <p align="center">
 <img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLF.png" width="500" height="400">
