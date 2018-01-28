@@ -19,7 +19,7 @@ It is possible to simulate a pinhole or a microlens by setting this parameter.
 
 The microlens f/# is set to bring the image into focus on the sensor/film plane, which is always XX mm behind the microlens array (we think).
 
-### Light field example
+### Example
 
 As in the other examples, we initialize ISET, Docker, and load the teapot-area data into a recipe.
 
@@ -37,7 +37,8 @@ if ~exist(fname,'file'), error('File not found'); end
 % Read the main scene pbrt file.  Return it as a recipe
 thisR = piRead(fname);
 ```
-We modify the recipe to use a light field camera
+#### Set the light field camera
+Specifying how many microlenses and the number of sub-pixels behind each microlens. (Ask OVT about this issue).
 ```
 %% Modify the recipe for a light field camera
 thisR.set('camera','light field');
