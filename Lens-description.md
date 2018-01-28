@@ -1,3 +1,7 @@
+* PBRT V2 described here.
+* For the future (V3) the focal length line will be deleted.  It is not really needed.
+***
+
 Lens files are stored in a text format that is used by PBRT V2.   By convention the text file extension is '.dat'. A number of lens files are stored in piRootPath/data/lens. An example of a very simple lens file is
 ```
 # 2 Element simple lens		
