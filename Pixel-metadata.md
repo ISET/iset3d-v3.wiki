@@ -25,5 +25,6 @@ The *s_metadataExamples.m* script shows how to compute the different types of me
 <img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataScene.png" width="250" height="250">
 <img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataMaterial.png" width="250" height="250">
 <img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataMesh.png" width="250" height="250">
+<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataDepth.png" width="250" height="250">
 </p>
 
