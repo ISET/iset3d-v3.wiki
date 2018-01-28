@@ -2,8 +2,6 @@
 
 ***
 
-### Light field camera parameters
-
 Specifying these additional parameters creates a light field camera (implicitly).
 
     thisR.set('n microlens',[128 128]);
