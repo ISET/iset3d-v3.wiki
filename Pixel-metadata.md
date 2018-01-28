@@ -2,7 +2,6 @@
 
 ***
 
-## Pixel labels (metadata)
 There are applications, say machine-learning, in which we want to know label the image content.  The PBRT scenes are created from graphics data, which permits us to return pixel-wise labels of the properties at each pixel.  This is implemented in the *piRender* function has a key/value parameter 'renderType'.  Setting this parameter selects a specific type of label (metadata) at each pixel.
 
 At present, the four 'renderType' values are
