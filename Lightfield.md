@@ -50,7 +50,7 @@ thisR.set('object distance',35);   % I guess about 10 mm away because the scene 
 thisR.set('autofocus',true);
 ```
 #### Render
-Rendering at this resolution can take a few minutes
+Rendering at this resolution can take 10 minutes or so on an older Mac
 ```
 [p,n,e] = fileparts(fname); 
 thisR.set('outputFile',fullfile(piRootPath,'local','teapot',[n,e]));
