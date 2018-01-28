@@ -65,5 +65,5 @@ We set the ISET sensor to have a pixel size that is matched to the spatial resol
 The example script performs some simple light field image processing by convergin the sensor data to the light field structure used in Don Dansereau's Lightfield Toolbox.
 
 <p align="center">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLFSensor.png">
+<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotLFSensor.png" width="447" height='499'>
 </p>
