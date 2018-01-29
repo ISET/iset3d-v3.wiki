@@ -14,10 +14,9 @@ depthImage    = piRender(thisR,'renderType','depth'); % This just returns a 2D i
 meshImage     = piRender(thisR,'renderType','mesh'); % This just returns a 2D image
 materialImage = piRender(thisR,'renderType','material'); % This just returns a 2D image
 ```
-The 'coordinates' type is only implemented for PBRT-V3 at present
+The 'coordinates' type is only implemented for PBRT-V3 at present. Unlike the previous types, it returns a 3D data structure (width x height x 3), where the first channel corresponds to the x-coordinates of the ray intersection, the second channel the y-coordinates, and the third channel the z-coordinates. 
 ```
-coordImage = piRender(thisR,'renderType','coordinates'); % This returns a 3D structure (MxNx3)
-where the first channel is the x-coordinates, the second the y-coordinates, the third the z-coordinates. 
+coordImage = piRender(thisR,'renderType','coordinates'); 
 
 ```
 
