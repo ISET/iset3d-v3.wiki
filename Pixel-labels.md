@@ -16,7 +16,8 @@ materialImage = piRender(thisR,'renderType','material'); % This just returns a 2
 ```
 The 'coordinates' type is only implemented for PBRT-V3 at present
 ```
-coordImage = piRender(thisR,'renderType','coordinates'); % This returns a 3D structure (MxNx3) where the first channel is the x-coordinates, the second the y-coordinates, the third the z-coordinates. 
+coordImage = piRender(thisR,'renderType','coordinates'); % This returns a 3D structure (MxNx3)
+where the first channel is the x-coordinates, the second the y-coordinates, the third the z-coordinates. 
 
 ```
 
