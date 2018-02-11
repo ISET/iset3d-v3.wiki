@@ -3,6 +3,8 @@
 * [Conceptual overview](Conceptual-example)
   * [Scene (pinhole)](Pinhole-scene)
   * [Realistic lens](Realistic-lens)
+     * [Lens files](lens-files)
+     * [Wavelength specification](lens-wavelength)
   * [Camera position](Camera-position)
   * [Light field](Lightfield)
   * [Pixel labels](Pixel-labels)
