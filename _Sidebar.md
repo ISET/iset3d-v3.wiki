@@ -13,6 +13,7 @@
   * [Read/Write](Read-Write-functions)
   * [Recipes](Recipe-class)
   * [Object transforms](Object-transforms)
+  * [Scene Library](3D-scene-library)
 * [Optics](Optics)
   * [Lens description](Lens-description)
   * [Lenses](Lenses)
