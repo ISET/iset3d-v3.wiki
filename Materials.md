@@ -1,3 +1,7 @@
+See t_piMaterials.m
+
+***
+
 PBRT includes parameters that control material appearance.  These parameters have a very large impact on the quality of the rendering.  When we import scenes into PBRT from other programmers (e.g., Blender), the material properties are not always assigned good values.  To enable us to adjust the properties for glass, mirrors, specular metals we built a set of special routines.
 
 The tools built here were designed to work well two workflows. 
