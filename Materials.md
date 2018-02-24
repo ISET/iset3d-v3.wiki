@@ -5,3 +5,4 @@ The tools built here were designed to work well two workflows.
 * Beginning with Cinema 4D, use the PBRT exporter tool to convert to PBRT files.
 * Beginning with Blender, export the scene to Cinema 4D (FBX format), read it into Cinema 4D and export as above
 
+Details about installing Blender and the PBRT exporter can be found [n this page](Blender-Cinema4D-to-PBRT).
