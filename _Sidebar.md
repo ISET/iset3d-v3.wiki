@@ -5,7 +5,7 @@
      * [Material properties](Materials)
      * [Camera position](Camera-position)
      * [Lighting](Lights)
-  * [Realistic lens](Realistic-lens)
+  * [Camera lens](Realistic-lens)
      * [Lens files](lens-files)
      * [Wavelength](lens-wavelength)
   * [Light field](Lightfield)
