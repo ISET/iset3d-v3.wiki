@@ -6,3 +6,9 @@ The tools built here were designed to work well two workflows.
 * Beginning with Blender, export the scene to Cinema 4D (FBX format), read it into Cinema 4D and export as above
 
 Details about installing Blender and the PBRT exporter can be found [on this page](Blender-Cinema4D-to-PBRT).
+
+Version 3 files will not be rendered by PBRT-V2.  We don't have a systematic approach to managing the material properties from the older Version 2 files.  We did our best with those by hand-editing some of the scenes.
+
+## Materials management (PBRT Version 3)
+
+
