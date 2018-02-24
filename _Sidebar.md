@@ -4,6 +4,7 @@
   * [Scene (pinhole)](Pinhole-scene)
      * [Material properties](Materials)
      * [Camera position](Camera-position)
+     * [Lighting](Lights)
   * [Realistic lens](Realistic-lens)
      * [Lens files](lens-files)
      * [Wavelength](lens-wavelength)
