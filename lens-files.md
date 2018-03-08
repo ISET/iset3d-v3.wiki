@@ -1,9 +1,1 @@
-The lens object and constructor defined here, at least briefly.
-
-The lens.list method.
-
-The lens.draw method
-
-The lens.plot method example.
-
-Maybe some lens.set/get features including
+To work with lenses beyond the minimal features implemented in **isetcam**, download the [**isetlens toolbox**](https://github.com/isetcam/isetlens/wiki)
