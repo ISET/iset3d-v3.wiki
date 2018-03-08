@@ -6,7 +6,6 @@
      * [Camera position](Camera-position)
      * [Lighting](Lights)
   * [Camera lens](Realistic-lens)
-     * [Lens files](lens-files)
   * [Light field](Lightfield)
   * [Pixel labels](Pixel-labels)
 * [Programming overview](Programming-guide)
