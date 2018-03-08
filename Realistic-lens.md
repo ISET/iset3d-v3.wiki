@@ -1,5 +1,6 @@
 * **s_piReadRenderLens** - renders with a lens and autofocus, generating an ISET optical image
 * [Lens file format](lens-description) 
+* To work with lenses beyond the minimal features implemented in **isetcam**, download the [**isetlens toolbox**](https://github.com/isetcam/isetlens/wiki)
 
 ***
 To render with a realistic lens, we initialize ISET, Docker, and load the teapot-area data into a recipe.
