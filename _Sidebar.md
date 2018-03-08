@@ -16,7 +16,6 @@
   * [Recipes](Recipe-class)
   * [Object transforms](Object-transforms)
   * [Scene Library](3D-scene-library)
-* [Optics](Optics)
 * [Cloud overview](Cloud-overview)
   * [Data](Cloud-data)
   * [Compute](Cloud-compute)
