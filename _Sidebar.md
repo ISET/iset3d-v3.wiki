@@ -7,7 +7,6 @@
      * [Lighting](Lights)
   * [Camera lens](Realistic-lens)
      * [Lens files](lens-files)
-     * [Wavelength](lens-wavelength)
   * [Light field](Lightfield)
   * [Pixel labels](Pixel-labels)
 * [Programming overview](Programming-guide)
