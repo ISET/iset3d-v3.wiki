@@ -17,7 +17,6 @@
   * [Object transforms](Object-transforms)
   * [Scene Library](3D-scene-library)
 * [Optics](Optics)
-  * [Lens description](Lens-description)
   * [Ray trace utilities](Ray-trace-utilities)
 * [Cloud overview](Cloud-overview)
   * [Data](Cloud-data)
