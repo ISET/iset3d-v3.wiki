@@ -1,14 +1,10 @@
-## General approach
-
-We assume this code will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
-
-The two main criteria are to (a) provide functionality for converting from PBRT scene files to ISET data, and (b) write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.  
-
-Please let us know if you have a function we should include, or you have clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.
+* We assume **iset3d** and **isetcam** will be used as a toolboxes (library) on the user's path. The user's project will be in a separate repository. 
+* **iset3d* is designed to (a) provide functionality for converting from PBRT scene files to ISET data, and (b) write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.
+* The coding conventions follow the [isetcam](https://github.com/isetcam/isetcam/wiki/Programming) conventions.
 
 ## Naming conventions 
 
-We use 'pi' in many of our function names for the name space (**P**brt2**I**set).
+We use 'pi' to as the name space because the functionality convert **P**BRT to **I**SET. 
 
 ### Functions
 We try to use "piNounVerb" for functions.  As an example, piCameraCreate, rather than piCreateCamera.  In some cases, we use only "piVerb", such as piRead(fname), piWrite(recipe), piRender(recipe).
