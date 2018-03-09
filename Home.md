@@ -2,7 +2,7 @@
 The **iset3d** repository contains methods to render PBRT files into ISET (or ISETBIO) scenes and optical images.  This is an example of the images we are rendering into ISET and ISETBIO scenes and optical images.
 
 <p align="center">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/chessSet.png" width="300" height="300">
+<img src="https://github.com/isetcam/iset3d/wiki/images/chessSet.png" width="300" height="300">
 </p>
 
 We assume that **iset3d** and **isetcam** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
