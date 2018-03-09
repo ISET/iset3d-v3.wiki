@@ -2,7 +2,7 @@
 
 ***
 
-There are applications, say machine-learning, in which we want to label the image content.  We have modified PBRT to be able to return pixel-wise labels of certain parameters at each pixel.  In pbrt2ISET, these labels (also called metadata) can be returned using the *piRender* function has a key/value parameter 'renderType'.  Setting this parameter selects a specific type of label (metadata) at each pixel.
+There are applications, say machine-learning, in which we want to label the image content.  We have modified PBRT to be able to return pixel-wise labels of certain parameters at each pixel.  In **iset3d** these labels (also called metadata) can be returned using the *piRender* function has a key/value parameter 'renderType'.  Setting this parameter selects a specific type of label (metadata) at each pixel.
 
 At present, the there are four 'renderType' values 
 
@@ -44,9 +44,9 @@ title('Material'); colorbar;
 
 The scene radiance, materials, mesh and data images are below.
 <p align="center">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataScene.png" width="250" height="250">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataMaterial.png" width="250" height="250">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataMesh.png" width="250" height="250">
-<img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/metadataDepth.png" width="250" height="250">
+<img src="https://github.com/isetcam/iset3d/wiki/images/metadataScene.png" width="250" height="250">
+<img src="https://github.com/isetcam/iset3d/wiki/images/metadataMaterial.png" width="250" height="250">
+<img src="https://github.com/isetcam/iset3d/wiki/images/metadataMesh.png" width="250" height="250">
+<img src="https://github.com/isetcam/iset3d/wiki/images/metadataDepth.png" width="250" height="250">
 </p>
 
