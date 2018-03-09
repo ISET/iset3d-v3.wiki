@@ -1,0 +1,1 @@
+Description of creating, adding and moving the lighting will go here.
