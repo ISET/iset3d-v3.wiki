@@ -1,19 +1,17 @@
 
-The **pbrt2ISET** repository contains methods to render PBRT files into ISET (or ISETBIO) scenes and optical images.  This is an example of the images we are rendering into ISET and ISETBIO scenes and optical images.
+The **iset3d** repository contains methods to render PBRT files into ISET (or ISETBIO) scenes and optical images.  This is an example of the images we are rendering into ISET and ISETBIO scenes and optical images.
 
 <p align="center">
 <img src="https://github.com/RenderToolbox/pbrt2ISET/wiki/images/chessSet.png" width="300" height="300">
 </p>
 
-We assume that **pbrt2ISET** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
+We assume that **iset3d** and **isetcam** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
 
-The **pbrt2ISET** functions read a PBRT scene file, parsing its contents into a 'recipe' object that defines the critical elements of the PBRT scene file (**piRead**).  The user adjusts the recipe properties (**recipe.set()**) to determine how the PBRT scene will be rendered. The adjusted scene pbrt file is saved to a directory (**piWrite**) that the docker image (vistalab/pbrt-v2-spectral) renders (**piRender**).
-
-
+The **iset3d** functions read a PBRT scene file, parsing its contents into a 'recipe' object that defines the critical elements of the PBRT scene file (**piRead**).  The user adjusts the recipe properties (**recipe.set()**) to determine how the PBRT scene will be rendered. The adjusted scene pbrt file is saved to a directory (**piWrite**) that the docker image (vistalab/pbrt-v2-spectral) renders (**piRender**).
 
 ### Development cycle
 
-We are still experimenting with methods and functions and creating new tools. We hope this toolbox will stabilize by the summer of 2018.  We are already using it, with the understanding that it continues to change substantially.
+We are experimenting with methods and functions and creating new tools. We hope this toolbox will stabilize by the summer of 2018.  We are using it with the understanding that it continues to change substantially.
 
 The two main criteria are to (a) provide functionality and (b) write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.
 
