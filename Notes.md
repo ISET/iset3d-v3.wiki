@@ -14,5 +14,9 @@ In the future, we plan to use the capabilities in RenderToolbox4 to convert Blen
 ### Relationship to RemoteDataToolbox
 
 Retroreflective calculation from Zhenyi Liu uses information from
-[This good article](https://www.sciencedirect.com/science/article/pii/S1524070318300018)
+[A retroreflective BRDF model based on prismatic sheeting and microfacet theory](https://www.sciencedirect.com/science/article/pii/S1524070318300018)
+
+They appear to have an [ACM paper, too](https://dl.acm.org/citation.cfm?id=3095176)
+
+
 
