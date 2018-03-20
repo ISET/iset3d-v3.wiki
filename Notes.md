@@ -13,6 +13,6 @@ In the future, we plan to use the capabilities in RenderToolbox4 to convert Blen
 
 ### Relationship to RemoteDataToolbox
 
-
-
+Retroreflective calculation from Zhenyi Liu uses information from
+[This good article](https://www.sciencedirect.com/science/article/pii/S1524070318300018)
 
