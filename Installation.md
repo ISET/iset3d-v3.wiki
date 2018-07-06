@@ -17,6 +17,10 @@ The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is 
     piPBRTList;     % Returns the list of current scene names
     piPBRTFetch("sceneName")
 
+### Scientific Transparency Toolbox
+
+The [scitran](https://github.com/vistalab/scitran.git') toolbox may become useful for managing our assets.
+
 ### Lightfield Toolbox
 
 Donald Dansereau has written a very useful [Lightfield Toolbox for Matlab](https://github.com/doda42/LFToolbox).  We are organizing our data to take advantage of Donald's work, and we typically clone his repository into the external/ directory.  We suggest that you use Donald's directory rather than the one placed on github by [Hazirbas](https://github.com/hazirbas).
