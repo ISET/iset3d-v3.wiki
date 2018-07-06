@@ -19,7 +19,7 @@ The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is 
 
 ### Scientific Transparency Toolbox
 
-The [scitran](https://github.com/vistalab/scitran.git) toolbox may become useful for managing our assets.
+The [scitran](https://github.com/vistalab/scitran/wiki) toolbox may become useful for managing our assets.
 
 ### Lightfield Toolbox
 
