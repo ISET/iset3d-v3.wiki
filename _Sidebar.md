@@ -16,6 +16,7 @@
   * [Scene Library](3D-scene-library)
 * [Cloud overview](Cloud-overview)
   * [Data](Cloud-data)
+  * [Asset database](asset-database)
   * [Compute](Cloud-compute)
 
 ***
