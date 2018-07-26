@@ -1,5 +1,7 @@
 We created a project in Flywheel called Graphics assets.  
 
+Note - we think we are going to add the scene-geomtry array of structs as a slot in the render recipe.
+
 The session store individual assets, such as a car or people or a bus, as a collection of files.  These files are (c4d, obj, mtl, zip file of pbrt graphics resources). Typically we download just the zip file, which contains everything we need for the PBRT rendering of this asset.
 
 When we create a complex driving scene, we use the scitran SDK to select multiple assets that will be part of the scene.
