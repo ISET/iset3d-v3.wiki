@@ -15,8 +15,8 @@
   * [Object transforms](Object-transforms)
   * [Scene Library](3D-scene-library)
 * [Cloud overview](Cloud-overview)
-  * [Data](Cloud-data)
-  * [Asset database](asset-database)
+  * [Remote Data Toolbox](Cloud-data)
+  * [Asset and scene database](asset-database)
   * [Compute](Cloud-compute)
 
 ***
