@@ -16,7 +16,7 @@
   * [Scene Library](3D-scene-library)
 * [Cloud overview](Cloud-overview)
   * [Remote Data Toolbox](Cloud-data)
-  * [Asset and scene database](asset-database)
+  * [Assets, scenes, database](Asset-database-and-scenes)
   * [Compute](Cloud-compute)
 
 ***
