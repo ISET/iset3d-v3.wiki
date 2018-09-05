@@ -11,6 +11,15 @@ We think we only rely on Matlab's image processing toolbox.
 ### ISETCAM and ISETBIO
 We use **iset3d** with **isetcam** (for engineers working with cameras) or **isetbio** (for scientists and engineers working with human vision). ISETCAM is available at [this site](http://github.com/isetcam/isetcam.git)/ [ISETBIO](https://github.com/isetbio/isetbio/wiki) is also freely available for download.  
 
+### JSONIO
+The Remote Data Toolbox uses Guillaume Flandin's code to read and write JSON files (JSONio).  You can install this toolbox using
+
+    git clone https://github.com/gllmflndn/JSONio
+    
+This will create the JSONio directory.  Please add this directory to your path, say by using
+
+    chdir(<JSONio directory>); addpath(genpath(pwd));
+
 ### Remote Data Toolbox
 The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is used to store large data files that are not appropriate for inclusion in the pbrt2ISET github repository.  Most people will only need to use these two functions to download the files we are storing on the cloud.
 
