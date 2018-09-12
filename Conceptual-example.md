@@ -41,11 +41,13 @@ After modifying the parameters, we write out a new version of the scene pbrt fil
 
 ### Saving the modified scene 
 
-Next, use 
+Next, write out an edited version of the file to the **working directory**. 
 
     piWrite(thisR)
 
-to save out an edited version of the file to the ** working directory** that will be mounted by the docker image. In addition to the modified scene PBRT file, piWrite copies auxiliary files to the working directory. For example, it copies any lens file, SPDs and such. (The original lens files are stored in data/lens directory).
+The files in the working directory will be mounted and rendered by the docker container. 
+
+The piWrite function saves the modified scene PBRT file, and it also copies auxiliary files to the working directory. For example, it copies any necessary lens file, SPDs and such. (The original lens files are stored in data/lens directory).
 
 ### Rendering the ISET structure
     
