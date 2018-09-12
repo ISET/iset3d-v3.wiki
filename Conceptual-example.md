@@ -30,14 +30,14 @@ We read the PBRT scene and return a rendering recipe, thisR.
 
     thisR = piRead(pbrtSceneInput) 
 
-The piRead function analyzes the contents of the pbrt scene file and creates a rendering recipe. Only the file contents outside of the World block are analyzed.
+The piRead function analyzes the contents of the pbrt scene file and creates a rendering recipe. In addition to reading the main PBRT scene file, we have methods for reading and modifying geometry and material information.  These are described elsewhere.
 
 ### Editing the scene properties
 Next, we edit the rendering recipe parameters.
 
      thisR.set(parameter,value) 
 
-After modifying the parameters, we write out a new version of the scene pbrt files.  These modified files are used by the docker container. This **working directory** should always be set here.  There are many other properties of the scene that can be set (e.g., textures, object distances, material properties, optics properties).  We explain those elsewhere.
+After modifying the parameters, we write out a new version of the scene pbrt files.  These modified files are used by the docker container. This **working directory** should always be set here.  Various scene properties can be modified (e.g., textures, object distances, material properties, optics properties).  We explain how to do that elsewhere.
 
 ### Saving the modified scene 
 
