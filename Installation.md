@@ -1,5 +1,7 @@
 The **iset3d** tools require that you be able to run docker commands on your computer.  We are also enabling methods to use Matlab commands in this toolbox to run the docker commands on a Google Cloud Platform kubernetes (k8s) cluster. 
 
+We think we only rely on Matlab's image processing toolbox.
+
 ## Required 
 
 ### Docker
@@ -15,9 +17,6 @@ We use **iset3d** with **isetcam** (for engineers working with cameras) or **ise
 The Remote Data Toolbox and possibly other portions of the code use Guillaume Flandin's code to read and write JSON files (JSONio).  You can install this toolbox using
 
     git clone https://github.com/gllmflndn/JSONio
-
-### Matlab toolboxes
-We think we only rely on Matlab's image processing toolbox.
 
 ## Optional 
     
