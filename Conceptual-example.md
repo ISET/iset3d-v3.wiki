@@ -1,6 +1,6 @@
-## An example
+## Motivation
 
-The script **s_sanmiguel** is an example of the kind of scene you should be able to render.
+The script **s_sanmiguel** is an example of the kind of scene you should be able to render.  But do not try it just yet.
 
 ![Teapot Scene](https://github.com/isetcam/iset3d/wiki/images/sanmiguelRendering.png)
 
