@@ -10,7 +10,7 @@ We think we only rely on Matlab's image processing toolbox.
 ## ISETCAM or ISETBIO
 We use **iset3d** with **isetcam** (for engineers working with cameras) or **isetbio** (for scientists and engineers working with human vision). 
 
-* **isetcam** is downloaded using: ```git clone http://github.com/isetcam/isetcam.git```
+* **isetcam** is downloaded using: ```git clone http://github.com/ISET/isetcam.git```
 * **isetbio** is downloaded using: ```git clone https://github.com/isetbio/isetbio.git```
 
 ## Optional toolboxes 
