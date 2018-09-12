@@ -2,7 +2,7 @@
 
 The script **s_sanmiguel** is an example of the kind of scene you should be able to render.  But do not try it just yet.
 
-![Teapot Scene](https://github.com/isetcam/iset3d/wiki/images/sanmiguelRendering.png)
+![San Miguel Scene](https://github.com/isetcam/iset3d/wiki/images/sanmiguelRendering.png)
 
 The sanmiguel scene is large, so you shouldn't start with it. Because of its size, we place it on a Cloud site that can be accessed using the function **piFetchPBRT**.  Access to these files is explained in the [Cloud data](Cloud-data) page.
 
