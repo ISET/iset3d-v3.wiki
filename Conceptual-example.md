@@ -22,7 +22,7 @@ if ~piDockerExists, piDockerConfig; end
 
 Next, the examples all read the scene PBRT file. 
 
-The piRead() function expects that the PBRT scene and its related files are curated into a directory that has a main scene file (<fname>.pbrt).  Typically this file points to auxiliary files stored in local sub-directories (geometry, brdfs, textures, spds). Some simple examples are contained in the directory data, such as in the directory teapot-area, and a relatively complex example of the sanmiguel scene is available on the [Cloud data examples](Cloud-data-examples).
+The piRead() function expects that the PBRT scene and its related files are curated into a directory that has a main scene file (<fname>.pbrt).  Typically this file points to auxiliary files stored in local sub-directories (geometry, brdfs, textures, spds). Some simple examples are in the directory fullfile(piRootPath,'data','teapot-area').
 
 ### Reading the scene
 
@@ -37,18 +37,18 @@ Next, we edit the rendering recipe parameters.
 
      thisR.set(parameter,value) 
 
-The output location where the modified file will be saved for running the docker container should always be set here.
+After modifying the parameters, we write out a new version of the scene pbrt files.  These modified files are used by the docker container. This **working directory** should always be set here.  There are many other properties of the scene that can be set (e.g., textures, object distances, material properties, optics properties).  We explain those elsewhere.
 
-### Saving the scene to the working directory
+### Saving the modified scene 
 
 Next, use 
 
     piWrite(thisR)
 
-to save out an edited version of the file. In addition to editing the scene PBRT file, piWrite copies the auxiliary information in the pbrt scene directory to the working directory that will be mounted by the docker image. It also copies the lens file, if needed.  Our lens files are stored in data/lens directory.
+to save out an edited version of the file to the ** working directory** that will be mounted by the docker image. In addition to the modified scene PBRT file, piWrite copies auxiliary files to the working directory. For example, it copies any lens file, SPDs and such. (The original lens files are stored in data/lens directory).
 
 ### Rendering the ISET structure
     
-Finally, invoke the docker image to render the image and return an ISET structure. If the optics are pinhole, then a scene structure will be returned;  if the optics are lens or light field, then an optical image will be returned.
+Finally, invoke the docker container to render and return an ISET structure. If the optics are pinhole, a ISET scene will be returned; if the optics include a lens or light field, an ISET optical image will be returned.
 
     ieObject = piRender(thisR)
