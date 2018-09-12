@@ -3,21 +3,23 @@ The **iset3d** tools require that you be able to run docker commands on your com
 ## Docker
 Please install [docker](https://docs.docker.com/).
 
-## ISETCAM or ISETBIO
+## Required 
+
+### ISETCAM or ISETBIO
 We use **iset3d** with **isetcam** (for engineers working with cameras) or **isetbio** (for scientists and engineers working with human vision). 
 
 * **isetcam** is downloaded using: ```git clone http://github.com/ISET/isetcam.git```
 * **isetbio** is downloaded using: ```git clone https://github.com/isetbio/isetbio.git```
 
-## JSONIO
+### JSONIO
 The Remote Data Toolbox and possibly other portions of the code use Guillaume Flandin's code to read and write JSON files (JSONio).  You can install this toolbox using
 
     git clone https://github.com/gllmflndn/JSONio
 
-## Matlab toolboxes
+### Matlab toolboxes
 We think we only rely on Matlab's image processing toolbox.
 
-## Optional toolboxes 
+## Optional 
     
 ### Remote Data Toolbox (optional)
 
