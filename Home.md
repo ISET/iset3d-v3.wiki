@@ -9,7 +9,7 @@ We assume that **iset3d** will be used as a toolbox (library) on the user's path
 
 The **iset3d** functions read a PBRT scene file, parsing its contents into a 'recipe' object that defines the critical elements of the PBRT scene file (**piRead**).  The user adjusts the recipe properties (**recipe.set()**) to determine how the PBRT scene will be rendered. The adjusted scene pbrt file is saved to a directory (**piWrite**) that the docker image (vistalab/pbrt-vXX-spectral) renders (**piRender**).  We use the name space pi<> for the functions in this repository to refer to pbrt and iset. (The previous name of this repository was pbrt2iset).
 
-### Development cycle
+### Current status
 
 We are using **iset3d** with the understanding that it will continue to evolve. Critical development areas include functions that manipulate surface and lighting properties, new camera models, and bi-directional path tracing implementation for such models.
 
