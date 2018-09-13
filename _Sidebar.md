@@ -9,6 +9,9 @@
   * [Light field](Lightfield)
   * [Pixel labels](Pixel-labels)
 * [Conceptual overview (Assets)](Conceptual-overview-(Assets))
+  * [Assets, scenes, database](Asset-database-and-scenes)
+  * [Scene generation](Scene-Generation)
+  * [Flywheel database](Flywheel-database)
 * [Programming overview](Programming-guide)
   * [Docker](Docker-functions)
   * [Read/Write](Read-Write-functions)
@@ -17,9 +20,7 @@
   * [Scene Library](3D-scene-library)
 * [Cloud overview](Cloud-overview)
   * [Remote Data Toolbox](Cloud-data)
-  * [Assets, scenes, database](Asset-database-and-scenes)
   * [Compute](Cloud-compute)
-  * [Flywheel database](Flywheel-database)
 
 ***
 * [Notes](Notes)
