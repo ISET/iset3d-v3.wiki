@@ -1,6 +1,6 @@
-We created a project in Flywheel called Graphics assets.  
-
-**Note - we think we are going to add the scene-geomtry array of structs as a slot in the render recipe.  We would like piGeometryWrite to be part of piWrite.  Maybe piMaterialRead, too.**
+* We created a project in Flywheel called Graphics assets.  
+* We are using the fname_geometry.pbrt, fname.pbrt, fname_materials.pbrt files and methods
+* We think we are going to add the scene-geomtry array of structs as a slot in the render recipe.  We would like piGeometryWrite to be part of piWrite.  Maybe piMaterialRead, too.
 
 ### Creating assets
 A typical asset is created via Cinema 4D (C4D).  We adjust the materials and positions and labels using C4D.  Then we save them using the PBRT exporter, which is a C4D plugin. We have been using a directory on Gray. 
