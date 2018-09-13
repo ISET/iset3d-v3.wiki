@@ -11,7 +11,7 @@ The **iset3d** functions read a PBRT scene file, parsing its contents into a 're
 
 ### Development cycle
 
-We are experimenting with methods and functions and creating new tools. We hope this toolbox will stabilize by the summer of 2018.  We are using it with the understanding that it continues to change substantially.
+We are experimenting with methods and functions and creating new tools. We are using it with the understanding that it continues to change substantially. At present, most features are working, but not thoroughly tested or associated with unit or system tests. Moreover, we have code and examples both for Version 2 and Version 3.  We expect to move to Version 3, eliminating the Version 2 support.  We anticipate that the main features of the toolbox will stabilize by Jan 1 of 2019. 
 
 The two main criteria are to (a) provide functionality and (b) write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.
 
