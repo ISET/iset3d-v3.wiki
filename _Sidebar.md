@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
-* [Conceptual overview: Rendering](Conceptual-overview:-Rendering)
+* [Conceptual overview (Rendering)](Conceptual-overview-(Rendering))
   * [Scene (pinhole)](Pinhole-scene)
   * [Material properties](Materials)
   * [Camera position](Camera-position)
