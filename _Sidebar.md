@@ -8,7 +8,7 @@
   * [Camera lens](Realistic-lens)
   * [Light field](Lightfield)
   * [Pixel labels](Pixel-labels)
-* [Conceptual overview: Assets](Conceptual-assets)
+* [Conceptual overview (Assets)](Conceptual-overview-(Assets))
 * [Programming overview](Programming-guide)
   * [Docker](Docker-functions)
   * [Read/Write](Read-Write-functions)
