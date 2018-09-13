@@ -1,8 +1,8 @@
-**s_piReadRender** - renders using a pinhole, generating an ISET scene.  Runs in about 10 sec on a Macbook pro.
+**s_piReadRender** - renders using a pinhole, generating an ISETCAM/ISETBIO scene.  Runs in about 10 sec on a Macbook pro.
 
 ### Pinhole example
 
-This **s_piReadRender** converts the PBRT teapot-area-light scene using pinhole optics, effectively producing an ISET scene radiance structure.  If the scene is far away, or largely confined to a narrow plane, then you can use ISET optical image methods to convert the scene to an optical image.
+**s_piReadRender** converts a PBRT teapot scene using pinhole optics, effectively producing an ISET scene radiance structure.  If the scene is far away, or largely confined to a narrow plane, then you can use ISET optical image methods to convert the scene to an optical image.
 
 ```
 %% Set up ISET and Docker
