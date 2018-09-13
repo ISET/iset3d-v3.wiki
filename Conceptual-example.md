@@ -1,45 +1,46 @@
 ## Motivation
 
-The Matlab script **s_sanmiguel.m** is an example of a complex scene you will be able to render.  But do not try it just yet; it is large, so you shouldn't learn using it.
-
 ![San Miguel Scene](https://github.com/isetcam/iset3d/wiki/images/sanmiguelRendering.png)
 
-The example scripts in this section follow the same logic as **s_sanmiguel.m**, differing in how they set the rendering parameters.  Also, they use the relatively small teapot-area-light data from **pbrt2ISET/data/teapot-area**.
+This is an example of a complex scene, one of many, that you will be able to render using the toolbox. The examples in this section of the wiki explain the simple logic for this scene (s_sanmiguel.m).  Each scene has its own details, mainly differing in how they set the rendering parameters.  But the core ideas are the same.
 
-(These are all Version 2 examples.  Soon, we will be replacing them with Version 3 examples using our new methods.)
+In this section we use the small teapot-area-light data from **iset3d/data/teapot-area**.  This is the simplest logic, based on PBRT Version 2. We are now using Version 3, however, and in the next few months we will replace these examples with the new methods.
 
 ### Initializing the compute environment
 
-All of the examples begin by initializing ISET and configuring the Docker environment. This only needs to be run once for any Matlab session.
+We begin by initializing ISETCAM and configuring the Docker environment. This initialization needs to be run once for any Matlab session.
 
 ```
 %% Set up ISET and Docker
-ieInit;
-if ~piDockerExists, piDockerConfig; end
+ieInit;      % isetcam initialization
+if ~piDockerExists, piDockerConfig; end   % Check that docker is configured 
 ```
 
 ### The PBRT scene file and data
 
-Next, the examples all read the scene PBRT file. 
+Next, read the scene PBRT file. 
 
-The piRead() function expects that the PBRT scene and its related files are curated into a directory that has a main scene file (<fname>.pbrt).  Typically this file points to auxiliary files stored in local sub-directories (geometry, brdfs, textures, spds). Some simple examples are in the directory fullfile(piRootPath,'data','teapot-area').
+The piRead() function expects that the PBRT scene and its related files are in a directory that has a main scene file (<fname>.pbrt). This file includes auxiliary files stored in local sub-directories (geometry, brdfs, textures, spds). Some simple examples are in the directory fullfile(piRootPath,'data','teapot-area').  As we move to Version 3, we formalized the names, formats and methods for modifying these files from Matlab functions.   
 
 ### Reading the scene
 
-We read the PBRT scene and return a rendering recipe, thisR. 
+We read the PBRT scene and create a rendering recipe. A recipe is an iset3d class that includes the parameters needed to call PBRT.  The returned recipe here is thisR.
 
     thisR = piRead(pbrtSceneInput) 
 
-The piRead function analyzes the contents of the pbrt scene file and creates a rendering recipe. In addition to reading the main PBRT scene file, we have methods for reading and modifying geometry and material information.  These are described elsewhere.
+The piRead function analyzes the contents of the pbrt scene file to initialize the recipe. In addition to reading the main PBRT scene file, we have methods for reading and modifying the geometry and material information.  These will be described elsewhere.
 
 ### Editing the scene properties
-Next, we edit the rendering recipe parameters.
+
+To achieve a specific rendering, you edit the rendering recipe parameters.  You can set the field of view, the spatial resolution, the lens properties, adjust the lighting, and so forth.  
 
      thisR.set(parameter,value) 
 
-After modifying the parameters, we write out a new version of the scene pbrt files.  These modified files are used by the docker container. This **working directory** should always be set here.  Various scene properties can be modified (e.g., textures, object distances, material properties, optics properties).  We explain how to do that elsewhere.
+Various scene properties can be modified (e.g., textures, object distances, material properties, optics properties). 
 
 ### Saving the modified scene 
+
+After modifying the recipe, you write out a new version of the scene pbrt files.  These modified files are used by the docker container. This **working directory** should always be set here.   We explain how to do that elsewhere.
 
 Next, write out an edited version of the file to the **working directory**. 
 
