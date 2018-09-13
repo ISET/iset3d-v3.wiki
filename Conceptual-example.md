@@ -2,9 +2,9 @@
 
 ![San Miguel Scene](https://github.com/isetcam/iset3d/wiki/images/sanmiguelRendering.png)
 
-This is an example of a complex scene, one of many, that you will be able to render using the toolbox. The examples in this section of the wiki explain the simple logic for this scene (s_sanmiguel.m).  Each scene has its own details, mainly differing in how they set the rendering parameters.  But the core ideas are the same.
+This is an example of a complex scene, one of many, that you will be able to render using the **iset3d** toolbox. The examples in the wiki explain the logic for scenes like this (s_sanmiguel.m) and others. Each scene has its own details, mainly differing in how they set the rendering parameters, but the core ideas are the same.
 
-In this section we use the small teapot-area-light data from **iset3d/data/teapot-area**.  This is the simplest logic, based on PBRT Version 2. We are now using Version 3, however, and in the next few months we will replace these examples with the new methods.
+In this section we use the small teapot-area-light data from **iset3d/data/teapot-area**.  This is the simplest logic, based on PBRT Version 2. In the next few months we will replace even these introductory examples with the new Version 3 examples that we have implemented.  We describe more about the Version 3 implementation as we get into the weeds, later in the wiki.
 
 ### Initializing the compute environment
 
@@ -32,26 +32,24 @@ The piRead function analyzes the contents of the pbrt scene file to initialize t
 
 ### Editing the scene properties
 
-To achieve a specific rendering, you edit the rendering recipe parameters.  You can set the field of view, the spatial resolution, the lens properties, adjust the lighting, and so forth.  
+To achieve a specific rendering, you edit the rendering recipe parameters. 
 
      thisR.set(parameter,value) 
 
-Various scene properties can be modified (e.g., textures, object distances, material properties, optics properties). 
+Various scene properties can be modified in the recipe (e.g., textures, object distances, material properties, optics properties).  Also, you can set the field of view, the spatial resolution of the output image, lens properties, the spectrum, position, and type, and so forth. As we understand more about PBRT, we add more functionality to the editing.
 
 ### Saving the modified scene 
 
-After modifying the recipe, you write out a new version of the scene pbrt files.  These modified files are used by the docker container. This **working directory** should always be set here.   We explain how to do that elsewhere.
-
-Next, write out an edited version of the file to the **working directory**. 
+After modifying the recipe, you write out a new version of the scene pbrt files in the **working directory**.  The location of this directory is set as part of the recipe.  
 
     piWrite(thisR)
 
-The files in the working directory will be mounted and rendered by the docker container. 
-
 The piWrite function saves the modified scene PBRT file, and it also copies auxiliary files to the working directory. For example, it copies any necessary lens file, SPDs and such. (The original lens files are stored in data/lens directory).
+
+The modified scene files that are written out in the working directory. The working directory will be mounted by the docker container, and the files in that directory are used to create the rendered image.
 
 ### Rendering the ISET structure
     
-Finally, invoke the docker container to render and return an ISET structure. If the optics are pinhole, a ISET scene will be returned; if the optics include a lens or light field, an ISET optical image will be returned.
+Finally, invoke the PBRT docker container to render and return an ISETCAM/ISETBIO structure. If the optics are pinhole, an ISETCAM scene is returned; if the optics include a lens or light field, an ISETCAM/ISETBIO optical image is returned.
 
     ieObject = piRender(thisR)
