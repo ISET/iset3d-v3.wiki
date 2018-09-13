@@ -17,8 +17,6 @@ While we use the code and the main features are working, not all features are th
 
 The main criteria we apply in developing code for this toolbox are (a) to provide functionality and (b) to write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.
 
-The sidebar at the right describes how the installation and provides some guidance about starting to use the repository.
-
 
 
 
