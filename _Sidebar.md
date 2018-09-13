@@ -18,6 +18,7 @@
   * [Remote Data Toolbox](Cloud-data)
   * [Assets, scenes, database](Asset-database-and-scenes)
   * [Compute](Cloud-compute)
+  * [Flywheel database](Flywheel-database)
 
 ***
 * [Notes](Notes)
