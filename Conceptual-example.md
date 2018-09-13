@@ -50,6 +50,6 @@ The modified scene files that are written out in the working directory. The work
 
 ### Rendering the ISET structure
     
-Finally, invoke the PBRT docker container to render and return an ISETCAM/ISETBIO structure. If the optics are pinhole, an ISETCAM scene is returned; if the optics include a lens or light field, an ISETCAM/ISETBIO optical image is returned.
+Finally, invoke the PBRT docker container to render and return an ISETCAM/ISETBIO structure. If the optics are pinhole, an ISETCAM/ISETBIO scene is returned; if the optics include a lens or light field, an ISETCAM/ISETBIO optical image is returned.
 
     ieObject = piRender(thisR)
