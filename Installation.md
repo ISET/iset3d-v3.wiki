@@ -13,6 +13,8 @@ We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISE
 * **ISETCam** is downloaded using: ```git clone http://github.com/ISET/isetcam.git```
 * **ISETBio** is downloaded using: ```git clone https://github.com/isetbio/isetbio.git```
 
+Some scripts require one or the other, and will not run with both.  In that case, you can use the utility ieCamOrBio to determine which is on the path.
+
 ### JSONio
 The Remote Data Toolbox and possibly other portions of the code use Guillaume Flandin's code to read and write JSON files (JSONio).  You can install this toolbox using
 
@@ -29,7 +31,13 @@ The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is 
 
 ### Scientific Transparency Toolbox
 
-The [scitran](https://github.com/vistalab/scitran) toolbox and its [wiki](https://github.com/vistalab/scitran/wiki) may be useful for managing our graphics assets.
+The [scitran](https://github.com/vistalab/scitran) toolbox and its [wiki](https://github.com/vistalab/scitran/wiki) may be useful for managing our graphics assets.  To use scitran with these assets you must have permission on the stanfordlabs site. 
+
+We require using at least Version 4.3.2 of the Flywheel Add-On toolbox with scitran.  You can check your version with the command
+
+    stFlywheelSDK('exist')
+
+See the [scitran wiki page](https://github.com/vistalab/scitran/wiki) for installation instructions.
 
 ### Lightfield Toolbox
 
