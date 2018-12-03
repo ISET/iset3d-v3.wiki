@@ -1,3 +1,25 @@
+## Scene formats
+
+We are now using only PBRT V3.  We have not entirely eliminated the V2 conditions, but we plan to remove them soon. 
+
+### General 
+In general, PBRT-V3 requires as input only a scene file.  An example of this type is data/V3/teapot.
+
+      scene file:     sceneName.pbrt
+
+In these examples, the sceneName.pbrt file usually has include statements that bring in files in relative sub-directories.
+
+### More advanced (C4D)
+For more complete control of the scene properties, we use a more complex format that enables us to manipulate objects and materials within the Matlab code. These scenes are typically created as exports from a Cinema 4d (C4D) plugin provided by the PBRT gang.  An example of this type is data/V3/SimpleScene
+
+The output of the plugin is a scene folder for sceneName containing these files:
+
+    scene file:     sceneName.pbrt
+    geometry file:  sceneName_geometry.pbrt
+    materials file: sceneName_material.pbrt
+
+Each of these files also has an 'Include' statement to bring in files from relative sub-directories.  At this time, most of our scenes use this format.
+
 ## Motivation
 
 ![San Miguel Scene](https://github.com/isetcam/iset3d/wiki/images/sanmiguelRendering.png)
