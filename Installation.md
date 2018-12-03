@@ -1,11 +1,11 @@
-The **iset3d** tools require that you be able to run docker commands on your computer.  We are also enabling methods to use Matlab commands in this toolbox to run the docker commands on a Google Cloud Platform kubernetes (k8s) cluster. 
-
-We think we only rely on Matlab's image processing toolbox.
+The **iset3d** tools have several dependencies that are explained here.  In terms of Matlab, we think we only rely on Matlab's image processing toolbox.
 
 ## Required 
 
 ### Docker
-Please install [docker](https://docs.docker.com/).
+You must be able to run docker commands on your computer. 
+
+[dockerInstallation instructions are here](https://docs.docker.com/).
 
 ### ISETCam or ISETBio
 We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISETBio** (for scientists and engineers working with human vision). 
