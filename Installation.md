@@ -5,7 +5,7 @@ The **iset3d** tools have several dependencies that are explained here.  In term
 ### Docker
 You must be able to run docker commands on your computer. 
 
-[dockerInstallation instructions are here](https://docs.docker.com/).
+[Docker installation instructions are here](https://docs.docker.com/).
 
 ### ISETCam or ISETBio
 We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISETBio** (for scientists and engineers working with human vision). 
