@@ -1,3 +1,5 @@
+** To be replaced by t_piIntroduction01.m and so forth
+
 **s_piReadRender** - renders using a pinhole, generating an ISETCAM/ISETBIO scene.  Runs in about 10 sec on a Macbook pro.
 
 ### Pinhole example
