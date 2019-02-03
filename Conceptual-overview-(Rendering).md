@@ -1,30 +1,27 @@
 ## Scene formats
 
-We are now using PBRT V3 as the default assumption. We have not entirely eliminated V2, but we plan to remove these calls in the near future. 
+We are now using the docker image that contains PBRT V3 as the default. The minimal input for PBRT-V3 is a scene file.  An example of a PBRT scene file is in **data/V3/teapot/teapot-area-light.pbrt**.  All the information needed for PBRT to render the teapot is included inside that file.
 
-### General 
-The minimal input for PBRT-V3 is a scene file.  An example of a PBRT scene file is in **data/V3/teapot/teapot-area-light.pbrt**.  All the information needed for PBRT to render the teapot is included inside that file.
+For the typical scenes, the scene PBRT file (**sceneName.pbrt**) contains "include" statements that incorporate files from the local sub-directories.  The most common files are named **sceneName_geometry.pbrt** and **sceneName_material.pbrt**. There are also directories that include resources used for the rendering, such as textures and spectral power distributions (spds). Many scenes use **exr** files to define the skymap.
 
-More commonly, however, scene PBRT file (**sceneName.pbrt**) contains include statements that bring in files in relative sub-directories.  The typical files are sceneName_geometry.pbrt, sceneName_material.pbrt. There may also be directories that include resources that are included in the rendering, such as textures and spectral power distributions (spds). Finally, many scenes use special files to define the skymap; these are often **exr** files.
+### Controlling properties within Matlab (C4D)
+Zhenyi Liu developed a number of functions to control object, material, and skymap properties. These functions read Matlab the critical contents of the scene, geometry or material files. After they are read in, the user can change the specifications and write out new versions of the file within the Matlab code.
 
-### More advanced (C4D)
-Zhenyi Liu has developed a large number of functions that provide detailed control of the scene object and material properties.  These functions typically read into Matlab the critical contents of the sceneName.pbrt file or the geometry or the material files. The user can then change the properties, manipulating objects and materials within the Matlab code.
+These functions are typically applied to files that have been exported from a [Cinema 4d, C4D](https://www.maxon.net/en-us/products/workflow-integration/file-exchange/) plugin provided by the PBRT developers.  An example of a file created this way is in **data/V3/SimpleScene**
 
-These advanced functions are typically applied to sceneName.pbrt files that have been exported from a Cinema 4d (C4D) plugin provided by the PBRT gang.  An example of this type is data/V3/SimpleScene
-
-The output of the plugin is a scene folder for sceneName containing these files:
+The output of the C4D plugin is a folder containing these files:
 
     scene file:     sceneName.pbrt
     geometry file:  sceneName_geometry.pbrt
     materials file: sceneName_material.pbrt
 
-Each of these files also has an 'Include' statement to bring in files from relative sub-directories.  Many of our scenes use this format.  As a result, we have built up many resources by converting graphics assets from other resources into the Cinema4D file format (.XXX), making sure the parts are labeled and the units are correct, and then invoking the PBRT plugin to write out the scene, geometry and material files.
+Each of these files also has an 'Include' statement to bring in files from relative sub-directories.  Many of our scenes use this format.  As a result, we have built up resources by (a) converting graphics assets from other programs into Cinema4D, (b) making sure the parts are labeled and the units are correct, and then (c) invoking the PBRT plugin to write out the scene, geometry and material files.
 
 ## Motivation
 
 ![San Miguel Scene](https://github.com/isetcam/iset3d/wiki/images/sanmiguelRendering.png)
 
-This is an example of a complex scene, one of many, that you will be able to render using the **iset3d** toolbox. The examples in the wiki explain the logic for scenes like this (s_sanmiguel.m) and others. Each scene has its own details, mainly differing in how they set the rendering parameters, but the core ideas are the same.
+This is an example of a complex scene (from PBRT-V2, actually), one of many, that you will be able to render using the **iset3d** toolbox. The examples in the wiki explain the logic for scenes like this (s_sanmiguel.m) and others. Each scene has its own details, mainly differing in how they set the rendering parameters, but the core ideas are the same.
 
 In this section we use the small teapot-area-light data from **iset3d/data/teapot-area**.  This is the simplest logic, based on PBRT Version 2. In the next few months we will replace even these introductory examples with the new Version 3 examples that we have implemented.  We describe more about the Version 3 implementation as we get into the weeds, later in the wiki.
 
