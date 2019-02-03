@@ -1,6 +1,6 @@
 ## PBRT Scene definition
 
-We are now using PBRT V3 as the default method. 
+We are now using PBRT V3 as the default format. 
 
 The minimal input for PBRT-V3 is a scene file.  An example of a PBRT scene file is in **data/V3/teapot/teapot-area-light.pbrt**.  All the information needed for PBRT to render the teapot is included inside that file.
 
