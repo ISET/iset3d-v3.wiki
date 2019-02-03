@@ -1,16 +1,16 @@
 ## Scene formats
 
-We are now using only PBRT V3.  We have not entirely eliminated the V2 conditions, but we plan to remove them soon. 
+We are now using PBRT V3 as the default assumption. We have not entirely eliminated V2, but we plan to remove these calls in the near future. 
 
 ### General 
-In general, PBRT-V3 requires as input only a scene file.  An example of this type is data/V3/teapot.
+The minimal input for PBRT-V3 is a scene file.  An example of a PBRT scene file is in data/V3/teapot/teapot-area-light.pbrt.  Everything needed to render the teapot is included inside that file.
 
-      scene file:     sceneName.pbrt
-
-In these examples, the sceneName.pbrt file usually has include statements that bring in files in relative sub-directories.
+More commonly, however, scene PBRT file (**sceneName.pbrt**) contains include statements that bring in files in relative sub-directories.  The typical files are sceneName_geometry.pbrt, sceneName_material.pbrt. There may also be directories that include resources that are included in the rendering, such as textures and spectral power distributions (spds). Finally, many scenes use special files to define the skymap; these are often **exr** files.
 
 ### More advanced (C4D)
-For more complete control of the scene properties, we use a more complex format that enables us to manipulate objects and materials within the Matlab code. These scenes are typically created as exports from a Cinema 4d (C4D) plugin provided by the PBRT gang.  An example of this type is data/V3/SimpleScene
+Zhenyi Liu has developed a large number of functions that provide detailed control of the scene object and material properties.  These functions typically read into Matlab the critical contents of the sceneName.pbrt file or the geometry or the material files. The user can then change the properties, manipulating objects and materials within the Matlab code.
+
+These advanced functions are typically applied to sceneName.pbrt files that have been exported from a Cinema 4d (C4D) plugin provided by the PBRT gang.  An example of this type is data/V3/SimpleScene
 
 The output of the plugin is a scene folder for sceneName containing these files:
 
@@ -18,7 +18,7 @@ The output of the plugin is a scene folder for sceneName containing these files:
     geometry file:  sceneName_geometry.pbrt
     materials file: sceneName_material.pbrt
 
-Each of these files also has an 'Include' statement to bring in files from relative sub-directories.  At this time, most of our scenes use this format.
+Each of these files also has an 'Include' statement to bring in files from relative sub-directories.  Many of our scenes use this format.  As a result, we have built up many resources by converting graphics assets from other resources into the Cinema4D file format (.XXX), making sure the parts are labeled and the units are correct, and then invoking the PBRT plugin to write out the scene, geometry and material files.
 
 ## Motivation
 
