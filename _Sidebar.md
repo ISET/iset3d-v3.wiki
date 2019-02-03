@@ -1,7 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
 * [Conceptual overview (Rendering)](Conceptual-overview-(Rendering))
-  * [San Miguel example](San-Miguel-example)
   * [Scene (pinhole)](Pinhole-scene)
   * [Material properties](Materials)
   * [Camera position](Camera-position)
@@ -24,5 +23,6 @@
   * [Compute](Cloud-compute)
 
 ***
+* [San Miguel (V2) example](San-Miguel-example)
 * [Notes](Notes)
 * [TODO](TODO)
