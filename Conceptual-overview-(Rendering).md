@@ -3,7 +3,7 @@
 We are now using PBRT V3 as the default assumption. We have not entirely eliminated V2, but we plan to remove these calls in the near future. 
 
 ### General 
-The minimal input for PBRT-V3 is a scene file.  An example of a PBRT scene file is in data/V3/teapot/teapot-area-light.pbrt.  Everything needed to render the teapot is included inside that file.
+The minimal input for PBRT-V3 is a scene file.  An example of a PBRT scene file is in **data/V3/teapot/teapot-area-light.pbrt**.  All the information needed for PBRT to render the teapot is included inside that file.
 
 More commonly, however, scene PBRT file (**sceneName.pbrt**) contains include statements that bring in files in relative sub-directories.  The typical files are sceneName_geometry.pbrt, sceneName_material.pbrt. There may also be directories that include resources that are included in the rendering, such as textures and spectral power distributions (spds). Finally, many scenes use special files to define the skymap; these are often **exr** files.
 
