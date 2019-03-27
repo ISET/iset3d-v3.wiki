@@ -1,7 +1,7 @@
 * [Introduction](Home)
 * [Installation](Installation)
 * [Conceptual overview (Rendering)](Conceptual-overview-(Rendering))
-  * [Scene (pinhole)](Pinhole-scene)
+  * [Getting started](Tutorial-scripts)
   * [Material properties](Materials)
   * [Camera position](Camera-position)
   * [Lighting](Lights)
