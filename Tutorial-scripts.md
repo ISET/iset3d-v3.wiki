@@ -19,8 +19,16 @@ The ISETCam scene output window is this
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/02IntroChessSet.png" width="547" height="396">
 </p>
+
 ## Using Flywheel
 
 [**t_piIntroduction03**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntroduction03.m)
 
-We store many graphics assets in the Flywheel database.  This script shows how to download a file from Flywheel.  This technique is used much more extensively in creating complex driving scenes. This example scene also includes glass and other materials that were created for driving scenes.  The script sets up the glass material and number of bounces to make the glass appear reasonable.
+We store many graphics assets in the Flywheel database.  This script shows how to download a file from Flywheel and use it to create an image. Flywheel is used extensively in creating complex driving scenes. 
+
+This example also includes glass and other materials that were created for driving scenes.  Read the script to see how to set up the glass material and the number of ray bounces to make the glass appear reasonable.
+
+This is one of the three ISETCam scenes output by this script
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/03CombinedSkymaps.png" width="929" height="224">
+</p>
