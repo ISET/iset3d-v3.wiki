@@ -2,7 +2,7 @@
 
 ![San Miguel Scene](https://github.com/isetcam/iset3d/wiki/images/sanmiguelRendering.png)
 
-This is an example of a complex scene, one of many, that you will be able to render using the **iset3d** toolbox. The examples in the wiki explain the logic for scenes like this (s_sanmiguel.m) and others. Each scene has its own details, mainly differing in how they set the rendering parameters, but the core ideas are the same.
+This is an example of a complex scene (from PBRT-V2, actually), one of many, that you will be able to render using the **iset3d** toolbox. The examples in the wiki explain the logic for scenes like this (s_sanmiguel.m) and others. Each scene has its own details, mainly differing in how they set the rendering parameters, but the core ideas are the same.
 
 In this section we use the small teapot-area-light data from **iset3d/data/teapot-area**.  This is the simplest logic, based on PBRT Version 2. In the next few months we will replace even these introductory examples with the new Version 3 examples that we have implemented.  We describe more about the Version 3 implementation as we get into the weeds, later in the wiki.
 

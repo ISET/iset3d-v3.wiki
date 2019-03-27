@@ -1,19 +1,21 @@
-The **iset3d** tools require that you be able to run docker commands on your computer.  We are also enabling methods to use Matlab commands in this toolbox to run the docker commands on a Google Cloud Platform kubernetes (k8s) cluster. 
-
-We think we only rely on Matlab's image processing toolbox.
+The **iset3d** tools have several dependencies that are explained here.  In terms of Matlab, we think we only rely on Matlab's image processing toolbox.
 
 ## Required 
 
 ### Docker
-Please install [docker](https://docs.docker.com/).
+You must be able to run docker commands on your computer. 
 
-### ISETCAM or ISETBIO
-We use **iset3d** with **isetcam** (for engineers working with cameras) or **isetbio** (for scientists and engineers working with human vision). 
+[Docker installation instructions are here](https://docs.docker.com/).
 
-* **isetcam** is downloaded using: ```git clone http://github.com/ISET/isetcam.git```
-* **isetbio** is downloaded using: ```git clone https://github.com/isetbio/isetbio.git```
+### ISETCam or ISETBio
+We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISETBio** (for scientists and engineers working with human vision). 
 
-### JSONIO
+* **ISETCam** is downloaded using: ```git clone http://github.com/ISET/isetcam.git```
+* **ISETBio** is downloaded using: ```git clone https://github.com/isetbio/isetbio.git```
+
+Some scripts require one or the other, and will not run with both.  In that case, use _ieCamOrBio_ to determine which is on your path.
+
+### JSONio
 The Remote Data Toolbox and possibly other portions of the code use Guillaume Flandin's code to read and write JSON files (JSONio).  You can install this toolbox using
 
     git clone https://github.com/gllmflndn/JSONio
@@ -22,14 +24,16 @@ The Remote Data Toolbox and possibly other portions of the code use Guillaume Fl
     
 ### Remote Data Toolbox (optional)
 
-The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is used to store large data files that are not appropriate for inclusion in the pbrt2ISET github repository.  Most people will only need to use these two functions to download files stored on the cloud.
+The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is used to store large data files that are not appropriate for inclusion in the ISET3d or ISETCam github repositories.  Most people will only need to use these two functions to download files stored on the cloud.
 
     piPBRTList;     % Returns the list of current scene names
     piPBRTFetch("sceneName")
 
 ### Scientific Transparency Toolbox
 
-The [scitran](https://github.com/vistalab/scitran) toolbox and its [wiki](https://github.com/vistalab/scitran/wiki) may be useful for managing our assets.
+The [scitran](https://github.com/vistalab/scitran) toolbox and its [wiki](https://github.com/vistalab/scitran/wiki) may be useful for managing our graphics assets.  To use scitran with these assets you must have permission on the stanfordlabs site. 
+
+See the [scitran wiki page](https://github.com/vistalab/scitran/wiki/Installation) for installation instructions.
 
 ### Lightfield Toolbox
 
