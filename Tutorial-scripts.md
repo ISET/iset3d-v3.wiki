@@ -7,7 +7,7 @@ These scripts are intended to clarify the key ISET3d functions.
 [**t_piIntroduction01**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntroduction01.m) - Converts a PBRT teapot scene using pinhole optics, effectively producing an ISETCam scene radiance structure.  If the scene is far away, or largely confined to a narrow plane, then you can use ISETCam optical image methods to convert the scene to an optical image. The ISETCam scene output window is this
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="522" height="417">
+<img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="348" height="278">
 </p>
 
 ## Using Remote Toolbox Data 
@@ -17,18 +17,16 @@ This introduction works with a file that is stored in the Remote Data  Toolbox s
 
 The ISETCam scene output window is this
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/02IntroChessSet.png" width="547" height="396">
+<img src="https://github.com/iset/iset3d/wiki/images/02IntroChessSet.png" width="365" height="264">
 </p>
 
 ## Using Flywheel
 
 [**t_piIntroduction03**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntroduction03.m)
 
-We store many graphics assets in the Flywheel database.  This script shows how to download a file from Flywheel and use it to create an image. Flywheel is used extensively in creating complex driving scenes. 
+We store many graphics assets in the Flywheel database.  This script shows how to download a file from Flywheel and use it to create an image. Flywheel is used extensively in creating complex driving scenes.  This example also includes glass and other materials that were created for driving scenes.  Read the script to see how to set up the glass material and the number of ray bounces to make the glass appear reasonable.
 
-This example also includes glass and other materials that were created for driving scenes.  Read the script to see how to set up the glass material and the number of ray bounces to make the glass appear reasonable.
-
-This is one of the three ISETCam scenes output by this script
+These are the three ISETCam skymap scenes output by this script
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/03CombinedSkymaps.png" width="929" height="224">
 </p>
