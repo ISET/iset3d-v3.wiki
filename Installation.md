@@ -33,10 +33,6 @@ The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is 
 
 The [scitran](https://github.com/vistalab/scitran) toolbox and its [wiki](https://github.com/vistalab/scitran/wiki) may be useful for managing our graphics assets.  To use scitran with these assets you must have permission on the stanfordlabs site. 
 
-We require using at least Version 4.3.2 of the Flywheel Add-On toolbox with scitran.  You can check your version with the command
-
-    stFlywheelSDK('exist')
-
 See the [scitran wiki page](https://github.com/vistalab/scitran/wiki/Installation) for installation instructions.
 
 ### Lightfield Toolbox
