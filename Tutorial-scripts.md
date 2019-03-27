@@ -6,7 +6,9 @@ These scripts are intended to clarify the key ISET3d functions.
 
 [**t_piIntroduction01**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntroduction01.m) - Converts a PBRT teapot scene using pinhole optics, effectively producing an ISETCam scene radiance structure.  If the scene is far away, or largely confined to a narrow plane, then you can use ISETCam optical image methods to convert the scene to an optical image. The ISETCam scene output window is this
 
-![Teapot Scene](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotScene.png)
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="522" height="417">
+</p>
 
 ## Using Remote Toolbox Data 
 
@@ -14,5 +16,11 @@ These scripts are intended to clarify the key ISET3d functions.
 This introduction works with a file that is stored in the Remote Data  Toolbox site where we keep various larger PBRT files.  So you must have that repository on your path. This function shows how to download one of the files and render it (25 sec).
 
 The ISETCam scene output window is this
-![Chess Set](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/02IntroChessSet.png)
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/02IntroChessSet.png" width="547" height="396">
+</p>
+## Using Flywheel
 
+[**t_piIntroduction03**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntroduction03.m)
+
+We store many graphics assets in the Flywheel database.  This script shows how to download a file from Flywheel.  This technique is used much more extensively in creating complex driving scenes. This example scene also includes glass and other materials that were created for driving scenes.  The script sets up the glass material and number of bounces to make the glass appear reasonable.
