@@ -34,6 +34,9 @@ These are the three ISETCam skymap scenes output by this script
 ## Material
 
 ## Asset motion
-
+[**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_assetmotion.m)
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/assetmotion.png" width="771" height="221">
+</p>
 ## Camera motion
 
