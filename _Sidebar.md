@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
-* [Conceptual overview (Rendering)](Conceptual-overview-(Rendering))
+* [Conceptual overview](Conceptual-overview-(Rendering))
   * [Getting started](Tutorial-scripts)
   * [Material properties](Materials)
   * [Camera position](Camera-position)
