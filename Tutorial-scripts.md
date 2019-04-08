@@ -4,8 +4,9 @@ These scripts are intended to clarify the key ISET3d functions.
 
 ## Pinhole optics scene
 
-[**t_piIntro_start**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_start.m) - Illustrates the basic functions of piRead and piWrite. The model is in the simple PBRT teapot scene, which is rendered using pinhole optics. 
-When a pinhole is used, the output is an ISETCam scene radiance structure. The ISETCam scene output window is this
+[**t_piIntro_start**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_start.m) - Illustrates the basic functions of piRead and piWrite. The model is in the simple PBRT teapot scene, which is rendered using pinhole optics. When a pinhole is used, the output is an ISETCam scene radiance structure. 
+
+The ISETCam scene output window is:
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="348" height="278">
@@ -16,7 +17,7 @@ When a pinhole is used, the output is an ISETCam scene radiance structure. The I
 [**t_piIntro_rdt**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_rdt.m)
 We store a number of larger PBRT scenes in the cloud.  We retrieve these using the Remote Data Toolbox. This script illustrates how to download one of the files and render it (25 sec).
 
-The ISETCam scene output window is this
+The ISETCam scene window is:
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/02IntroChessSet.png" width="365" height="264">
 </p>
