@@ -1,6 +1,4 @@
-### Tutorial scripts
-
-These scripts are intended to clarify the key ISET3d functions.
+These scripts introduce new users to the basic ISET3d functions. They cover very simple topics such as downloading data, changing materials, moving assets, and moving the camera.  More detail is provided in the scripts themselves and in to following pages.
 
 ## Pinhole optics scene
 
