@@ -47,6 +47,7 @@ Images - Not yet implemented
 ## Camera motion
 [**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_cameramotion.m). The camera can be assigned a translation or rotation during the simulated 'exposure' opening. This script shows how to set up the camera translation and rotation parameters.
 
+Images not yet implemented.
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/assetmotion.png" width="771" height="221">
 </p>
