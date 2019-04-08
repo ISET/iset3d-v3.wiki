@@ -32,9 +32,8 @@ These are the three ISETCam skymap scenes output by this script
 ## Material
 [**t_piIntro_material**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_material.m). To creaet a variety of scenes for machine-learning, we program changes in object positions and material properties. The SimpleScene example changes an object from a general material (uber) to glass and then to mirror. To render glass and mirror it is important to increase the number of ray bounces, and this is illustrated as well.
 
-Images - Not yet implemented
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/03CombinedSkymaps.png" width="929" height="224">
+<img src="https://github.com/iset/iset3d/wiki/images/04Material.png" width="914" height="230">
 </p>
 
 ## Asset motion
