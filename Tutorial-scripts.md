@@ -25,7 +25,7 @@ The ISETCam scene window is:
 ## Using Flywheel
 [**t_piIntro_flywheel**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_flywheel.m). We store many graphics assets for automotive scenes in a [Flywheel.io](https://flywheel.io) database. By randomly sampling from the assets, we create a large variety of scenes. This script downloads files from Flywheel to create an image. 
 
-These are the three ISETCam skymap scenes output by this script
+The three ISETCam skymap scenes, without the labels, that will appear in the sceneWindow are:
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/03CombinedSkymaps.png" width="929" height="224">
 </p>
@@ -33,7 +33,7 @@ These are the three ISETCam skymap scenes output by this script
 ## Material
 [**t_piIntro_material**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_material.m). To creaet a variety of scenes for machine-learning, we program changes in object positions and material properties. The SimpleScene example changes an object from a general material (uber) to glass and then to mirror. To render glass and mirror it is important to increase the number of ray bounces, and this is illustrated as well. 
 
-The images that will appear in the scene window are:
+The three ISETCam material scenes, without the labels, that will appear in the sceneWindow are:
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/04Material.png" width="914" height="230">
 </p>
@@ -41,7 +41,7 @@ The images that will appear in the scene window are:
 ## Asset motion
 [**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_assetmotion.m).  Individual assets can be assigned a translation or rotation during the simulated 'exposure' opening. In this case, the rays are scattered from the object in several different positions.  This illustrates how to set up the motion parameters.
 
-The images that will appear in the scene window are:
+The two ISETCam asset motion scenes, without the labels, that will appear in the sceneWindow are:
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/assetmotion.png" width="771" height="221">
 </p>
@@ -49,7 +49,7 @@ The images that will appear in the scene window are:
 ## Camera motion
 [**t_piIntro_cameramotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_cameramotion.m). The camera can be assigned a translation or rotation during the simulated 'exposure' opening. This script shows how to set up the camera translation and rotation parameters.
 
-The images that will appear in the scene window are:
+The two ISETCam camera motion scenes, without the labels, that will appear in the sceneWindow are:
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/cameramotion.png" width="992" height="247">
 </p>
