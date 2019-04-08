@@ -22,7 +22,6 @@ The ISETCam scene output window is this
 </p>
 
 ## Using Flywheel
-
 [**t_piIntro_flywheel**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_flywheel.m). We store many graphics assets for automotive scenes in a [Flywheel.io](https://flywheel.io) database. By randomly sampling from the assets, we create a large variety of scenes. This script downloads files from Flywheel to create an image. 
 
 These are the three ISETCam skymap scenes output by this script
@@ -31,8 +30,7 @@ These are the three ISETCam skymap scenes output by this script
 </p>
 
 ## Material
-
-[**t_piIntro_material**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_material.m). To creaet a variety of scenes for machine-learning, we program changes in object positions and material properties,  example also includes glass and other materials that were created for driving scenes.  Read the script to see how to set up the glass material and the number of ray bounces to make the glass appear reasonable.
+[**t_piIntro_material**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_material.m). To creaet a variety of scenes for machine-learning, we program changes in object positions and material properties. The SimpleScene example changes an object from a general material (uber) to glass and then to mirror. To render glass and mirror it is important to increase the number of ray bounces, and this is illustrated as well.
 
 Images - Not yet implemented
 <p align="center">
@@ -40,15 +38,15 @@ Images - Not yet implemented
 </p>
 
 ## Asset motion
-[**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_assetmotion.m)
+[**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_assetmotion.m).  Individual assets can be assigned a translation or rotation during the simulated 'exposure' opening. In this case, the rays are scattered from the object in several different positions.  This illustrates how to set up the motion parameters.
+
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/assetmotion.png" width="771" height="221">
 </p>
 
 ## Camera motion
-[**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_cameramotion.m)
+[**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_cameramotion.m). The camera can be assigned a translation or rotation during the simulated 'exposure' opening. This script shows how to set up the camera translation and rotation parameters.
 
-Not yet implemented.
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/assetmotion.png" width="771" height="221">
 </p>
