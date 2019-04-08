@@ -44,5 +44,11 @@ Images - Not yet implemented
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/assetmotion.png" width="771" height="221">
 </p>
-## Camera motion
 
+## Camera motion
+[**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_cameramotion.m)
+
+Not yet implemented.
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/assetmotion.png" width="771" height="221">
+</p>
