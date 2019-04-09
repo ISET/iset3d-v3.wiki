@@ -17,10 +17,11 @@ The main criteria we apply in developing code for this toolbox are (a) functiona
 
 ### Current status
 
-We now use PBRT Version 3 as the default throughout ISET3d.  At various places it is possible to use Version 2, but this is legacy and headed towards deprecation. 
+We use PBRT Version 3 as the default throughout ISET3d.  We no longer support the V2 legacy functions.
 
-We are developing a tools to store computer graphics assets used by ISET3d in the Flywheel database ('stanfordlabs'). For certain cases, in particular Zhenyi Liu's work on creating complex driving scenes, we interact with the Flywheel database using the Matlab functions in the [**scitran**](https://github.com/vistalab/scitran/wiki) repository.  That part of the system requires that you have a 'stanfordlabs' Flywheel account.
+This [link describing pbrt](https://www.pbrt.org/fileformat-v3.html#overview) is important for understanding the parameters  that control PBRT rendering.
 
-We continue to add functionality into the **vistalab/pbrt-V3-spectral** docker container.  At this time, we are introducing the ability to move the (x,y,z) position of the lens surfaces and to specify many additional properties of a sensor microlens array.
+We continue to add functionality into the **vistalab/pbrt-V3-spectral** docker container.  At this time, we are testing the ability to move the (x,y,z) position of the lens surfaces and to specify additional properties of a sensor microlens array. The stable features are in the main function, and the new features (which we use in the lab) are in the version labeled 'test'.
 
-
+    docker pull vistalab/pbrt-v3-spectral
+    docker pull vistalab/pbrt-v3-spectral:test
