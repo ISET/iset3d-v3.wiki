@@ -5,7 +5,7 @@
   * [Material properties](Materials)
   * [Camera position/motion](Camera-position)
   * [Asset motion](Asset-motion)
-  * [Lighting](Lights)
+  * [Lighting and skymaps](Lights)
   * [Camera lens](Realistic-lens)
   * [Light field](Lightfield)
   * [Pixel labels](Pixel-labels)
