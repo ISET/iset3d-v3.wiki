@@ -3,7 +3,7 @@
 
 The three ISETCam material scenes, without the labels, that will appear in the sceneWindow are:
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/04Material.png" width="914" height="200">
+<img src="https://github.com/iset/iset3d/wiki/images/04Material.png" width="800" height="200">
 </p>
 ***
 
