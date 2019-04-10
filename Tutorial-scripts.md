@@ -10,13 +10,6 @@ The ISETCam scene output window is:
 <img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="348" height="278">
 </p>
 
-## Material
-[**t_piIntro_material**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_material.m). To creaet a variety of scenes for machine-learning, we program changes in object positions and material properties. The SimpleScene example changes an object from a general material (uber) to glass and then to mirror. To render glass and mirror it is important to increase the number of ray bounces, and this is illustrated as well. 
-
-The three ISETCam material scenes, without the labels, that will appear in the sceneWindow are:
-<p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/04Material.png" width="914" height="230">
-</p>
 
 ## Asset motion
 [**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_assetmotion.m).  Individual assets can be assigned a translation or rotation during the simulated 'exposure' opening. In this case, the rays are scattered from the object in several different positions.  This illustrates how to set up the motion parameters.
