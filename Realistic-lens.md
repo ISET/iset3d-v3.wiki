@@ -5,7 +5,6 @@
 
 ***
 [**t_piIntro_lens**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_lens.m).  Illustrates how to create a realistic camera to render an optical image.  This script uses the RDT to download the ChessSet.  It then loads in the lens (dgauss.22deg.50.0mm.dat) and renders three times with three different aperture sizes.
-```
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/depthOfField.png" width="780" height="150">
