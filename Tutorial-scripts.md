@@ -10,16 +10,6 @@ The ISETCam scene output window is:
 <img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="348" height="278">
 </p>
 
-## Using Remote Toolbox Data 
-
-[**t_piIntro_rdt**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_rdt.m)
-We store a number of larger PBRT scenes in the cloud.  We retrieve these using the Remote Data Toolbox. This script illustrates how to download one of the files and render it (25 sec).
-
-The ISETCam scene window is:
-<p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/02IntroChessSet.png" width="365" height="264">
-</p>
-
 ## Material
 [**t_piIntro_material**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_material.m). To creaet a variety of scenes for machine-learning, we program changes in object positions and material properties. The SimpleScene example changes an object from a general material (uber) to glass and then to mirror. To render glass and mirror it is important to increase the number of ray bounces, and this is illustrated as well. 
 
