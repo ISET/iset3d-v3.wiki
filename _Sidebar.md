@@ -4,6 +4,7 @@
   * [Getting started](Tutorial-scripts)
   * [Material properties](Materials)
   * [Camera position](Camera-position)
+  * [Camera and asset motion](Motion)
   * [Lighting](Lights)
   * [Camera lens](Realistic-lens)
   * [Light field](Lightfield)
