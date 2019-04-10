@@ -3,5 +3,5 @@
 
 The two ISETCam asset motion scenes, without the labels, that will appear in the sceneWindow are:
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/motionasset.png" width="771" height="221">
+<img src="https://github.com/iset/iset3d/wiki/images/motionasset.png" width="600" height="221">
 </p>
