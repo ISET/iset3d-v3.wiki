@@ -20,6 +20,11 @@ if ~exist(fname,'file'), error('File not found'); end
 % Read the main scene pbrt file.  Return it as a recipe
 thisR = piRead(fname);
 ```
+
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/depthOfField.png" width="631" height="342">
+</p>
+
 #### Add the lens specification
 Then, we insert a lens by specifying a "realistic" camera type.  The default lens is a double gauss lens file with 12.5 mm focal length; other lenses are defined in [data/lens](https://github.com/RenderToolbox/pbrt2ISET/tree/master/data/lens).  That directory includes both lens files and information about how their focal length varies with object distance.
 
