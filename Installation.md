@@ -12,7 +12,7 @@ We are now relying pbrt version 3 as the default.  The modified docker container
    docker pull vistalab/pbrt-v3-spectral
    docker pull vistalab/pbrt-v3-spectral:test
 ```
-In by late April, we expect to only use the main version, not the test version.
+In late April, we expect to only use the main version, not the test version.
 
 ### ISETCam or ISETBio
 We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISETBio** (for scientists and engineers working with human vision). 
