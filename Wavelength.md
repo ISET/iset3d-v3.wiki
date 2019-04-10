@@ -4,10 +4,8 @@ The scene and oi are always returned with 31 wavelength samples 400:10:700 Durin
 
 Ray tracing through the lens is handled differently. To see why this is necessary, consider that an RGB representation is not adequate because the lens is transparent. To calculate the path of a ray passing through the lens, we must calculate at specific wavelengths and account for the index of refraction of each surface.  We specify the wavelengths used for calculating passage through the lens using
 
-    thisR.set(
+    thisR.set('chromatic aberration',val)
 
-When we render we use only one wavelength (550nm).  The scene and oi wavelengths are converted to the 31 samples from the RGB specifications of the surfaces and the lights.
+If val is true, then chromatic aberration is enabled and measured using 8 bands between 400 and 700nm.  If val is a numeric, say 4, then chromatic aberration is evaluated for val bands.  To turn off chromatic aberration set val to false.  Turning on chromatic aberration slows down the calculation.
 
-To do the ray tracing at multiple wavelengths, we set the recipe parameters.  This is how we get a proper chromatic aberration run.  Show that even when we set the wavelengths to 8 bands, we get back 31 bands.
-
-Should we have a method that pulls out the true wavebands when we run with chromatic aberration?  Setting the number of wavebands to 0 or 1 uses only 1 waveband, and thus no chromatic aberration.  Setting to 2 or more wavebands starts to produce chromatic aberration results.
+Setting the number of wavebands to 0 or 1 uses only 1 waveband, and thus no chromatic aberration.  Setting to 2 or more wavebands starts to produce chromatic aberration results.
