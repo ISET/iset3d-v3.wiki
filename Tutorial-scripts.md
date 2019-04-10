@@ -10,4 +10,9 @@ The ISETCam scene output window is:
 <img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="348" height="278">
 </p>
 
+## Realistic camera with optics scene
+[**t_piIntro_fisheyelens**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_fisheyelens.m)
 
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/fisheyelens.png" width="450" height="300">
+</p>
