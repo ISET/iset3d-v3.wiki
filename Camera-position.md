@@ -13,14 +13,14 @@ lookAt = thisR.get('lookAt');
 % We reset the camera position using the 'from' variable
 thisR.set('from',lookAt.from + [1 0 0]);
 ```
-
-![Teapot view 1](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotView3.png)
-![Teapot view 2](https://github.com/RenderToolbox/pbrt2ISET/wiki/images/teapotView2.png)
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/cameraposition.png" width="600" height="300">
+</p>
 
 ## Camera motion
 [**t_piIntro_cameramotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_cameramotion.m). The camera can be assigned a translation or rotation during the simulated 'exposure' opening. This script shows how to set up the camera translation and rotation parameters.
 
 The three ISETCam camera motion scenes, without the labels, that will appear in the sceneWindow are:
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/motioncamera.png" width="992" height="247">
+<img src="https://github.com/iset/iset3d/wiki/images/motioncamera.png" width="800" height="200">
 </p>
