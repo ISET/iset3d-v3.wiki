@@ -3,6 +3,7 @@
 * [Conceptual overview](Conceptual-overview-(Rendering))
   * [Getting started](Tutorial-scripts)
   * [Material properties](Materials)
+  * [Wavelength samples](Wavelength)
   * [Camera position/motion](Camera-position)
   * [Asset motion](Asset-motion)
   * [Lighting and skymaps](Lights)
