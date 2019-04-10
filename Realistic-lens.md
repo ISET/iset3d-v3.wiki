@@ -22,7 +22,7 @@ thisR = piRead(fname);
 ```
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/depthOfField.png" width="980" height="219">
+<img src="https://github.com/iset/iset3d/wiki/images/aperture1.png" width="980" height="219">
 </p>
 
 #### Add the lens specification
