@@ -13,26 +13,18 @@
 #### The lens specification
 The lenses are stored in [data/lens](https://github.com/RenderToolbox/pbrt2ISET/tree/master/data/lens).  That directory includes both lens files and information about how their focal length varies with object distance.
 
-```
-%% Modify the recipe, thisR, to adjust the rendering
-thisR.set('camera','realistic');
-thisR.set('aperture',2);  % The number of rays should go up with the aperture 
-thisR.set('film resolution',256);
-thisR.set('rays per pixel',128);
-```
 #### Set the focus
-We use autofocus to set up the camera distance
+For this particular case, we wanted to hold the focus on the pawn in the image
+
+    thisR.set('focus distance',0.45);
+
+We can also use autofocus to set up the camera distance
 ```
 % We need to move the camera far enough away so we get a decent view.
 objDist = thisR.get('object distance');
 thisR.set('object distance',3.5*objDist);
 thisR.set('autofocus',true);
 ```
-
-But for this particular case, we wanted to hold the focus on the pawn in the image, so we set
-
-    thisR.set('focus distance',0.45);
-
 
 ## Wavelength
 
