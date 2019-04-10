@@ -20,14 +20,6 @@ The ISETCam scene window is:
 <img src="https://github.com/iset/iset3d/wiki/images/02IntroChessSet.png" width="365" height="264">
 </p>
 
-## Using Flywheel
-[**t_piIntro_flywheel**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_flywheel.m). We store many graphics assets for automotive scenes in a [Flywheel.io](https://flywheel.io) database. By randomly sampling from the assets, we create a large variety of scenes. This script downloads files from Flywheel to create an image. 
-
-The three ISETCam skymap scenes, without the labels, that will appear in the sceneWindow are:
-<p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/03CombinedSkymaps.png" width="929" height="224">
-</p>
-
 ## Material
 [**t_piIntro_material**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_material.m). To creaet a variety of scenes for machine-learning, we program changes in object positions and material properties. The SimpleScene example changes an object from a general material (uber) to glass and then to mirror. To render glass and mirror it is important to increase the number of ray bounces, and this is illustrated as well. 
 
