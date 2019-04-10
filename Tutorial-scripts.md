@@ -7,7 +7,7 @@ These scripts introduce new users to the basic ISET3d functions. They cover very
 The ISETCam scene output window is:
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="348" height="278">
+<img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="450" height="350">
 </p>
 
 ## Realistic camera with optics
