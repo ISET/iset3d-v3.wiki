@@ -18,10 +18,3 @@ The two ISETCam asset motion scenes, without the labels, that will appear in the
 <img src="https://github.com/iset/iset3d/wiki/images/motionasset.png" width="771" height="221">
 </p>
 
-## Camera motion
-[**t_piIntro_cameramotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_cameramotion.m). The camera can be assigned a translation or rotation during the simulated 'exposure' opening. This script shows how to set up the camera translation and rotation parameters.
-
-The three ISETCam camera motion scenes, without the labels, that will appear in the sceneWindow are:
-<p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/motioncamera.png" width="992" height="247">
-</p>
