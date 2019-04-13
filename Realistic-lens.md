@@ -10,6 +10,8 @@
 <img src="https://github.com/iset/iset3d/wiki/images/depthOfField.png" width="780" height="150">
 </p>
 
+(To view this picture in more detail, you can save it into PowerPoint or Keynote.  The web browser view is diminished a bit).
+
 #### The lens specification
 The lenses are stored in [data/lens](https://github.com/RenderToolbox/pbrt2ISET/tree/master/data/lens).  That directory includes both lens files and information about how their focal length varies with object distance.
 
