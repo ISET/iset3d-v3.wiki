@@ -1,3 +1,35 @@
+For microlens we need a version of pbrt-v3-spectral after May 31, 2019. 
+We convert a normal lens file into a microlens file using the lenstool inside of the docker container.
+
+    docker run lenstool insertmicrolens mainLens.JSON microLens.JSON outputOfCombined.JSON <parameters>
+
+To see the options run
+
+    docker run vistalab/pbrt-v3-spectral lenstool
+
+The options are printed to your screen as
+
+```
+usage: lenstool <command> [options] <filenames...>
+
+commands: convert insertmicrolens
+
+convert options:
+    --inputscale <n>    Input units per mm (which are used in the output). Default: 1.0
+    --implicitdefaults  Omit fields from the json file if they match the defaults.
+
+insertmicrolens options:
+    --xdim <n>             How many microlenses span the X direction. Default: 16
+    --ydim <n>             How many microlenses span the Y direction. Default: 16
+    --filmwidth <n>        Width of target film in mm. Default: 20.0
+    --filmheight <n>       Height of target film in mm. Default: 20.0
+    --filmtolens <n>       Distance from film to back of main lens system (in mm). Default: 50.0
+    --filmtomicrolens <n>  Distance from film to back of microlens. Default: 0.0 
+```
+The 'convert' option converts old 'dat' format lens files to the newer 'JSON' format.
+
+The insertmicrolens adds an array of microlenses, as illustrated below.
+
 **s_piReadRenderLF** - Script illustrating how to build a light field camera simulation
 
 ***
