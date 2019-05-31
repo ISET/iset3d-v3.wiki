@@ -1,8 +1,6 @@
 For microlens we need a version of pbrt-v3-spectral after May 31, 2019. 
 We convert a normal lens file into a microlens file using the lenstool inside of the docker container.
 
-    docker run lenstool insertmicrolens mainLens.JSON microLens.JSON outputOfCombined.JSON <parameters>
-
 To see the options run
 
     docker run vistalab/pbrt-v3-spectral lenstool
@@ -29,6 +27,19 @@ insertmicrolens options:
 The 'convert' option converts old 'dat' format lens files to the newer 'JSON' format.
 
 The insertmicrolens adds an array of microlenses, as illustrated below.
+
+### Examples
+
+The lenstool takes an existing mainLens in JSON format and a definition of the microlens, which is usually quite simple such as a lens with a spherical and flat surface, and inserts the microlens definition into the imaging lens at multiple positions as defined by the parameters
+
+    docker run lenstool insertmicrolens mainLens.JSON microLens.JSON outputOfCombined.JSON <parameters>
+
+To create an lens with the double Gauss lens and an array of 256 x 256 microlenses over the sensor surface, for example, we would use the command
+
+    docker run lenstool insertmicrolens dgauss.22deg.100.0mm.json 2elLens.json outputOfCombined.JSON <parameters>
+
+[This paper has some dimensions](https://www.osapublishing.org/DirectPDFAccess/A259CD22-0533-36C3-A78BEACF0F37266C_196475/oe-18-6-5861.pdf?da=1&id=196475&seq=0&mobile=no)
+***
 
 **s_piReadRenderLF** - Script illustrating how to build a light field camera simulation
 
