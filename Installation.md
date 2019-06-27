@@ -7,7 +7,9 @@ You must be able to run docker commands on your computer.
 
 [Docker installation instructions are here](https://docs.docker.com/).
 
-We are now relying pbrt version 3 as the default.  The modified docker containers that we use can be downloaded from dockhub this way:
+The tutorial ISET3d scrips should automatically pull the correct docker container, as long as you have Docker installed and running on your machine. 
+
+We are now relying PBRT version 3 as the default.  The modified docker containers that we use can be downloaded from dockhub directly using the following commands:
 ```
    docker pull vistalab/pbrt-v3-spectral
    docker pull vistalab/pbrt-v3-spectral:test
@@ -31,7 +33,7 @@ The Remote Data Toolbox and possibly other portions of the code use Guillaume Fl
     
 ### Remote Data Toolbox (optional)
 
-The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is used to store large data files that are not appropriate for inclusion in the ISET3d or ISETCam github repositories.  Most people will only need to use these two functions to download files stored on the cloud.
+The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is used to store large data files that are not appropriate for inclusion in the ISET3d or ISETCam github repositories. Most people will only need to use these two functions to download files stored on the cloud. 
 
     piPBRTList;     % Returns the list of current scene names
     piPBRTFetch("sceneName")
