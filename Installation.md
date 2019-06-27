@@ -36,6 +36,8 @@ The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is 
     piPBRTList;     % Returns the list of current scene names
     piPBRTFetch("sceneName")
 
+The Remote Data Toolbox requires Java JDK/JRE to be installed. The most recent version does not seem to work with the version of Gradle used with the toolbox. If you run into gradle errors, try uninstalling your current version of JDK/JRE and install [version 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
+
 ### Scientific Transparency Toolbox
 
 The [scitran](https://github.com/vistalab/scitran) toolbox and its [wiki](https://github.com/vistalab/scitran/wiki) may be useful for managing our graphics assets.  To use scitran with these assets you must have permission on the stanfordlabs site. 
