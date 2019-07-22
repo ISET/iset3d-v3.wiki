@@ -12,7 +12,7 @@ Unfortunately, C4D is not open-source and you will need a license to run it. If 
 
 ### C4D to PBRT exporter ###
 
-We have made some modifications to the C4D exporter to write PBRT files in an ISET3d compatible format. You can download our modified exporter [here](https://drive.google.com/open?id=1s1ksdh2dEKqJkVLMKoPGeQDuboDDlpKn). Unzip the folder and place it in the plugins folder for C4D. On my OSX machine, I would put it in: `⁨Applications⁩/MAXON⁩/⁨Cinema 4D R19 Student⁩/plugins⁩`. If you already have C4D open, exit and reopen so the plugin is run properly.
+We have made some modifications to the C4D exporter to write PBRT files in an ISET3d compatible format. You can download our modified exporter [here](https://drive.google.com/open?id=1s1ksdh2dEKqJkVLMKoPGeQDuboDDlpKn). Unzip the folder and place it in the plugins folder for C4D. On my OSX machine, I would put it in: `⁨Applications⁩/MAXON⁩/⁨Cinema 4D R19 Student⁩/plugins⁩`. If you already have C4D open, exit and reopen so the plugin is run properly. You should see an `Export to PBRT...` option in the `Plugins` tab on the top of the program. 
 
 # Create a scene
 
@@ -53,6 +53,18 @@ Now the viewport matches the camera view.
 ![](https://i.imgur.com/PBFnQkp.png)
 
 # Export to PBRT
+
+Click `Export to PBRT...` in the `Plugins` tab. 
+
+![](https://i.imgur.com/EfYZ8Xa.png)
+
+Make sure the `Mode` is set to `Export`. You can leave everything else as default. The Renderer path can be left empty, since we are not yet rendering using PBRT (that will be done within ISET3d). 
+
+![](https://i.imgur.com/87ZhztZ.png)
+
+Hit the start button and write the PBRT file out to a chosen folder. You should get three files out: XXX.pbrt, XXX_geometry.pbrt, and XXX_materials.pbrt. The first is the main PBRT rendering script, the latter two hold the geometry and material information and are linked to XXX.pbrt. Be sure all three files always stay together in the same folder.
+
+
 
 
 
