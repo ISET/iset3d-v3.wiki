@@ -20,4 +20,22 @@ I've created a simple scene shown below. There are three simple objects, a gray 
 
 ![](https://i.imgur.com/bUDKkyK.png)
 
+### Scene Scale ###
+
+Having the correct scene scale is _very_ important to getting the scene rendered correctly. In fact, it is the most common error I make when my scene is not rendering as expected! ISET3d and PBRT expect that each "unit" in the C4D scene corresponds to 1 meter. This requires you to check two things. 
+
+First note that the C4D project has the right unit settings. This is important, since the exporter will convert to meters if the units are not set correctly. (So if you assume everything is set in meters but the project is set to cm, the whole scene will be incorrectly scaled 100x.) Go to `Edit -> Project Settings` and check the scale as shown in the red circle below:
+
+![](https://i.imgur.com/PA1jEEA.png)
+
+If you mistakenly created the scene under the wrong project scale, you can hit the `Scale Project...` and put in the multiplier that you want to apply to the entire scene. 
+
+The second thing to check is the grid spacing in the viewport. Make sure it is a reasonable number that corresponds to how you want your scene scaled. See the red circle below:
+
+![](https://i.imgur.com/AeQ6T94.png)
+
+
+
+
+
 
