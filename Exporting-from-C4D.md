@@ -1,4 +1,4 @@
-PBRT represents its scenes using text files. This often makes it very difficult to create new scenes to render using PBRT and ISET3d. To overcome this, we create new scenes using Cinema4D and export them to a PBRT/ISET3d compatible format using an exporter. Below we walk through the steps needed to create and export a scene in C4D. 
+PBRT represents its scenes using text files. This often makes it very difficult to create new scenes to render using PBRT and ISET3d. To overcome this, we create new scenes using Cinema4D (C4D) and export them to a PBRT/ISET3d compatible format using an exporter. In this wiki page, we walk through the steps needed to create and export a scene in C4D. 
 
 # Setup
 
