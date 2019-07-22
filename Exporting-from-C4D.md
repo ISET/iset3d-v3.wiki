@@ -20,7 +20,7 @@ I've created a simple scene shown below. There are three simple objects, a gray 
 
 ![](https://i.imgur.com/bUDKkyK.png)
 
-### Scene Scale ###
+### Scene Scale (very important!) ###
 
 Having the correct scene scale is _very_ important to getting the scene rendered correctly. In fact, it is the most common error I make when my scene is not rendering as expected! ISET3d and PBRT expect that each "unit" in the C4D scene corresponds to 1 meter. This requires you to check two things. 
 
@@ -33,6 +33,26 @@ If you mistakenly created the scene under the wrong project scale, you can hit t
 The second thing to check is the grid spacing in the viewport. Make sure it is a reasonable number that corresponds to how you want your scene scaled. See the red circle below:
 
 ![](https://i.imgur.com/AeQ6T94.png)
+
+### Camera Location (also important!) ###
+
+By default, the exporter will put the PBRT camera to match your current viewport. In other words, the PBRT scene will generally look the way your viewport looks in C4D. You have two options, you can move the viewport to the angle you want your scene to be rendered. Or if you'd like to be more exact, you can create a camera object in C4D and lock your viewport to the C4D camera.
+
+For this scene, we want the camera to be at the origin looking down the z-axis. I've put in a camera object in C4D that matches what we want:
+
+![](https://i.imgur.com/CGXx7eC.png)
+
+(Your camera representation in the viewport might look a bit strange due to the scene scaling, but we just want it to be oriented int he right direction.)
+
+To lock your viewport to the camera, you can hit `Cameras -> Use Camera --> [Your Camera Name]`. See below:
+
+![](https://i.imgur.com/C0rG7zo.png)
+
+Now the viewport matches the camera view.
+
+![](https://i.imgur.com/PBFnQkp.png)
+
+# Export to PBRT
 
 
 
