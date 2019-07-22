@@ -74,14 +74,14 @@ However, one should be careful about modifying these text files directly when us
 
 # Reading and Rendering in ISET3d
 
-You can find the C4D file and the exported PBRT files from this example [here](https://drive.google.com/open?id=1FJ70JfT4_iLlrm05Hjnw7sR-NUygT2VD).
+You can find the C4D file and the exported PBRT files from this example [here](https://drive.google.com/open?id=1FJ70JfT4_iLlrm05Hjnw7sR-NUygT2VD). The next step is to import the newly created PBRT files into ISET3d, where they will be converted into an ISET3d "renderRecipe." The renderRecipe class allow us to easily read and modify all aspects of rendering associated with a PBRT file, from the camera to the assets, programmatically within MATLAB. 
 
-I've written a tutorial scene that demonstrates reading in these PBRT files, doing some final (required!) modifications, and rendering using ISET3d. You can find the tutorial in the repository [here](https://github.com/ISET/iset3d/blob/master/tutorials/cinema4d/t_renderC4DScene.m).
+I've written a tutorial scene that demonstrates reading in these PBRT files, doing some final modifications, and rendering using ISET3d. [You can find the tutorial in the repository here](https://github.com/ISET/iset3d/blob/master/tutorials/cinema4d/t_renderC4DScene.m).
 
-We recommend reading through the tutorial to see how to render your new PBRT file using ISET3d. The tutorial goes over the following steps:
+We recommend reading through the above tutorial to see how to render your new PBRT file using ISET3d. The tutorial goes over the following steps:
 1. Read the newly exported `XXX.pbrt` files into ISET3d.
 2. Modify the exporter's default lighting.
-3. Adjust the rendering parameters (lower resolution and quality for faster rendering).
+3. Adjust the rendering parameters.
 4. Change the camera to a perspective/thin lens camera and adjust its focus and aperture.
 5. Render twice, once with the camera focused at the red cube. The second with the focus adjusted to the blue torus.
 
