@@ -24,7 +24,7 @@ I've created a simple scene shown below. There are three simple objects, a gray 
 
 Having the correct scene scale is _very_ important to getting the scene rendered correctly. In fact, when my exported scene is rendering strangely or not at all, 9/10 times it's a scaling error. ISET3d and PBRT expect that each "unit" in the C4D scene corresponds to 1 meter. This requires you to check two things. 
 
-Check that your C4D project has the right `Project Scale` settings. This is important, since the exporter automatically convert to meters depending on what the scale setting is. This can lead to a lot of confusion; for example you might assume everything is set in meters but the project is set to centimeters. When exporting, the whole scene will then be incorrectly scaled 100x.
+Check that your C4D project has the right `Project Scale` settings. This is important, since the exporter automatically convert to meters depending on what the scale setting is. This can lead to a lot of confusion; you might build everything under the impression that things are set to meters, but the project is actually set to centimeters. When exporting, the whole scene will then be automatically and incorrectly scaled 100x.
 
 Go to `Edit -> Project Settings` and check the scale as shown in the red circle below:
 
@@ -32,19 +32,19 @@ Go to `Edit -> Project Settings` and check the scale as shown in the red circle 
 
 If you mistakenly created the scene under the wrong project scale, you can hit the `Scale Project...` and put in the multiplier that you want to apply to the entire scene. 
 
-The second thing to check is the grid spacing in the viewport. Make sure it is a reasonable number that corresponds to how you want your scene scaled. See the red circle below:
+The second thing to double-check is the grid spacing in the viewport. Make sure it is a reasonable number that corresponds to how you want your scene scaled. See the red circle below:
 
 ![](https://i.imgur.com/AeQ6T94.png)
-
+ 
 ### Camera Location (also important!) ###
 
 By default, the exporter will put the PBRT camera to match your current viewport. In other words, the PBRT scene will generally look the way your viewport looks in C4D. You have two options, you can move the viewport to the angle you want your scene to be rendered. Or if you'd like to be more exact, you can create a camera object in C4D and lock your viewport to the C4D camera.
 
-For this scene, we want the camera to be at the origin looking down the z-axis. I've put in a camera object in C4D that matches what we want:
+For this scene, I want the camera to be at the origin and looking down the z-axis. I've put in a camera object in C4D that matches what I want:
 
 ![](https://i.imgur.com/CGXx7eC.png)
 
-(Your camera representation in the viewport might look a bit strange due to the scene scaling, but we just want it to be oriented int he right direction.)
+(Your camera representation in the viewport might look a bit strange due to the scene scaling and the default C4D settings for its focal length and size, but right now we only care for its orientation and position.)
 
 To lock your viewport to the camera, you can hit `Cameras -> Use Camera --> [Your Camera Name]`. See below:
 
@@ -72,13 +72,13 @@ Feel free to open these files in any text editor to take a look at them. If you 
 
 Not all C4D parameters are "export-able" to PBRT. Only basic parameters are directly translated to PBRT, the rest are often filled with generic values. Because of this, your scene may not render the same in PBRT as it does in C4D. However, the geometry and basic material properties should be translated to PBRT, which are the most important pieces of the scene. Often times, we tweak scenes manually after exporting to get the best-looking scenes possible. 
 
-However, one should be careful about modifying these text files directly when using ISET3d. We rely on the syntax formatting of these PBRT files when parsing in ISET3d, if you modify them incorrectly there is a chance the parser may not be able to interpret them anymore. 
+However, one should be careful about modifying the text files directly and outside of ISET3d. We rely on the syntax formatting of these PBRT files when parsing in ISET3d, so if they are modified "incorrectly" there is a chance the ISET3d parser may not be able to interpret them anymore. 
 
 # Reading and Rendering in ISET3d
 
-You can find the C4D file and the exported PBRT files from this example [here](https://drive.google.com/open?id=1FJ70JfT4_iLlrm05Hjnw7sR-NUygT2VD). The next step is to import the newly created PBRT files into ISET3d, where they will be converted into an ISET3d "renderRecipe." The renderRecipe class allow us to easily read and modify all aspects of rendering associated with a PBRT file, from the camera to the assets, programmatically within MATLAB. 
+You can find the C4D file and the exported PBRT files from this example [here](https://drive.google.com/open?id=1FJ70JfT4_iLlrm05Hjnw7sR-NUygT2VD). The next step is to import the newly created PBRT files into ISET3d, where they will be converted into an ISET3d "renderRecipe." The renderRecipe class allow us to programmatically read and modify all aspects of rendering associated with a PBRT file, from the camera to the assets, all within MATLAB. 
 
-I've written a tutorial scene that demonstrates reading in these PBRT files, doing some final modifications, and rendering using ISET3d. [You can find the tutorial in the repository here](https://github.com/ISET/iset3d/blob/master/tutorials/cinema4d/t_renderC4DScene.m).
+I've written a tutorial scene that demonstrates reading in the above PBRT files, doing some final modifications, and rendering using ISET3d. [You can find the tutorial in the repository here](https://github.com/ISET/iset3d/blob/master/tutorials/cinema4d/t_renderC4DScene.m).
 
 We recommend reading through the above tutorial to see how to render your new PBRT file using ISET3d. The tutorial goes over the following steps:
 1. Read the newly exported `XXX.pbrt` files into ISET3d.
