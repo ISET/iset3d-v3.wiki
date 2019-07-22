@@ -18,5 +18,7 @@ We have made some modifications to the C4D exporter to write PBRT files in an IS
 
 I've created a simple scene shown below. There are three simple objects, a gray plane, a red cube, and a blue torus. The gray plane is placed 2 meters away from the origin, along the z-axis. The red cube is 1 meter away, and the blur torus is 1.5 meters away. 
 
+![](https://imgur.com/bUDKkyK)
+
 
 
