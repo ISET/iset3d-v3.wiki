@@ -10,7 +10,7 @@ C4D is a popular 3D modeling program. We use it over other 3D modeling programs 
 
 Unfortunately, C4D is not open-source and you will need a license to run it. If you are a student, you can get [a free academic license](https://www.maxon.net/en-us/training/educational-solutions/educational-solutions/students/). Otherwise, you might try getting [a trial version](https://www.maxon.net/en-us/try/demo-download/). The trial version does not allow you to save, but you can still create scenes and export them into PBRT as long as you do it in one sitting.
 
-Update 7/22/19: Unfortunately C4D's update to R20 has made all third-party plugins incompatible without potentially extensive changes and recompilation to the code. You may need to hunt down a version of R19 - otherwise we are working on either updating the exporter or finding a potential alternate (Blender2PBRT being one we are currently investigating.) 
+**Update 7/22/19:** Unfortunately C4D's update to R20 has made all third-party plugins incompatible without potentially extensive changes and recompilation to the code. You may need to hunt down a version of R19 - otherwise we are working on either updating the exporter or finding a potential alternate (Blender2PBRT being one we are currently investigating.) 
 
 ### C4D to PBRT exporter ###
 
