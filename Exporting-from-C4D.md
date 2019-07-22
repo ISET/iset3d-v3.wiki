@@ -14,4 +14,9 @@ Unfortunately, C4D is not open-source and you will need a license to run it. If 
 
 We have made some modifications to the C4D exporter to write PBRT files in an ISET3d compatible format. You can download our modified exporter [here](https://drive.google.com/open?id=1s1ksdh2dEKqJkVLMKoPGeQDuboDDlpKn). Unzip the folder and place it in the plugins folder for C4D. On my OSX machine, I would put it in: `⁨Applications⁩/MAXON⁩/⁨Cinema 4D R19 Student⁩/plugins⁩`. If you already have C4D open, exit and reopen so the plugin is run properly.
 
+# Create a scene
+
+I've created a simple scene shown below. There are three simple objects, a gray plane, a red cube, and a blue torus. The gray plane is placed 2 meters away from the origin, along the z-axis. The red cube is 1 meter away, and the blur torus is 1.5 meters away. 
+
+
 
