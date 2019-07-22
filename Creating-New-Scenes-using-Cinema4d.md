@@ -87,6 +87,10 @@ We recommend reading through the above tutorial to see how to render your new PB
 4. Change the camera to a perspective/thin lens camera and adjust its focus and aperture.
 5. Render twice, once with the camera focused at the red cube. The second with the focus adjusted to the blue torus.
 
+You should end up with the following two renders after running the tutorial:
+![](https://i.imgur.com/qEimOww.png)
+![](https://i.imgur.com/vA6LTR4.png)
+
 
 
 
