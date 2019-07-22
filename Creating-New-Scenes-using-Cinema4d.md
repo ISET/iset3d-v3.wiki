@@ -66,7 +66,7 @@ Make sure the `Mode` is set to `Export`. You can leave everything else as defaul
 
 Hit the start button and write the PBRT file out to a chosen folder. You should get three files out: `XXX.pbrt`, `XXX_geometry.pbrt`, and `XXX_materials.pbrt` ("XXX" being your chosen output name - I used "testScene"). The first is the main PBRT rendering script, the latter two hold the geometry and material information and are linked to `XXX.pbrt`. Be sure all three files always stay together in the same folder.
 
-Feel free to open these files in any text editor to take a look at them. If you are familiar with the PBRT syntax, you will notice that the camera location is stored in the `Transform` line in `XXX.pbrt`. You will also notice that the materials you defined in C4D are all written out to `XXX_materials.pbrt`. Each material name is referenced in `XXX_geometry.pbrt`, and both files are included in the `XXX.pbrt` file. 
+Feel free to open these files in any text editor to take a look at them. If you are familiar with the PBRT syntax, you will notice that the camera location is stored in the `Transform` line in `XXX.pbrt`. You will also notice that the materials you defined in C4D are all written out to `XXX_materials.pbrt`. Each material name is referenced in `XXX_geometry.pbrt`, and both files are included in the `XXX.pbrt` file. If you want a quick method to understand a particular parameter in PBRTv3, take a look at the file format overview [here](https://www.pbrt.org/fileformat-v3.html#overview). 
 
 ### A note on C4D parameters ###
 
