@@ -38,7 +38,7 @@ The second thing to double-check is the grid spacing in the viewport. Make sure 
  
 ### Camera Location (also important!) ###
 
-By default, the exporter will match the exported PBRT camera to your current viewport. In other words, the PBRT scene will generally look the way your viewport looks in C4D. You have two options, you can move the viewport to the angle you want your scene to be rendered. Or if you'd like to be more exact, you can create a camera object in C4D and lock your viewport to the C4D camera.
+By default, the exporter will match the exported PBRT camera location to your current viewport. In other words, the PBRT scene will generally look the way your viewport looks in C4D. You have two options, you can move the viewport to the angle you want your scene to be rendered. Or if you'd like to be more exact, you can create a camera object in C4D and lock your viewport to the C4D camera.
 
 For this scene, I want the camera to be at the origin and looking down the z-axis. I've put in a camera object in C4D that matches what I want:
 
