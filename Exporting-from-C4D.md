@@ -62,7 +62,7 @@ Make sure the `Mode` is set to `Export`. You can leave everything else as defaul
 
 ![](https://i.imgur.com/87ZhztZ.png)
 
-Hit the start button and write the PBRT file out to a chosen folder. You should get three files out: `XXX.pbrt`, `XXX_geometry.pbrt`, and `XXX_materials.pbrt` ("XXX" being your chosen output name). The first is the main PBRT rendering script, the latter two hold the geometry and material information and are linked to `XXX.pbrt`. Be sure all three files always stay together in the same folder.
+Hit the start button and write the PBRT file out to a chosen folder. You should get three files out: `XXX.pbrt`, `XXX_geometry.pbrt`, and `XXX_materials.pbrt` ("XXX" being your chosen output name - I used "testScene"). The first is the main PBRT rendering script, the latter two hold the geometry and material information and are linked to `XXX.pbrt`. Be sure all three files always stay together in the same folder.
 
 Feel free to open these files in any text editor to take a look at them. If you are familiar with the PBRT syntax, you will notice that the camera location is stored in the `Transform` line in `XXX.pbrt`. You will also notice that the materials you defined in C4D are all written out to `XXX_materials.pbrt`. Each material name is referenced in `XXX_geometry.pbrt`, and both files are included in the `XXX.pbrt` file. 
 
@@ -76,7 +76,16 @@ However, one should be careful about modifying these text files directly when us
 
 You can find the C4D file and the exported PBRT files from this example [here](https://drive.google.com/open?id=1FJ70JfT4_iLlrm05Hjnw7sR-NUygT2VD).
 
-I've written a tutorial scene that demonstrates reading in these PBRT files, doing some last minute modifications, and rendering using ISET3d. You can find the tutorial in the repository here. 
+I've written a tutorial scene that demonstrates reading in these PBRT files, doing some final (required!) modifications, and rendering using ISET3d. You can find the tutorial in the repository [here](https://github.com/ISET/iset3d/blob/master/tutorials/cinema4d/t_renderC4DScene.m).
+
+We recommend reading through the tutorial to see how to render your new PBRT file using ISET3d. The tutorial goes over the following steps:
+1. Read the newly exported `XXX.pbrt` files into ISET3d.
+2. Modify the exporter's default lighting.
+3. Adjust the rendering parameters (lower resolution and quality for faster rendering).
+4. Change the camera to a perspective/thin lens camera and adjust its focus and aperture.
+5. Render twice, once with the camera focused at the red cube. The second with the focus adjusted to the blue torus.
+
+
 
 
 
