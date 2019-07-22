@@ -22,9 +22,11 @@ I've created a simple scene shown below. There are three simple objects, a gray 
 
 ### Scene Scale (very important!) ###
 
-Having the correct scene scale is _very_ important to getting the scene rendered correctly. In fact, it is the most common error I make when my scene is not rendering as expected! ISET3d and PBRT expect that each "unit" in the C4D scene corresponds to 1 meter. This requires you to check two things. 
+Having the correct scene scale is _very_ important to getting the scene rendered correctly. In fact, when my exported scene is rendering strangely or not at all, 9/10 times it's a scaling error. ISET3d and PBRT expect that each "unit" in the C4D scene corresponds to 1 meter. This requires you to check two things. 
 
-First note that the C4D project has the right unit settings. This is important, since the exporter will convert to meters if the units are not set correctly. (So if you assume everything is set in meters but the project is set to cm, the whole scene will be incorrectly scaled 100x.) Go to `Edit -> Project Settings` and check the scale as shown in the red circle below:
+Check that your C4D project has the right `Project Scale` settings. This is important, since the exporter automatically convert to meters depending on what the scale setting is. This can lead to a lot of confusion; for example you might assume everything is set in meters but the project is set to centimeters. When exporting, the whole scene will then be incorrectly scaled 100x.
+
+Go to `Edit -> Project Settings` and check the scale as shown in the red circle below:
 
 ![](https://i.imgur.com/PA1jEEA.png)
 
