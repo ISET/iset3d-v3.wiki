@@ -21,6 +21,7 @@
   * [Recipes](Recipe-class)
   * [Object transforms](Object-transforms)
   * [Scene Library](3D-scene-library)
+  * [Creating New Scenes](Exporting-from-C4D)
 * [Cloud overview](Cloud-overview)
   * [Remote Data Toolbox](Cloud-data)
   * [Compute](Cloud-compute)
