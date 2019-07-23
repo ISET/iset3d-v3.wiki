@@ -22,7 +22,7 @@ If you already have C4D open, exit and reopen so the plugin is run properly. You
 
 # Create a scene
 
-I've created a simple scene shown below. There are three simple objects, a gray plane, a red cube, and a blue torus. The gray plane is placed 2 meters away from the origin, along the z-axis. The red cube is 1 meter away, and the blur torus is 1.5 meters away. You can download of this C4D file near the end of this page. 
+I've created a simple scene shown below. There are three simple objects, a gray plane, a red cube, and a blue torus. The gray plane is placed 2 meters away from the origin, along the z-axis. The red cube is 1 meter away, and the blur torus is 1.5 meters away. You can download a copy of this C4D file near the end of this page. 
 
 ![](https://i.imgur.com/bUDKkyK.png)
 
