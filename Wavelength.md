@@ -14,7 +14,7 @@ Notice that even though we have a small number of bands for the chromatic aberra
 
 ### Additional Discussion ### 
 
-_The following was written as a response to a reviewer's question. It's an alternative explanation as to why we use these "chromatic aberration" bands, and how many are necessary. _
+_The following was written as a response to a reviewer's question. It's an alternative explanation as to why we use these "chromatic aberration" bands, and how many are necessary._
 
 For most aspects of rendering using PBRT, we use a sampling density of 32 wavelengths between 400 and 700 nm. This includes how we represent material reflectance, light spectra, and the rendered retinal irradiance. However, when tracing through the lens, we do not always trace with 32 different wavelength samples. This is because of the high computational cost; instead of tracing a single ray through the lens system, we would have to spawn 32 new rays, each associated with a different wavelength. This would make the rendering approximately 32 times slower.
 
