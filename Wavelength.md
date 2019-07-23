@@ -12,9 +12,13 @@ Setting the number of wavebands to 0 or 1 uses only 1 waveband, and thus no chro
 
 Notice that even though we have a small number of bands for the chromatic aberration calculation, we are still returned 31 wavelength bands in the oi.
 
-# Additional discussion on the purpose of "chromatic aberration" bands # 
+### Additional Discussion ### 
+
+_The following was written as a response to a reviewer's question. It's an alternative explanation as to why we use these "chromatic aberration" bands, and how many are necessary. _
+
 For most aspects of rendering using PBRT, we use a sampling density of 32 wavelengths between 400 and 700 nm. This includes how we represent material reflectance, light spectra, and the rendered retinal irradiance. However, when tracing through the lens, we do not always trace with 32 different wavelength samples. This is because of the high computational cost; instead of tracing a single ray through the lens system, we would have to spawn 32 new rays, each associated with a different wavelength. This would make the rendering approximately 32 times slower.
- 	Tracing wavelength by wavelength through the optics is necessary for modeling chromatic aberration effects in the lens system. At the same time, we do not expect a 450 nm ray to follow a radically different path through the lens than a 460 nm ray. Given the computational overhead of tracing multiple rays of different wavelengths through the lens, we typically assume that a certain “band” of wavelengths will follow the same path through the lens. For example, we might assume that all wavelengths from 400 to 500 nm would follow the same path as a 450 nm ray. 
+
+Tracing wavelength by wavelength through the optics is necessary for modeling chromatic aberration effects in the lens system. At the same time, we do not expect a 450 nm ray to follow a radically different path through the lens than a 460 nm ray. Given the computational overhead of tracing multiple rays of different wavelengths through the lens, we typically assume that a certain “band” of wavelengths will follow the same path through the lens. For example, we might assume that all wavelengths from 400 to 500 nm would follow the same path as a 450 nm ray. 
 
 The subsequent question is then: how many bands are required to accurately capture chromatic aberration effects? To test this, we rendered a slanted edge through the eye using a different number of bands. 0 bands corresponds to using single ray, 4 bands corresponds to one ray per 75 nm, 8 bands corresponds to one ray per 38 nm, etc.
 Visually, we saw that the breakup of colors seems to settle between 8 and 16 bands. This seems to be a good rule of thumb for reducing rendering time but still maintaining accurate chromatic aberration effects. 
