@@ -14,9 +14,9 @@ Unfortunately, C4D is not open-source and you will need a license to run it. If 
 
 We have made some modifications to the C4D exporter to write PBRT files in an ISET3d compatible format. You can download our modified exporter [here](https://github.com/ISET/iset3d/tree/master/utilities/exporter). Depending on which version of Cinema4D you are using, the installation instruction differ:
 
-**R15-R19:** Place the entire `PBRT Export` folder inside the plugins folder for C4D. For example, on my OSX machine, I put it in: `⁨Applications⁩/MAXON⁩/⁨Cinema 4D R19 Student⁩/plugins⁩`. 
+* **R15-R19:** Place the entire `PBRT Export` folder inside the plugins folder for C4D. For example, on my OSX machine, I put it in: `⁨Applications⁩/MAXON⁩/⁨Cinema 4D R19 Student⁩/plugins⁩`. 
 
-**R20:** Place the `PBRT Export `folder somewhere on your machine. Go to` Edit -> preferences `in the `Plugins `section. Under `Search Paths`, click `Add Folder` and add the `PBRT Export` folder. 
+* **R20:** Place the `PBRT Export` folder somewhere on your machine. Go to `Edit -> preferences` in the `Plugins` section. Under `Search Paths`, click `Add Folder` and add the `PBRT Export` folder. 
 
 If you already have C4D open, exit and reopen so the plugin is run properly. You should see an `Export to PBRT...` option in the `Plugins` tab on the top of the program. 
 
