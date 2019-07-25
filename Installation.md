@@ -9,12 +9,10 @@ You must be able to run docker commands on your computer.
 
 The tutorial ISET3d scrips should automatically pull the correct docker container, as long as you have Docker installed and running on your machine. 
 
-We are now relying PBRT version 3 as the default.  The modified docker containers that we use can be downloaded from dockhub directly using the following commands:
+We are now relying PBRT version 3 as the default.  The modified docker containers that we use can be downloaded from dockhub directly using the following command:
 ```
    docker pull vistalab/pbrt-v3-spectral
-   docker pull vistalab/pbrt-v3-spectral:test
 ```
-In late April, we expect to only use the main version, not the test version.
 
 ### ISETCam or ISETBio
 We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISETBio** (for scientists and engineers working with human vision). 
