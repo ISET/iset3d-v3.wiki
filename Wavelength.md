@@ -4,7 +4,7 @@ The PBRT container represents surfaces and lights at 31 wavelengths between 400 
 
 It is important to sample enough wavelengths to model chromatic aberration accurately. The index of refraction is a slowly varying function of wavelength, and thus a 450 nm ray follows a very similar path through the lens as, say, a 460 nm ray. Hence, we assume that a certain “band” of wavelengths will follow the same path through the lens. 
 
-By rendering a slanted edge through the eye while varying the number of bands, we have found that between 8 to 16 bands are enough to accurately capture chromatic aberration effects at the resolution of the cone mosaic. You can see the results in the figure below. Visually, we can see that the breakup of colors seems to settle between 8 and 16 bands. This seems to be a good rule of thumb for reducing rendering time but still maintaining accurate chromatic aberration effects. 
+By rendering a slanted edge through the eye while varying the number of bands, we have found that between 8 to 16 bands are enough to accurately capture chromatic aberration effects at the resolution of the cone mosaic. This seems to be a good rule of thumb for reducing rendering time but still maintaining accurate chromatic aberration effects. 
 
 We specify the number wavelengths "bands" used for calculating passage through the lens using
 
