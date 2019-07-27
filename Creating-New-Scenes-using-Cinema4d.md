@@ -44,7 +44,7 @@ The second thing to double-check is the grid spacing in the viewport. Make sure 
 
 To change display unit to meters, go to `Edit -> Preferences -> set Unit Display to meters`. See below:
 
-![](https://i.imgur.com/mUgCZYi.png)
+![](https://i.imgur.com/mUgCZYi.png?1)
  
 ### Camera Location (also important!) ###
 
