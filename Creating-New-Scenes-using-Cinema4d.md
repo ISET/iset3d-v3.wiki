@@ -41,6 +41,10 @@ If you mistakenly created the scene under the wrong project scale, you can hit t
 The second thing to double-check is the grid spacing in the viewport. Make sure it is a reasonable number that corresponds to how you want your scene scaled. See the red circle below:
 
 ![](https://i.imgur.com/AeQ6T94.png)
+
+To change display unit to meters, go to `Edit -> Preferences -> set Unit Display to meters`. See below:
+
+![](https://i.imgur.com/mUgCZYi.png)
  
 ### Camera Location (also important!) ###
 
