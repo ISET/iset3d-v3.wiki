@@ -13,7 +13,8 @@ We are now relying PBRT version 3 as the default.  The modified docker container
 ```
    docker pull vistalab/pbrt-v3-spectral
 ```
-
+**Note**: Increase the resources available to Docker Engine when rendering a larger (or high resolution) scene.
+      (Preferences -> Advanced -> Memory)
 ### ISETCam or ISETBio
 We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISETBio** (for scientists and engineers working with human vision). 
 
