@@ -24,7 +24,7 @@
   * [Creating New Scenes](Creating-New-Scenes-using-Cinema4d)
 * [Cloud overview](Cloud-overview)
   * [Remote Data Toolbox](Cloud-data)
-  * [Compute](Cloud-compute)
+  * [Cloud replication](Cloud-compute)
 
 ***
 * [San Miguel (V2) example](San-Miguel-example)
