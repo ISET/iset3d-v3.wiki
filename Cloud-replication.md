@@ -1,7 +1,7 @@
-## Replicating a scene calculation
+## Replicating a scene calculation on GCP
+Our basic approach is to store assets on Flywheel.  Then we build a scene using the ISET3d code.  Then we create a JSON file.  We store the JSON file that is the recipe, along with the asset information in Flywheel, in an acquisition on Flywheel.
 
-After we have a scene created on Flywheel, this is what you do to re-run the code and replicate the scene.
-
+Once the information is stored, the key replication scripts are t_piCameraArray and t_piRenderFW_cloud.  They show how to get the information from the Flywheel site, modify (or not) the JSON files, and then rerun the docker container.
 
 ### Related
 
