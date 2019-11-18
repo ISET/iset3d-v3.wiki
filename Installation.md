@@ -10,12 +10,13 @@ You must be able to run docker commands on your computer.
 The tutorial ISET3d scrips should automatically pull the correct docker container, as long as you have Docker installed and running on your machine. 
 
 We are now relying PBRT version 3 as the default.  The modified docker containers that we use can be downloaded from dockhub directly using the following command:
-```
-   docker pull vistalab/pbrt-v3-spectral
-```
+
+    docker pull vistalab/pbrt-v3-spectral
 
 We are also developing a new version that allows more flexibility for working with Flywheel.  That one is
-    docker pull vistalab/pbrt-v3-spectral
+
+    docker pull vistalab/pbrt-v3-spectral:flywheel
+
 **Note**: Increase the resources available to Docker Engine when rendering a larger (or high resolution) scene.
       (Preferences -> Advanced -> Memory)
 ### ISETCam or ISETBio
