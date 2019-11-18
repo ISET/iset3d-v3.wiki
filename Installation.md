@@ -13,9 +13,13 @@ We are now relying PBRT version 3 as the default.  The modified docker container
 
     docker pull vistalab/pbrt-v3-spectral
 
-We are also developing a new version that allows more flexibility for working with Flywheel.  That one is
+If you are working in the older way with Flywheel, you need this Docker container
 
     docker pull vistalab/pbrt-v3-spectral:flywheel
+
+We are developing a newer version that allows more flexibility for working with Flywheel.
+
+    docker pull vistalab/pbrt-v3-spectral:flywheel-dev
 
 **Note**: Increase the resources available to Docker Engine when rendering a larger (or high resolution) scene.
       (Preferences -> Advanced -> Memory)
