@@ -13,6 +13,9 @@ We are now relying PBRT version 3 as the default.  The modified docker container
 ```
    docker pull vistalab/pbrt-v3-spectral
 ```
+
+We are also developing a new version that allows more flexibility for working with Flywheel.  That one is
+    docker pull vistalab/pbrt-v3-spectral
 **Note**: Increase the resources available to Docker Engine when rendering a larger (or high resolution) scene.
       (Preferences -> Advanced -> Memory)
 ### ISETCam or ISETBio
