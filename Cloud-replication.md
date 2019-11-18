@@ -1,3 +1,7 @@
+Look in the isetcloud wiki to find more information about building the PBRT Docker container.
+
+## Updating the PBRT docker container
+
 ## Replicating a scene calculation on GCP
 Our basic approach is to store assets on Flywheel.  Then we build a scene using the ISET3d code.  Then we create a JSON file.  We store the JSON file that is the recipe, along with the asset information in Flywheel, in an acquisition on Flywheel.
 
