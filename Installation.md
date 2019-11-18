@@ -17,7 +17,7 @@ If you are working in the older way with Flywheel, you need this Docker containe
 
     docker pull vistalab/pbrt-v3-spectral:flywheel
 
-We are developing a newer version that allows more flexibility for working with Flywheel.
+We are developing a newer version that allows more flexibility for working with Flywheel.  This one will become the flywheel version after we are done testing.
 
     docker pull vistalab/pbrt-v3-spectral:flywheel-dev
 
