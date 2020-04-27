@@ -11,7 +11,7 @@
   * [Light field](Lightfield)
   * [Pixel labels](Pixel-labels)
 * [Conceptual overview (Assets)](Conceptual-overview-(Assets))
-  * [Assets, scenes, database](Asset-database-and-scenes)
+  * [Assets database](Asset-database-and-scenes)
   * [Scene generation](Scene-Generation)
   * [RDT database](Remote-data-toolbox)
   * [Flywheel database](Flywheel-database)
