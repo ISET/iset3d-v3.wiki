@@ -1,5 +1,21 @@
 SUMO methods.
 
-Flywheel interactions.
+### Building driving scenes 
+
+We assemble driving scenes automatically using Flywheel and iset3d.  We use the scitran toolbox to find assets to download. The iset3d tools set and manipulate the positions of the assets, cameras, lights and the material properties. 
+
+The information specifying the final scene is stored in a render recipe, which is a structure that contains all the parameters needed to render the full scene. This large struct that includes information about the assets, the scene geometry, the camera, and rendering parameters (film resolution, lens properties).  We use the JSONIO tools to read and write the structure.
+
+### Building driving scenes - Flywheel
+
+* t_piDrivingScene_demo.m - Illustrates how to assemble a driving scene
+
+We describe how we interact with the Flywheel database, based on 
+
+### Other scenes
+
+We would really like to have additional means of generating scenes (not automotive).  We are looking at methods for biological models (mouth, in particular).
+
+
 
 
