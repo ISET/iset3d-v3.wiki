@@ -2,7 +2,11 @@ We use the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki
 
 To use the PBRT scene data on our site, install the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) and add it to your path. You do not need an account (the site is open for download).
 
-## Fetching PBRT scenes
+### Example script
+[**t_piIntro_rdt**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_rdt.m)
+We store a number of larger PBRT scenes in the cloud.  We retrieve these using the Remote Data Toolbox. After installing the RemoteDataToolbox, you can retrieve these scenes using the piPBRTFetch and piPBRTList commands.  
+
+### Fetching PBRT scenes
 You can list the zip files that are available on the remote site by creating an RdtClient object, changing to the proper remote directory, and then listing the files. For example, in the early days we had only a few scene files and the listing looked like this
 ```
 rdt = RdtClient('isetbio');          % The remote data site
@@ -45,7 +49,7 @@ piPBRTFetch('ChessSet','deletezip',true)
 ```
 This function downloads the ChessSet.zip file to your local drive in piRootPath/data. It also unzips the file. The 'deletezip' argument removes the zip file.  Otherwise, the zip file is left in place.
 
-## Pushing PBRT scenes
+###Pushing PBRT scenes
 To push data, you need to have credentials on the remote site.  These can be obtained only from David Brainard.
 
 
