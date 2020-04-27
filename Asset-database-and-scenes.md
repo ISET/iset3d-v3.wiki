@@ -2,41 +2,11 @@
 * We are using the fname_geometry.pbrt, fname.pbrt, fname_materials.pbrt files and methods
 * We think we are going to add the scene-geomtry array of structs as a slot in the render recipe.  We would like piGeometryWrite to be part of piWrite.  Maybe piMaterialRead, too.
 
-### Remote Data Toolbox database
+### Archiva database
+We maintain a database of about 20 PBRT scenes on an Archiva webserver.  We can download those PBRT scenes using the [Remote Data Toolbox]() tools.  Read about how to list and download these scene on the [Archiva database page](Archiva-database). 
 
 [**t_piIntro_rdt**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_rdt.m)
 We store a number of larger PBRT scenes in the cloud.  We retrieve these using the Remote Data Toolbox. After installing the RemoteDataToolbox, you can retrieve these scenes using the piPBRTFetch and piPBRTList commands.  
-
-The piPBRTList command prints a list of the 3D PBRT scenes on the site. 
-
-```
-piPBRTList;
-
-  -- Artifacts in Current remote path [ /resources/scenes/pbrt/ ]---
-
-
-***
-11 artifacts 
-***
-                   ID                   Type             RemPath        
-    ________________________________    _____    _______________________
-
-    'ChessSet'                          'zip'    'resources/scenes/pbrt'
-    'MultiObject-City-1-Placement-2'    'zip'    'resources/scenes/pbrt'
-    'NumbersAtDepth'                    'zip'    'resources/scenes/pbrt'
-    'SlantedBar'                        'zip'    'resources/scenes/pbrt'
-    'plantsDusk'                        'zip'    'resources/scenes/pbrt'
-    'sanmiguel'                         'zip'    'resources/scenes/pbrt'
-    'teapot-area'                       'zip'    'resources/scenes/pbrt'
-    'texturedPlane'                     'zip'    'resources/scenes/pbrt'
-    'villaLights'                       'zip'    'resources/scenes/pbrt'
-    'whiteScene'                        'zip'    'resources/scenes/pbrt'
-    'yeahright'                         'zip'    'resources/scenes/pbrt'
-```
-The ISETCam scene window is:
-<p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/02IntroChessSet.png" width="365" height="264">
-</p>
 
 ### Flywheel database 
 [**t_piIntro_flywheel**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_flywheel.m). We store many graphics assets for automotive scenes in a [Flywheel.io](https://flywheel.io) database. By randomly sampling from the assets, we create a large variety of scenes. This script downloads files from Flywheel to create an image of a car. 
