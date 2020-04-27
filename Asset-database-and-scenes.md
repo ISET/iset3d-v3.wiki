@@ -2,6 +2,13 @@
 * We are using the fname_geometry.pbrt, fname.pbrt, fname_materials.pbrt files and methods
 * We think we are going to add the scene-geomtry array of structs as a slot in the render recipe.  We would like piGeometryWrite to be part of piWrite.  Maybe piMaterialRead, too.
 
+### Flywheel data base 
+[**t_piIntro_flywheel**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_flywheel.m). We store many graphics assets for automotive scenes in a [Flywheel.io](https://flywheel.io) database. By randomly sampling from the assets, we create a large variety of scenes. This script downloads files from Flywheel to create an image of a car. 
+
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/flywheel.png" width="300" height="224">
+</p>
+
 ### Creating assets
 A typical asset is created via Cinema 4D (C4D).  We adjust the materials and positions and labels using C4D.  Then we save them using the PBRT exporter, which is a C4D plugin. We have been using a directory on Gray. 
 
