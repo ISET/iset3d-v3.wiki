@@ -1,3 +1,14 @@
+
+We should explain 
+
+* The wavelength sampling methods and what Zheng has allowed
+* The representation of textures using RGB values
+* Chromatic aberration calculations
+
+### PBRT wavelength samples of lights and surfaces
+### Controlling reflectance for texture maps
+### Chromatic aberration
+
 * [s_chromaticAberrationv3.m](https://github.com/ISET/iset3d/blob/master/scripts/pbrtV3/s_chromaticAberrationv3.m)
 
 The PBRT container represents surfaces and lights at 31 wavelengths between 400 and 700 nm, and this is the wavelength sampling of the calculated retinal irradiance.  Because of the high computational cost, we often trace a subset of wavelengths through the lens. Tracing each wavelength sample separately makes the rendering approximately 31 times slower.
