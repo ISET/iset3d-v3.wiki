@@ -6,25 +6,38 @@ To use the PBRT scene data on our site, install the [RemoteDataToolbox](https://
 You can list the zip files that are available on the remote site by creating an RdtClient object, changing to the proper remote directory, and then listing the files. For example, in the early days we had only a few scene files and the listing looked like this
 ```
 rdt = RdtClient('isetbio');          % The remote data site
-rdt.crp('/resources/scenes/pbrt');   % Where we keep the zip files
+rdt.crp('/resources/scenes/pbrt/v3');   % Where we keep the zip files
 rdt.listArtifacts('print',true);     % The list method
 
   -- Artifacts in Current remote path [ /resources/scenes/pbrt/ ]---
 
 
 ***
-6 artifacts 
+20 artifacts 
 ***
-           ID           Type             RemPath        
-    ________________    _____    _______________________
+              ID              Type              RemPath          
+    ______________________    _____    __________________________
 
-    'ChessSet'          'zip'    'resources/scenes/pbrt'
-    'NumbersAtDepth'    'zip'    'resources/scenes/pbrt'
-    'SlantedBar'        'zip'    'resources/scenes/pbrt'
-    'sanmiguel'         'zip'    'resources/scenes/pbrt'
-    'teapot-area'       'zip'    'resources/scenes/pbrt'
-    'whiteScene'        'zip'    'resources/scenes/pbrt'
-
+    'ChessSet'                'zip'    'resources/scenes/pbrt/v3'
+    'ChessSetScaled'          'zip'    'resources/scenes/pbrt/v3'
+    'ChessSet_2'              'zip'    'resources/scenes/pbrt/v3'
+    'ColorfulScene'           'zip'    'resources/scenes/pbrt/v3'
+    'NumbersAtDepth'          'zip'    'resources/scenes/pbrt/v3'
+    'SimpleScene'             'zip'    'resources/scenes/pbrt/v3'
+    'bathroom'                'zip'    'resources/scenes/pbrt/v3'
+    'bathroom2'               'zip'    'resources/scenes/pbrt/v3'
+    'bedroom'                 'zip'    'resources/scenes/pbrt/v3'
+    'kitchen'                 'zip'    'resources/scenes/pbrt/v3'
+    'lettersAtDepth'          'zip'    'resources/scenes/pbrt/v3'
+    'lettersAtDepthPlus'      'zip'    'resources/scenes/pbrt/v3'
+    'living-room'             'zip'    'resources/scenes/pbrt/v3'
+    'living-room-3'           'zip'    'resources/scenes/pbrt/v3'
+    'living-room-3-mini'      'zip'    'resources/scenes/pbrt/v3'
+    'living-room-3-text'      'zip'    'resources/scenes/pbrt/v3'
+    'navarroFig12Validate'    'zip'    'resources/scenes/pbrt/v3'
+    'snellenAtDepth'          'zip'    'resources/scenes/pbrt/v3'
+    'snellenSingle'           'zip'    'resources/scenes/pbrt/v3'
+    'white-room'              'zip'    'resources/scenes/pbrt/v3'
 ```
 You can download a particular zip file, say the ChessSet, using this command
 ```
