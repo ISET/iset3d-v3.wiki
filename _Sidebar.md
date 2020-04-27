@@ -18,7 +18,6 @@
   * [Read/Write](Read-Write-functions)
   * [Recipes](Recipe-class)
   * [Object transforms](Object-transforms)
-  * [Scene Library](3D-scene-library)
   * [C4D Scenes](Creating-New-Scenes-using-Cinema4d)
 * [Cloud overview](Cloud-overview)
   * [Remote Data Toolbox](Cloud-data)
