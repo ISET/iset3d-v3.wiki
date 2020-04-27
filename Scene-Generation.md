@@ -1,10 +1,9 @@
-SUMO methods.
 
 ### Building driving scenes 
 
-We assemble driving scenes automatically using Flywheel and iset3d.  We use the scitran toolbox to find assets to download. The iset3d tools set and manipulate the positions of the assets, cameras, lights and the material properties. 
+We assemble driving scenes from assets that have been carefully curated and stored in the Flywheel database.  These include city scenes and various types of objects.  We use the scitran toolbox to find and download assets. We use SUMO (Simulation of Urban Mobility) to position the assets in the driving scene. The iset3d tools are used to edit the positions and many other properties of the assets, cameras, lights and the materials. 
 
-The information specifying the final scene is stored in a render recipe, which is a structure that contains all the parameters needed to render the full scene. This large struct that includes information about the assets, the scene geometry, the camera, and rendering parameters (film resolution, lens properties).  We use the JSONIO tools to read and write the structure.
+The information specifying the composition of the scene, and that governs how PBRT does the rendering, is stored in a Matlab struct that we call a 'recipe'. In Matlab the recipe is a class (see @recipe).  The information in the recipe is organized as a struct so that we can use JSONIO to read and write its contents in a simple form when communicating with other programs, such as PBRT or storing the information in a readable format in Flywheel.  The JSON file defining the recipe information is large because it includes information about the assets, the scene geometry, the camera, and rendering parameters (film resolution, lens properties).
 
 ### Building driving scenes - Flywheel
 
