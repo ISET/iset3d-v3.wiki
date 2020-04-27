@@ -68,13 +68,3 @@ NamedMaterial "SubaruXV_uber_black"
 ```
 The Include defines the path to the mesh object, and the NamedMaterial describes the material properties for this mesh.
 
-### Building scenes
-
-We assemble a scene using tools in scitran and iset3d.  The scitran tools find assets to download. The iset3d tools set and manipulate the positions of the assets, cameras, lights and the material properties. 
-
-The collection of all the information specifying the final scene is stored in the render recipe.  This is a large struct that includes information about the assets, the scene geometry, the camera, and rendering parameters (film resolution, lens properties).
-
-When we are ready to render, the piWrite command takes the information in the render recipe and produces a series of files that govern the PBRT rendering process.  These files are built from the 
-
-
-
