@@ -5,9 +5,10 @@
 ### Remote Data Toolbox database
 
 [**t_piIntro_rdt**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_rdt.m)
-We store a number of larger PBRT scenes in the cloud.  We retrieve these using the Remote Data Toolbox. This script illustrates how to download one of the files and render it (25 sec).
+We store a number of larger PBRT scenes in the cloud.  We retrieve these using the Remote Data Toolbox. After installing the RemoteDataToolbox, you can retrieve these scenes using the piPBRTFetch and piPBRTList commands.  
 
-We have created a small library of 3D PBRT scenes. After installing the RemoteDataToolbox, you can retrieve these scenes using the piPBRTFetch commands.  The piPBRTList command prints a list of the 3D PBRT scenes on the site.  This will change over time.
+The piPBRTList command prints a list of the 3D PBRT scenes on the site. 
+
 ```
 piPBRTList;
 
