@@ -19,7 +19,7 @@
   * [Recipes](Recipe-class)
   * [Object transforms](Object-transforms)
   * [Scene Library](3D-scene-library)
-  * [Creating New Scenes](Creating-New-Scenes-using-Cinema4d)
+  * [C4D Scenes](Creating-New-Scenes-using-Cinema4d)
 * [Cloud overview](Cloud-overview)
   * [Remote Data Toolbox](Cloud-data)
   * [GCP replication](Cloud-replication)
