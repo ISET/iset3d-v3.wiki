@@ -6,7 +6,7 @@ To use the PBRT scene data on our site, install the [RemoteDataToolbox](https://
 [**t_piIntro_rdt**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_rdt.m)
 We store a number of larger PBRT scenes in the cloud.  We retrieve these using the Remote Data Toolbox. After installing the RemoteDataToolbox, you can retrieve these scenes using the piPBRTFetch and piPBRTList commands.  
 
-### Fetching PBRT scenes
+### List and Fetch PBRT scenes
 You can list the zip files that are available on the remote site by creating an RdtClient object, changing to the proper remote directory, and then listing the files. For example, in the early days we had only a few scene files and the listing looked like this
 ```
 rdt = RdtClient('isetbio');          % The remote data site
