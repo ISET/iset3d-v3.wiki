@@ -8,7 +8,7 @@ The information specifying the final scene is stored in a render recipe, which i
 
 ### Building driving scenes - Flywheel
 
-* t_piDrivingScene_demo.m - Illustrates how to assemble a driving scene
+* [t_piDrivingScene_demo.m](https://github.com/ISET/iset3d/blob/master/tutorials/sceneauto/t_piDrivingScene_demo.m) - Illustrates how to assemble a driving scene
 
 We describe how we interact with the Flywheel database, based on 
 
