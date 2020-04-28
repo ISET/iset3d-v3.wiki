@@ -14,9 +14,9 @@ We describe how we build a scene and store it in Flywheel.  We then describe how
 * [t_piAcq2IP](https://github.com/ISET/iset3d/blob/master/tutorials/flywheel/t_piAcq2IP.m) - After a scene is rendered and stored on Flywheel, read the PBRT outputs and create the ISETCam OI, Sensor, and IP
 
 The links below explain in more detail about the steps in
-* [assembling the scene](Flywheel-scene-assembly)
-* [rendering the scene](Flywheel-scene-rendering),  and 
-* [converting the rendered data into ISETCam objects](Flywheel-isetcam).
+* [Assembling assets into a scene](Flywheel-scene-assembly)
+* [Rendering the scene spectral radiance](Flywheel-scene-rendering)
+* [Scene spectral radiance to ISETCam objects](Flywheel-isetcam).
 
 ### Other scenes
 
