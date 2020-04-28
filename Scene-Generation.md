@@ -13,10 +13,14 @@ We describe how we build a scene and store it in Flywheel.  We then describe how
 * [t_piFlywheelRender](https://github.com/ISET/iset3d/blob/master/tutorials/flywheel/t_piFlywheelRender.m) - Render a scene that has been assembled in Flywheel
 * [t_piAcq2IP](https://github.com/ISET/iset3d/blob/master/tutorials/flywheel/t_piAcq2IP.m) - After a scene is rendered and stored on Flywheel, read the PBRT outputs and create the ISETCam OI, Sensor, and IP
 
+These links go into more detail about 
+* assembling the scene
+* rendering the scene,  and 
+* converting the rendered data into ISETCam objects.
 
 ### Other scenes
 
-We would really like to have additional means of generating scenes (not automotive).  We are looking at methods for biological models (mouth, in particular).
+We would like to have additional means of generating scenes (not automotive).  We are looking at methods for biological models (mouth, in particular).
 
 
 
