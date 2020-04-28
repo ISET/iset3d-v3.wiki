@@ -11,6 +11,7 @@ We describe how we build a scene and store it in Flywheel.  We then describe how
 
 * [t_piDrivingScene_demo](https://github.com/ISET/iset3d/blob/master/tutorials/sceneauto/t_piDrivingScene_demo.m) - Illustrates how to assemble a driving scene
 * [t_piFlywheelRender](https://github.com/ISET/iset3d/blob/master/tutorials/flywheel/t_piFlywheelRender.m) - Render a scene that has been assembled in Flywheel
+* [t_piAcq2IP]() - After a scene is rendered and stored on Flywheel, read the PBRT outputs and create an OI
 
 
 ### Other scenes
