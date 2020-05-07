@@ -3,11 +3,15 @@
 [Return to Assets Database](Asset-database-and-scenes)
 ***
 
-We store individual assets on Flywheel.  Our list of assets includes the car below, other vehicles, city street models, pedestrians, trees, buildings, traffic signs and sky maps. We assemble driving scenes procedurally from those assets (see ISETAuto).
+We store individual assets on Flywheel.  Our list of assets includes the car below, other vehicles, city street models, pedestrians, trees, buildings, traffic signs and sky maps. 
 
 <p align="left">
 <img src="https://github.com/iset/iset3d/wiki/images/flywheel.png" width="150" height="112">
+<img src="https://github.com/iset/iset3d/wiki/images/building_001.png" width="150" height="112">
+<img src="https://github.com/iset/iset3d/wiki/images/city_cross_4lanes_002.png" width="150" height="112">
 </p>
+
+We assemble driving scenes procedurally from those assets (see the directory utilities/sceneauto) and the tutorial t_piDrivingScene_demo.
 
 ## The Flywheel SDK (scitran)
 
