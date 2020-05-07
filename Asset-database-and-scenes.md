@@ -1,9 +1,10 @@
-* We created a project in Flywheel called Graphics assets.  
-* We are using the fname_geometry.pbrt, fname.pbrt, fname_materials.pbrt files and methods
-* We think we are going to add the scene-geomtry array of structs as a slot in the render recipe.  We would like piGeometryWrite to be part of piWrite.  Maybe piMaterialRead, too.
+* We are storing assets and scenes in two databases (Archiva and Flywheel)
+* We use Cinema4D to create quantitative assets (dimensions in meters, labeled components)
+
+***
 
 ### Archiva database
-We maintain a database of about 20 PBRT scenes on an Archiva webserver.  We can download those PBRT scenes using the [Remote Data Toolbox]() tools.  Read about how to list and download these scene on the [Archiva database page](Archiva-database). 
+We store about 20 PBRT scenes on an Archiva webserver.  We download those PBRT scenes using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) tools.  Read about how to list and download these scene on the [Archiva database page](Archiva-database). 
 
 [**t_piIntro_rdt**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_rdt.m)
 We store a number of larger PBRT scenes in the cloud.  We retrieve these using the Remote Data Toolbox. After installing the RemoteDataToolbox, you can retrieve these scenes using the piPBRTFetch and piPBRTList commands.  
