@@ -5,7 +5,7 @@
 
 We use Flywheel to store individual assets and scenes that are generated using our procedural methods (see ISETAuto).
 
-<p align="center">
+<p align="left">
 <img src="https://github.com/iset/iset3d/wiki/images/flywheel.png" width="150" height="112">
 </p>
 
