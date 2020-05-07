@@ -14,7 +14,7 @@
   * [Assets database](Asset-database-and-scenes)
   * [Scene generation](Scene-Generation)
   * [Archiva database](Archiva-database)
-  * [Flywheel database](Flywheel-datase)
+  * [Flywheel database](Flywheel-database)
 * [Programming overview](Programming-guide)
   * [Docker](Docker-functions)
   * [Read/Write](Read-Write-functions)
