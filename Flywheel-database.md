@@ -3,7 +3,7 @@
 [Return to Assets Database](Asset-database-and-scenes)
 ***
 
-We use Flywheel to store individual assets and scenes that are generated using our procedural methods (see ISETAuto).
+We store individual assets on Flywheel.  Our list of assets includes the car below, other vehicles, city street models, pedestrians, trees, buildings, traffic signs and sky maps. We assemble driving scenes procedurally from those assets (see ISETAuto).
 
 <p align="left">
 <img src="https://github.com/iset/iset3d/wiki/images/flywheel.png" width="150" height="112">
