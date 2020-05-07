@@ -9,10 +9,6 @@ We store about 20 PBRT scenes on an Archiva webserver. Read about how to list an
 ### Flywheel database 
 We store many graphics assets for automotive scenes in a [Flywheel.io](https://flywheel.io) database. By randomly sampling from the assets, we create a large variety of scenes. This script downloads files from Flywheel to create an image of a car. 
 
-<p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/flywheel.png" width="300" height="224">
-</p>
-
 ### Creating assets
 A typical asset is created via Cinema 4D (C4D).  We adjust the materials and positions and labels using C4D.  Then we save them using the PBRT exporter, which is a C4D plugin. We have been using a directory on Gray. 
 
