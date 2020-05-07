@@ -3,6 +3,12 @@
 [Return to Assets Database](Asset-database-and-scenes)
 ***
 
+We use Flywheel to store individual assets and scenes that are generated using our procedural methods (see ISETAuto).
+
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/flywheel.png" width="300" height="224">
+</p>
+
 ## The Flywheel SDK (scitran)
 
 ## Example scripts
