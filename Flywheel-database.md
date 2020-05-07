@@ -9,7 +9,7 @@ We store individual assets on Flywheel.  Our list of assets includes the car bel
 <img src="https://github.com/iset/iset3d/wiki/images/flywheel.png" width="150" height="112">
 <img src="https://github.com/iset/iset3d/wiki/images/building_001.png" width="150" height="112">
 <img src="https://github.com/iset/iset3d/wiki/images/city_cross_4lanes_002.png" width="150" height="112">
-<img src="https://github.com/iset/iset3d/wiki/images/drivingScene2.png" width="150" height="112">
+<img src="https://github.com/iset/iset3d/wiki/images/drivingScene2.png" width="180" height="112">
 </p>
 
 We assemble driving scenes procedurally from those assets (see the directory utilities/sceneauto) and the tutorial t_piDrivingScene_demo.
