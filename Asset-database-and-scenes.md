@@ -4,10 +4,7 @@
 ***
 
 ### Archiva database
-We store about 20 PBRT scenes on an Archiva webserver.  We download those PBRT scenes using the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) tools.  Read about how to list and download these scene on the [Archiva database page](Archiva-database). 
-
-[**t_piIntro_rdt**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_rdt.m)
-We store a number of larger PBRT scenes in the cloud.  We retrieve these using the Remote Data Toolbox. After installing the RemoteDataToolbox, you can retrieve these scenes using the piPBRTFetch and piPBRTList commands.  
+We store about 20 PBRT scenes on an Archiva webserver. Read about how to list and download these scene on the [Archiva database page](Archiva-database).   
 
 ### Flywheel database 
 [**t_piIntro_flywheel**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_flywheel.m). We store many graphics assets for automotive scenes in a [Flywheel.io](https://flywheel.io) database. By randomly sampling from the assets, we create a large variety of scenes. This script downloads files from Flywheel to create an image of a car. 
