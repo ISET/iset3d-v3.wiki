@@ -18,6 +18,17 @@ Details about installing Blender and the PBRT exporter can be found [on this pag
 
 Version 3 files will not be rendered by PBRT-V2.  We don't have a systematic approach to managing the material properties from the older Version 2 files.  We did our best with those by hand-editing some of the scenes.
 
-## Materials management (PBRT Version 3)
+## Materials management
+
+### Types
+Includes transparent glass, specular metals, uber material and such
+
+### Reflectance
+Includes setting the reflectance values as a function of wavelength
+
+### Fluorescence
+Includes how we make a material fluorescent
+
+
 
 

@@ -1,6 +1,13 @@
-* We created a project in Flywheel called Graphics assets.  
-* We are using the fname_geometry.pbrt, fname.pbrt, fname_materials.pbrt files and methods
-* We think we are going to add the scene-geomtry array of structs as a slot in the render recipe.  We would like piGeometryWrite to be part of piWrite.  Maybe piMaterialRead, too.
+* We are storing assets and scenes in two databases (Archiva and Flywheel)
+* We use Cinema4D to create quantitative assets (dimensions in meters, labeled components)
+
+***
+
+### Archiva database
+We store about 20 PBRT scenes on an Archiva webserver. Read about how to list and download these scene on the [Archiva database page](Archiva-database).   
+
+### Flywheel database 
+We store many graphics assets for automotive scenes in a [Flywheel.io](https://flywheel.io) database. By randomly sampling from the assets, we create a large variety of scenes. Read about the assets, scenes, and Flywheel on the [Flywheel database page](Flywheel-database).
 
 ### Creating assets
 A typical asset is created via Cinema 4D (C4D).  We adjust the materials and positions and labels using C4D.  Then we save them using the PBRT exporter, which is a C4D plugin. We have been using a directory on Gray. 
@@ -54,14 +61,4 @@ NamedMaterial "SubaruXV_uber_black"
 ...
 ```
 The Include defines the path to the mesh object, and the NamedMaterial describes the material properties for this mesh.
-
-### Building scenes
-
-We assemble a scene using tools in scitran and iset3d.  The scitran tools find assets to download. The iset3d tools set and manipulate the positions of the assets, cameras, lights and the material properties. 
-
-The collection of all the information specifying the final scene is stored in the render recipe.  This is a large struct that includes information about the assets, the scene geometry, the camera, and rendering parameters (film resolution, lens properties).
-
-When we are ready to render, the piWrite command takes the information in the render recipe and produces a series of files that govern the PBRT rendering process.  These files are built from the 
-
-
 
