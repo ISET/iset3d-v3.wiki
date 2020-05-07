@@ -49,7 +49,7 @@ piPBRTFetch('ChessSet','deletezip',true)
 ```
 This function downloads the ChessSet.zip file to your local drive in piRootPath/data. It also unzips the file. The 'deletezip' argument removes the zip file.  Otherwise, the zip file is left in place.
 
-###Pushing PBRT scenes
+### Pushing PBRT scenes
 To push data, you need to have credentials on the remote site.  These can be obtained only from David Brainard.
 
 
