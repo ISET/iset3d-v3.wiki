@@ -1,6 +1,8 @@
-We use the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) to store and retrieve PBRT scene files and their associated data.  These data sets are too large to store in the github repository.
+* We use the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) to store and retrieve PBRT scene files and their associated data.  These data sets are too large to store in the github repository.
+* To use the PBRT scene data on our site, install the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) and add it to your path. You do not need an account (the site is open for download).
 
-To use the PBRT scene data on our site, install the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) and add it to your path. You do not need an account (the site is open for download).
+[Return to Assets Database](Asset-database-and-scenes)
+***
 
 ### Example script
 [**t_piIntro_rdt**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_rdt.m)
