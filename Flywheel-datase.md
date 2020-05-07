@@ -7,6 +7,9 @@
 
 ## Example scripts
 
-* t_piFlywheelRender
-* t_piAcq2IP
+### [**t_piIntro_flywheel**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_flywheel.m). 
+
+### t_piFlywheelRender
+
+### t_piAcq2IP
 
