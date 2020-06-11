@@ -1,4 +1,4 @@
-These scripts introduce new users to the basic ISET3d functions. They cover very simple topics such as downloading data, changing materials, moving assets, and moving the camera.  More detail is provided in the scripts themselves and in to following pages.
+ISET3D includes a number of tutorial scripts (t_pi*) to help new users explore the ISET3d functions. These scripts cover topics such as image formation with and without lenses, changing material properties, and moving cameras and assets.  The directory (iset3d/tutorials/*) contains multiple scripts.  This page briefly describes two of the scripts in the 'Introduction' sub-directory.
 
 ## Pinhole optics scene
 
