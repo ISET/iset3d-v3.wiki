@@ -2,6 +2,8 @@
 * **iset3d* is designed to (a) provide functionality for converting from PBRT scene files to ISET data, and (b) write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.
 * The coding conventions follow the [isetcam](https://github.com/isetcam/isetcam/wiki/Programming) conventions. Specific **iset3d conventions are described below.
 
+[ISETCam manual pages](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
+
 ***
 
 ## Naming conventions 
