@@ -13,6 +13,7 @@
 * [Assets and Scenes](Conceptual-overview-(Assets))
   * [Assets database](Asset-database-and-scenes)
   * [Scene generation](Scene-Generation)
+  * [Cinema4D](cinema4d)
   * [Archiva database](Archiva-database)
   * [Flywheel database](Flywheel-database)
 * [Programming overview](Programming-guide)
