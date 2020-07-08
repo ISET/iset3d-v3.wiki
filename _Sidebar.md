@@ -14,6 +14,7 @@
   * [Assets database](Asset-database-and-scenes)
   * [Scene generation](Scene-Generation)
   * [Cinema4D](cinema4d)
+  * [C4D Scenes](Creating-New-Scenes-using-Cinema4d)
   * [Archiva database](Archiva-database)
   * [Flywheel database](Flywheel-database)
 * [Programming overview](Programming-guide)
@@ -21,7 +22,6 @@
   * [Read/Write](Read-Write-functions)
   * [Recipes](Recipe-class)
   * [Object transforms](Object-transforms)
-  * [C4D Scenes](Creating-New-Scenes-using-Cinema4d)
 * [Cloud overview](Cloud-overview)
   * [GCP replication](Cloud-replication)
 
