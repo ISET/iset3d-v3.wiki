@@ -8,20 +8,24 @@ In which our heroes make notes about the important things that they learned to g
 * Inter-reflections
 
 ## The Cornell box
+What is the Cornell box and why are we interested in simulating it?  What is the goal of this section of the project?
 
 ### Lighting
 
+* Some pictures to see what is meant by **render settings** and the other parameters (e.g., **gamma**)
+* Overview of the options for the rendering settings
+
 One of the harder aspects of replicating the Cornell box within Cinema4D is the lighting effect within the room that reflects the color from the walls onto the boxes. However this can easily be achieved by changing your **render settings** and adding the effect **global illumination**, this will cause the light to bounce off of multiple surfaces which will cause the boxes' walls to have a similar to the ones on the wall adjacent. If the scene is a bit dark, you can increase the **gamma**.The number of times the light bounces can be increased by choosing a **secondary method** and increasing the **diffuse depth** up to 8 times. Another thing you can do to improve the lighting within the room is to select the **area light** when creating a light source within your scene so the entire room is well lit. You can change the strength and intensity of the light by playing around in the render settings such as adding the **glow** effect to brighten up the inside of the room, or by increasing the intensity of the light in the **General** tab above 100%. 
 
-### Dimensions
+### Spatial dimensions (setting the physical units)
 
 Another step that has to be taken if you want to create your scene with the correct dimensions can be done by scaling down your entire scene to the size that you want, this can be achieved using a few different methods. One method you can use is by scaling all of your objects individually which you can do by holding down the **T key** and adjusting the size of the object with your mouse, if you want whole number when adjusting the size you can hold down the **shift key** at the same time. However if you would like to scale down your entire scene at the same time you can select all of the objects that you would like to scale down and drag them under one object which you make the **parent object**, that causes all of the objects under the parent object to scale down with the parent object if you change the size of it.
 
-## Materials
+### Materials
 
 Materials are one of the most important topics in Cinema4d when it comes to creating realistic scenes. Materials can be created and adjusted in the **Material Manager**. In the **Material Manager**, you will find 12 channels that control the different aspects of your material. Using these, you can simulate materials like glass, wood, plastic, etc. 
 
-### Diffusion
+### Diffusion channel
 
 The diffusion channel lets you darken the object in specific areas using a diffusion map. This makes the object appear more dirty and realistic. On the diffusion page you will find a total of seven options which allow you to tweak the details of the diffusion to your liking.
 
@@ -53,7 +57,7 @@ In these three modes, the RGB values of the color will be added to, subtracted f
 
 This option defines the mixing proportion of the texture and color or brightness and transparency of the texture, depending on the selected mode.
 
-### Transparency
+### Transparency channel
 
 This channel lets you define the transparency of the material with a slider. As the transparency increases, color is lost. You can also load a texture in as a transparency map. The brighter the pixel on the map, the more transparent it is. This channel has 17 options.
 
@@ -71,7 +75,7 @@ These reflections can be enabled if Internal and Exit reflections are desired.
 
 #### Fresnel Reflectivity
 
-This option controls the strength of Fresnel reflections.
+This option controls the strength of Fresnel reflections. (What is Fresnel reflection).
 
 #### Additive
 
