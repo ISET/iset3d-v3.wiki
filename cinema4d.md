@@ -7,6 +7,11 @@ In which our heroes make notes about the important things that they learned to g
 * Dimensions
 * Inter-reflections
 
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene.png" width="500" height="281">
+</p>
+
+
 ## The Cornell box
 What is the Cornell box and why are we interested in simulating it?  What is the goal of this section of the project?
 
