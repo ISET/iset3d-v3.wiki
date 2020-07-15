@@ -9,6 +9,8 @@ In which our heroes make notes about the important things that they learned to g
 
 <p align="center">
 This is a Cornell box.
+<img src="https://github.com/isetcam/iset3d/wiki/images/Cornell_box_lighting.png">
+
 <img src="https://github.com/isetcam/iset3d/wiki/images/Cornell_box_lighting.png" width="500" height="281">
 </p>
 
