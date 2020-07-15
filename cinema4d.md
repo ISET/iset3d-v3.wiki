@@ -7,7 +7,7 @@ In which our heroes make notes about the important things that they learned to g
 * Dimensions
 * Inter-reflections
 
-<p align="center">
+<p align="left">
 This is a Cornell box. <br>
 Original: height 665, weight 708 <br>
 <img src="https://github.com/isetcam/iset3d/wiki/images/Cornell_box_lighting.png" width="250" height="235">
