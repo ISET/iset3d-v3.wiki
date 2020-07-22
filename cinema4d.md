@@ -31,6 +31,16 @@ Another step that has to be taken if you want to create your scene with the corr
 
 Materials are one of the most important topics in Cinema4d when it comes to creating realistic scenes. Materials can be created and adjusted in the **Material Manager**. In the **Material Manager**, you will find 12 channels that control the different aspects of your material. Using these, you can simulate materials like glass, wood, plastic, etc. 
 
+### Color channel
+
+#### Textures
+
+You can input your own images on materials by going into the color channel in the material editor and clicking on the **(...) button** and selecting an image from your computer.
+
+<p align="left">
+<img src="https://github.com/isetcam/iset3d/wiki/images/Textures_C4D.png" width="250" height="235">
+</p>
+
 ### Diffusion channel
 
 The diffusion channel lets you darken the object in specific areas using a diffusion map. This makes the object appear more dirty and realistic. On the diffusion page you will find a total of seven options which allow you to tweak the details of the diffusion to your liking.
