@@ -38,7 +38,7 @@ Materials are one of the most important topics in Cinema4d when it comes to crea
 You can input your own images on materials by going into the color channel in the material editor and clicking on the **(...) button** and selecting an image from your computer.
 
 <p align="left">
-<img src="https://github.com/isetcam/iset3d/wiki/images/Textures_C4D.png" width="350" height="235">
+<img src="https://github.com/isetcam/iset3d/wiki/images/Textures_C4D.png" width="800" height="470">
 </p>
 
 ### Diffusion channel
