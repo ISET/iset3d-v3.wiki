@@ -7,3 +7,7 @@ One of the harder aspects of replicating the Cornell box within Cinema4D is the 
 
 ###Lighting Types
 
+<img src="https://github.com/isetcam/iset3d/wiki/images/C4D_lighting_examples.jpeg" width="250" height="235">
+</p>
+
+
