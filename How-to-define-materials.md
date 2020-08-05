@@ -93,6 +93,17 @@ Increasing these values gives a higher quality blur, but increases render time. 
 This option controls the number of samples per shading point. At 100%, the number defined in Max Samples will be used in critical areas. Lower the value to reduce the samples used. Increasing Accuracy gives a more accurate blur but more render time.
 
 
-## Inserting images
+### Reflection Channel
 
+#### Mirrors
+
+You can create a mirror by creating a new material and going to the the reflectance channel without changing any other settings then clicking the **add button** under the layers tab and selecting **GGX**. You can also turn the **specular strength** down to zero but that is all you need to do to create a mirror material.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_reflectance_page.png" width="800" height="470">
+</p>
+
+Once you have created your mirror material you can add it to scenes such as the Cornell box as shown below.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/Cornell_box_mirror.png" width="800" height="470">
+</p>
 
