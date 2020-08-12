@@ -1,3 +1,6 @@
+[Back to Cinema4D](cinema4d)
+
+
 ### Spatial dimensions (setting the physical units)
 
 Another step that has to be taken if you want to create your scene with the correct dimensions can be done by scaling down your entire scene to the size that you want, this can be achieved using a few different methods. One method you can use is by scaling all of your objects individually which you can do by holding down the **T key** and adjusting the size of the object with your mouse, if you want whole number when adjusting the size you can hold down the **shift key** at the same time. However if you would like to scale down your entire scene at the same time you can select all of the objects that you would like to scale down and drag them under one object which you make the **parent object**, that causes all of the objects under the parent object to scale down with the parent object if you change the size of it.
