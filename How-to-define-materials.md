@@ -1,3 +1,5 @@
+[Back to Cinema4D](Cinema4D)
+
 ### Materials
 
 Materials are one of the most important topics in Cinema4d when it comes to creating realistic scenes. Materials can be created and adjusted in the **Material Manager**. In the **Material Manager**, you will find 12 channels that control the different aspects of your material. Using these, you can simulate materials like glass, wood, plastic, etc. 
