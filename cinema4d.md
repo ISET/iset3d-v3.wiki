@@ -7,7 +7,7 @@ Worth writing a high level description.
 
 Worth writing why the high level description is needed for what we are trying to achieve.
 
-## [Creating the Cornell Box](Instruction-to-build-Cornell-Box) 
+## [Simulating the Cornell Box](Simulating-the-Cornell-box) 
 This is a main goal for this part of the wiki description.  The sections below choose examples that illustrate how we set the parameters of the Cornell box.
 
 ## [Creating a scene](Creating-A-Cinema4d-Scene)
@@ -22,3 +22,5 @@ Choosing the materials and textures.
 ## [Lighting](How-to-define-light)
 Let there be light.
 
+## [Building the Cornell box](Building-the-Cornell-box)
+For Krithin to add and compare with the simulation in Cinema4D and ultimately PBRT!
