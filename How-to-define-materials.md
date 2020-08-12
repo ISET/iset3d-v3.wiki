@@ -20,7 +20,8 @@ You can input your own images on materials by going into the color channel in th
 
 The diffusion channel lets you darken the object in specific areas using a diffusion map. This makes the object appear more dirty and realistic. On the diffusion page you will find a total of seven options which allow you to tweak the details of the diffusion to your liking.
 
-
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_diffusion_channel.png" width="800" height="470">
+</p>
 
 (BW:  Eliminating the 'you'.  Let's not overuse.).  The diffusion channel is useful for making an object appear more dirty and thus realistic. The diffusion page has a seven options that adjust the parameters of the diffusion channel.
 
