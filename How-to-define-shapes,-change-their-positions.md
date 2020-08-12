@@ -21,3 +21,10 @@ One very useful function that can be used in Cinema4D which can instantly transf
 
 <img src="https://github.com/isetcam/iset3d/wiki/images/c4d_extrude.png">
 </p>
+
+### Splines
+
+Splines are a sequence of vertices connected by lines, lying in 3D space. The spline tool is another very useful component in Cinema4D which can be used to model very precise shapes or be brought forward to create specific 3D objects by using the extrude tool mentioned above. Splines can be created in a variety of different ways, one option is to create the spline free hand by using the spline pen, another option is to select one  of the default 2D vertices already there. Another use for the spline function is to be used with the extrude tool to create very complex 3D objects such as if you want a 3D version of a logo you can transfer the logo into Cinema4D and convert the 2D vertice into a spline and then extruding it. You can select the spline tool along the top of the screen to the left of the extrude button and hold to see the variety of options of how you can create the 2D shape you want.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_spline.png">
+</p>
