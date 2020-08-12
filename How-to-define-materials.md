@@ -6,6 +6,8 @@ Materials are one of the most important topics in Cinema4d when it comes to crea
 
 #### Textures
 
+(Question:  When you enter an image as a texture, does it assign the texture a material type?  Can I enter an image and choose a material type for it that makes the texture more glossy or flat?)
+
 You can input your own images on materials by going into the color channel in the material editor and clicking on the **(...) button** and selecting an image from your computer.
 
 <p align="left">
@@ -16,11 +18,17 @@ You can input your own images on materials by going into the color channel in th
 
 The diffusion channel lets you darken the object in specific areas using a diffusion map. This makes the object appear more dirty and realistic. On the diffusion page you will find a total of seven options which allow you to tweak the details of the diffusion to your liking.
 
+(BW:  Eliminating the 'you'.  Let's not overuse.).  The diffusion channel is useful for making an object appear more dirty and thus realistic. The diffusion page has a seven options that adjust the parameters of the diffusion channel.
+
+(I wonder if there is a visual illustration of this 'dirty' effect.  It could be quite useful for the car scenes if we can control it in PBRT.)
+
 #### Brightness
 
-The slider in this option changes the brightness of the channel’s color and functions like a multiplier.
+This slider changes the brightness of the channel’s color and functions like a multiplier.
 
 #### Affect Luminance, Affect Specular, Affect Reflection
+
+(BW:  In Psychology Affect means emotion.  I wonder what it means in computer graphics.)
 
 Enabling these options will let the diffusion affect the luminance, specular, and reflection respectively, giving the object a more realistic look. The darker the area in the diffusion map, the darker the corresponding region of reflectance, luminance, and specularity. The specular channel is on by default because it adds to the realism greatly.
 
@@ -28,17 +36,25 @@ Enabling these options will let the diffusion affect the luminance, specular, an
 
 This option lets you select or define a 2d texture for your object.
 
+(BW:) This option selects or defines a 2d texture that defines the surface of an object.  The texture has a dramatic impact on what an object looks like.  The same geometric object (a sphere?) with two different textures is shown here:
+
+PUT IN IMAGE.
+
 #### Mix Mode
 
 This option lets you mix the colors and textures using one of its four modes:
+
+This option is useful for mixing colors and textures.  The quantitative mixing has four different modes:
 
 ##### Normal
 
 In normal mode, mix strength determines the opacity of the texture. In Cinema4D, textures are placed above the color, which means if you set the opacity to 100% you will only be able to see the texture.
 
+(BW) In normal mode, the "mix strength" determines the texture opacity. In Cinema4D, textures are placed on the top layer of the surface, above the color layer. Thus, setting the texture opacity to 100% means the texture is visible and the color layer is invisible.
+
 ##### Add, Subtract, Multiply
 
-In these three modes, the RGB values of the color will be added to, subtracted from, or multiplied to the RGB values of the texture. For example, given a texture and color with values 20/10/20 and 5/5/5 respectively, the add mode will result in 25/15/25, and the subtract and multiplication modes will give 15/5/15 and 100/50/100. Values won't be clamped.
+(BW: Excellent example!  This kind of example is very helpful to me!) These three modes define how the the color (RGB) values are combined with the texture. For example, given a texture and color with values 20/10/20 and 5/5/5 respectively, the add mode will result in 25/15/25, and the subtract and multiplication modes will give 15/5/15 and 100/50/100. Values won't be clamped (Can Max explain what 'clamped' means mathematically?).
 
 #### Mix Strength
 
