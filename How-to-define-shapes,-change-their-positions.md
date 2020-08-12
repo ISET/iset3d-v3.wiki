@@ -14,3 +14,10 @@ Positioning objects in Cinema4d can be difficult if you wanted to shift the posi
 
 <img src="https://github.com/isetcam/iset3d/wiki/images/c4d_transfer_tool.png">
 </p>
+
+### Extrude
+
+One very useful function that can be used in Cinema4D which can instantly transform any kind of 2D vector into a 3D object. This tool can be used on lots of things such as a spline but will only work once it is given a child object to operate on. Once the 2D vector is a child object of the specified extrude option you have selected it will transform that spline or polygon.If your unsure of how to create parent-child hierarchy in Cinema4D you can refer to the first paragraph on this page about spatial dimensions. This tool is very useful for creating 3D objects out of any shapes you have made with a spline which is not available as one of the default 3D objects. The extrude tool can be found at the top of the screen and you can select from a variety of different options such as the lathe tool which rotates the spline around the y axis which can be used for creating objects such as vases and cups.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_extrude.png">
+</p>
