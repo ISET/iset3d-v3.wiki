@@ -1,4 +1,4 @@
-[Back to Cinema4D](Cinema4D)
+[Back to Cinema4D](cinema4d)
 
 ### Materials
 
