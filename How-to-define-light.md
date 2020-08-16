@@ -31,6 +31,9 @@ If you want change the attributes of one of the light sources within your scene 
 
 When exporting files from Cinema4D to PBRT you should be aware of which light sources are compatible and correctly translate over to PBRT. You can find which light sources can be exported from Cinema4D and which are ignored in the table below. Some of the light sources such as the spot and target lights are not ignored by the exporter however are unclassified within the geometry file of the PBRT.
 
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_to_pbrt_lights.png">
+</p>
+
 
 
 
