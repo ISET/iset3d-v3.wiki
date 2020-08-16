@@ -27,4 +27,10 @@ For example the area light is good for lighting scenes such as the Cornell box w
 
 If you want change the attributes of one of the light sources within your scene instead of all of them in the render settings you can select the light source you want to change and alter it in the **bottom right** of the screen. There you can control things such as color, brightness, falloff and other properties, and for adjusting density and color of each light's shadows. These options are all helpful when creating a detailed scene.
 
+### Exporting to PBRT
+
+When exporting files from Cinema4D to PBRT you should be aware of which light sources are compatible and correctly translate over to PBRT. You can find which light sources can be exported from Cinema4D and which are ignored in the table below. Some of the light sources such as the spot and target lights are not ignored by the exporter however are unclassified within the geometry file of the PBRT.
+
+
+
 
