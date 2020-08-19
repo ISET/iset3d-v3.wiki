@@ -50,13 +50,11 @@ This option is useful for mixing colors and textures.  The quantitative mixing h
 
 ##### Normal
 
-In normal mode, mix strength determines the opacity of the texture. In Cinema4D, textures are placed above the color, which means if you set the opacity to 100% you will only be able to see the texture.
-
-(BW) In normal mode, the "mix strength" determines the texture opacity. In Cinema4D, textures are placed on the top layer of the surface, above the color layer. Thus, setting the texture opacity to 100% means the texture is visible and the color layer is invisible.
+In normal mode, the "mix strength" determines the texture opacity. In Cinema4D, textures are placed on the top layer of the surface, above the color layer. Thus, setting the texture opacity to 100% means the texture is visible and the color layer is invisible.
 
 ##### Add, Subtract, Multiply
 
-(BW: Excellent example!  This kind of example is very helpful to me!) These three modes define how the the color (RGB) values are combined with the texture. For example, given a texture and color with values 20/10/20 and 5/5/5 respectively, the add mode will result in 25/15/25, and the subtract and multiplication modes will give 15/5/15 and 100/50/100. Values won't be clamped (Can Max explain what 'clamped' means mathematically?).
+These three modes define how the the color (RGB) values are combined with the texture. For example, given a texture and color with values 20/10/20 and 5/5/5 respectively, the add mode will result in 25/15/25, and the subtract and multiplication modes will give 15/5/15 and 100/50/100. Values won't be clamped meaning they wont be restricted to a certain range.
 
 #### Mix Strength
 
@@ -65,6 +63,9 @@ This option defines the mixing proportion of the texture and color or brightness
 ### Transparency channel
 
 This channel lets you define the transparency of the material with a slider. As the transparency increases, color is lost. You can also load a texture in as a transparency map. The brighter the pixel on the map, the more transparent it is. This channel has 17 options.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_transparency_channel.png" width="800" height="470">
+</p>
 
 #### Refraction Preset
 
