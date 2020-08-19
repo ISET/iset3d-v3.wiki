@@ -18,12 +18,10 @@ You can input your own images on materials by going into the color channel in th
 
 ### Diffusion channel
 
-The diffusion channel lets you darken the object in specific areas using a diffusion map. This makes the object appear more dirty and realistic. On the diffusion page you will find a total of seven options which allow you to tweak the details of the diffusion to your liking.
+The diffusion channel allows the object to be darkened in specific areas using a diffusion map. This makes the object appear more dirty and realistic. On the diffusion page you will find a total of seven options which allow the details of the diffusion to your liking.
 
 <img src="https://github.com/isetcam/iset3d/wiki/images/c4d_diffusion.png">
 </p>
-
-(BW:  Eliminating the 'you'.  Let's not overuse.).  The diffusion channel is useful for making an object appear more dirty and thus realistic. The diffusion page has a seven options that adjust the parameters of the diffusion channel.
 
 (I wonder if there is a visual illustration of this 'dirty' effect.  It could be quite useful for the car scenes if we can control it in PBRT.)
 
@@ -39,11 +37,10 @@ Enabling these options will let the diffusion affect the luminance, specular, an
 
 #### Texture
 
-This option lets you select or define a 2d texture for your object.
+This option selects or defines a 2d texture that defines the surface of an object.  The texture has a dramatic impact on what an object looks like.  The same geometric object with multiple different textures is shown here:
 
-(BW:) This option selects or defines a 2d texture that defines the surface of an object.  The texture has a dramatic impact on what an object looks like.  The same geometric object (a sphere?) with two different textures is shown here:
-
-PUT IN IMAGE.
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_example_textures.png" width="800" height="470">
+</p>
 
 #### Mix Mode
 
