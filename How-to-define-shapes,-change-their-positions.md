@@ -28,3 +28,15 @@ Splines are a sequence of vertices connected by lines, lying in 3D space. The sp
 
 <img src="https://github.com/isetcam/iset3d/wiki/images/c4d_spline.png">
 </p>
+
+### Extrude Inner
+
+One of the key features of the Cornell box is the hole in the top of it letting the light into the box. This can be easily done by selecting the top face of the box with the polygon tool and select the mesh button along the top of the screen and choose the extrude inner tool, then you can select the size of the hole you want to create in the top of the box.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_extrude_inner.png">
+</p>
+
+### Importing Objects
+
+
+
