@@ -40,6 +40,6 @@ One of the key features of the Cornell box is the hole in the top of it letting 
 
 Importing complex 3D objects can be very useful for people just beginning to use Cinema4D and as a big time save because lots of the time there is already an obj file of the object you want to make which you can import into your scene with ease. First you must find the obj file of the object you are looking for online which may not always be there, then open the file with Cinema4D so you can access it. From there you can either create your scene around the object or copy and paste it into a scene you already have such as the Cornell box like in the image below.
 
-<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_cornell_imports.png">
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_cornell_imports.png height = "40" width="40">
 </p>
 
