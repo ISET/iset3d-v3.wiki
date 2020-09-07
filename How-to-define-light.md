@@ -1,9 +1,5 @@
 [Back to Cinema4D](cinema4d)
 
-
-* Some pictures to see what is meant by **render settings** and the other parameters (e.g., **gamma**)
-* Overview of the options for the rendering settings
-
 ### Render Settings
 
 <img src="https://github.com/isetcam/iset3d/wiki/images/c4d_render_settings.png">
