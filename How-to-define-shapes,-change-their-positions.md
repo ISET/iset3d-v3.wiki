@@ -42,4 +42,3 @@ Importing complex 3D objects can be very useful for people just beginning to use
 
 <img src="https://github.com/isetcam/iset3d/wiki/images/c4d_cornell_imports.png" width="250" height="235">
 </p>
-
