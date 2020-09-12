@@ -42,3 +42,10 @@ Importing complex 3D objects can be very useful for people just beginning to use
 
 <img src="https://github.com/isetcam/iset3d/wiki/images/c4d_cornell_imports.png" width="250" height="235">
 </p>
+
+### Bevel Tool
+
+The bevel tool is a very useful object in Cinema4D that can be used to smooth down edges. The bevel function can either be used by selecting the regular bevel tool by **right clicking** in edges mode after making the object editable using the **C key**, or the bevel deformer which can be found in the deformers section in the **create tab** at the top of the screen. While the bevel tool is used to smooth specific edges the bevel deformer can be used to smooth entire objects by making that object a child. The Bevel deformer can also be used to bevel certain edges if you use the **edge set selection** and and drop and drag it in to the options tab of the deformer. An important tip is that you should always bevel objects later in the creation of your scene because it can become messy and interfere with other subdivisions if added in earlier on.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_bevel_tool.png">
+</p>
