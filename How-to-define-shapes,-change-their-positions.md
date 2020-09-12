@@ -49,3 +49,5 @@ The bevel tool is a very useful object in Cinema4D that can be used to smooth do
 
 <img src="https://github.com/isetcam/iset3d/wiki/images/c4d_bevel_tool.png">
 </p>
+
+### Line Cut
