@@ -51,3 +51,8 @@ The bevel tool is a very useful object in Cinema4D that can be used to smooth do
 </p>
 
 ### Line Cut
+
+The line cut tool is a very helpful tool within cinema4D which allows the user to cut specific polygons and create new polygons which can then be paired with tools like the extrude tool for example to create new 3D objects or modify preexisting ones. It can be accessed by **pressing k-k** or by **right-clicking** a specific polygon while in the polygon mode. Another method of cutting polygons if you want a more detailed cut is by taking a spline you have created and then project it onto the polygon you want to cut and **select a point** and **hold command** with the line cut to **project the shape** of the spine onto the polygon. If you have created multiple cuts on a polygon that you want to connect into one cut you can shift click all the polygons you want to fuse and then right click to **melt** the multiple polygons together.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_line_cut.png">
+</p>
