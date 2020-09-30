@@ -61,6 +61,12 @@ The line cut tool is a very helpful tool within cinema4D which allows the user t
 
 The duplicate tool is an essential tool in cinema4D which allows you to copy any object and paste it however many times you want. This allows the user to duplicate complex 3D objects to save lots of time and alter them all as one object instead of individually. It can be found by going to the **tools tab** at the top of the screen and selecting the **duplicate** option. Make sure before you select the duplicate tool before you select the object that you want to copy. You can then edit the settings of the duplication in the **bottom right** such as the copies and the rotation of the objects.
 
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_duplicate_tool.png">
+</p>
+
 ### Arrange Tool
 
 Another useful tool that can be very helpful in certain cinema4d scenes is the arrange tool which arranges specified objects into certain positions together. The arrange tool has lots of applications such as efficiently lining up certain objects or arranging them into a cool pattern. To find the arrange tool go to the **tool tab** at the top of screen and select the **arrange** button underneath. Before using the arrange tool make sure you have selected all of the objects you want to arrange together by **shift clicking** on them. The arrangement of the objects can be edited in the bottom right if you have the arrange tool selected in the settings area in the **bottom-right** which allows you to edit things such as the rotation of the objects and the shape of the arrangement.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_arrange_tool.png">
+</p>
