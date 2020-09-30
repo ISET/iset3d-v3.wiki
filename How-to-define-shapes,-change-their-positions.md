@@ -70,3 +70,10 @@ Another useful tool that can be very helpful in certain cinema4d scenes is the a
 
 <img src="https://github.com/isetcam/iset3d/wiki/images/c4d_arrange_tool.png">
 </p>
+
+### Joint Tool
+
+The joint tool is a very unique tool in Cinema4D which allows the user to create joint between 3D objects. This has a large variety of applications when creating a scene such as for making life-like bodies and it can also be very helpful when creating animations of moving objects. The joint tool can be accessed from the drop down **character** menu on the top of the screen. When adding joints to edges make sure the snap tool is enabled by clicking the **magnet icon** on the left-hand side. When adding joints make sure **two points **are selected and **command-click**. To bind something to a joint go to the character tab then go to **commands** and press **bind**. After you have created the joint other geometry in the scene is still editable within the scene and if you return to **object mode** everything should still snap back to its original position.
+
+<img src="https://github.com/isetcam/iset3d/wiki/images/c4d_joint_tool.png">
+</p>
