@@ -81,3 +81,7 @@ The joint tool is a very unique tool in Cinema4D which allows the user to create
 ### Arcs
 
 An arc is a key geometrical shape and within Cinema4D there are many ways to make them. One option when creating an arc in your scene is to extrude a spline which already has an arc which you made in spline mode by selecting the **curve spline pen** and then making the spline a child of the extrude tool. Another method is to take two edges from an object you want to add a curve to and then right click and use the **bevel tool** and increase the curve until you want the arc shape you desire. Once you have made either of the but you want an arced polygon instead of a 3-dimensional object they can be flattened into a polygon by editing the width in the **bottom-right.**
+
+### Volume Builder
+
+The volume builder 
