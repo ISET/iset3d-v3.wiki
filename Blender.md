@@ -8,3 +8,4 @@ Instructions for installing Blender and the exporter.
 Instructions for creating a scene in Blender, including instructions for adding Blender images downloaded from the web to your scene.
 
 ## [Export the Blender scene](Export-Blender-scene)
+Instructions for exporting your Blender scene for iset3d.
