@@ -8,6 +8,6 @@
 * Open the drop-down menu for `Render Engine` and select `PBRT_Renderer` (circled in red above).
 
 ## Set up the default Blender scene
-
+* When you open Blender, the default Blender scene contains a light. Left-click the light (circled in yellow below) and delete it (`[delete]`).
 
 ## Set up the camera for iset3d
