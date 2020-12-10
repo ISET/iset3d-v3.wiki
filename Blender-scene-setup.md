@@ -8,7 +8,7 @@
 * Open the drop-down menu for `Render Engine` and select `PBRT_Renderer` (circled in red above).
 
 ## Set up the default Blender scene
-* When you open Blender, the default Blender scene contains a light. Left-click the light (circled in yellow below) and delete it ([delete]).
+* When you open Blender, the default Blender scene contains a light. Left-click the light (circled in yellow below) and delete it ([del]).
 
 ![](https://i.imgur.com/atM0b4o.png)
 
