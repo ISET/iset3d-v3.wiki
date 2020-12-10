@@ -1,6 +1,6 @@
 [Back to Create Blender scene](Create-Blender-scene)
 
-## Set up pbrt rendering
+## Set up Blender to use the Blender-to-pbrt exporter
 * Open the `Render Properties` tab (circled in yellow below).
 
 ![](https://i.imgur.com/YQrEFz3.png)
