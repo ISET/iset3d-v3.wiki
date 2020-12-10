@@ -10,4 +10,4 @@ We recommend using Blender version 2.8x with the Blender-to-pbrt exporter. These
 
 ## Enable the Blender-to-pbrt exporter
 * In Blender, open the add-on menu (`Edit -> Preferences -> Add-ons`).
-* Enable the add-on by checking the box next to: `Render: io_scene_pbrt`.
+* Enable the add-on by checking the box next to 'Render: io_scene_pbrt'.
