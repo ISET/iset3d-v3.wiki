@@ -7,5 +7,5 @@ We recommend using Blender version 2.8x with the Blender-to-pbrt exporter. These
 * Download the code zip file from the [exporter release page](https://github.com/stig-atle/io_scene_pbrt).
 * Open Blender version 2.8x.
 * Click `Edit -> Preferences -> Add-ons`.
-* Click `Install`, navigate to the exporter .zip file (io_scene_pbrt-master.zip), and click `Install Add-on`.
+* Click `Install`, navigate to the exporter .zip file ('io_scene_pbrt-master.zip'), and click `Install Add-on`.
 * Enable the add-on by checking the box next to: `Render: io_scene_pbrt`.
