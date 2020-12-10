@@ -1,7 +1,14 @@
-# Overview
+## Rendering Blender scenes with iset3d
 
-# Install the Blender-to-pbrt exporter
+## Install the Blender-to-pbrt exporter
 
-# Create a Blender scene for iset3d
+## Create a Blender scene for iset3d
 
-# Export the Blender scene
+### Set up camera
+
+### Handle lights
+
+### Create objects
+
+### Set up object materials
+## Export the Blender scene
