@@ -22,3 +22,7 @@ Your camera should now look like this:
 ![](https://i.imgur.com/2woROAb.png)
 
 ## Switch to camera view
+You may find it useful to toggle between the camera view (what the camera sees, and thus, how your scene will look in iset3d) and other views. To switch to camera view (or back to your original view if you're in camera view):
+* Click `View -> Cameras -> Active Camera` (as in the picture below)
+
+![](https://i.imgur.com/CvCG5zQ.png)
