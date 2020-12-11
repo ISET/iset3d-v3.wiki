@@ -13,6 +13,11 @@ To create a new object in your Blender scene:
 * Click the `Add` (circled in yellow below), then `Mesh -> [your object of choice]`.
 
 ## Naming your objects
+You will need to know the name of an object to edit it in iset3d. <<<<Refer to tutorial link here>>>>. You may also find it helpful to use the same string in the names of all related objects, so that you can easily modify all related objects in iset3d. For example, if you create a robot in Blender, you may want to name its parts "RobotTorso" and "RobotLeftArm" so that you can use the string "Robot" to modify all of the robot's parts in iset3d. 
+
+To change the name of an object:
+* Right-click the name of the object under `Scene Collection` (circled in yellow below).
+* Click `ID Data -> Rename`, then type in the new name.
 
 ## Moving your objects
 * Select an object (left-click on the object).
@@ -24,6 +29,11 @@ To create a new object in your Blender scene:
 * Alternatively, click [n] to open the `Transform` menu (circled in red above), and edit the `Rotation` of the object by cliking on the X, Y, or Z rotation to edit it.
 
 ## Adding objects from other Blender scenes
+You may want to copy in objects from other Blender scenes (such as scenes downloaded from 3D scene libraries) into your Blender scene. To do so:
+* You can open the other scene in Blender, left-click to select an object, click [ctrl]+[c] to copy the object, and click [ctrl]+[v] in your scene to copy the object into your scene.
+* Alternatively, if you want to work with two instances of Blender at the same time to copy over multiple objects from the other Blender scene into your scene. To open a 2nd instance of Blender:
+  * Right-click the Blender application icon.
+  * Click `Show Package Contents -> Contents -> Mac OS -> Blender`. 
 
 ## Lights
 When you open Blender, the default Blender scene contains a light. This light will not be exported by the Blender-to-pbrt exporter, and you can delete it if you'd like. 
