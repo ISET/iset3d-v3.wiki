@@ -1,11 +1,31 @@
 [Back to Create Blender scene](Create-Blender-scene)
 
-## Create an object
-* The default scene also contains a cube object (circled in red above). Delete this as well (unless you want to use it in your scene).
+## Overview
+If you already have a completed Blender scene, you can skip these instructions (though, we recommend checking out the section below on **Naming your objects**). The instructions below will walk through some basics of creating the geometry of objects in Blender. These are general Blender instructions (not specific to the use of the Blender-to-pbrt exporter), as the exporter does not require any special modifications to object geometry.
+
+## The default Blender scene
+If you are working with a new Blender scene, the default scene will come with a cube object (circled in red below) and a light (circled in yellow below). Unless you want to use the cube in your scene, you can delete it (left-click on the cube, then click [del]). The light can also be deleted. See the **Lights** section below for more on lights.
+
+![](https://i.imgur.com/atM0b4o.png)
+
+## Creating an object
+To create a new object in your Blender scene:
+* Click the `Add` (circled in yellow below), then `Mesh -> [your object of choice]`.
 
 ## Naming your objects
 
-## Lights
-* When you open Blender, the default Blender scene contains a light (circled in yellow below). Delete the light (left-click on light; [del]).
+## Moving your objects
+* Select an object (left-click on the object).
+* Click the `Move` button (circled in yellow below), then click a directional arrow and drag to move in that direction.
+* Alternatively, click [n] to open the `Transform` menu (circled in red below), and edit the `Location` of the object by clicking on the X, Y, or Z location to edit it.
 
-![](https://i.imgur.com/atM0b4o.png)
+## Scaling your objects
+* Click [s], then move the mouse cursor outwards or inwards to scale, then left-click to set the scale.
+* Alternatively, click [n] to open the `Transform` menu (circled in red above), and edit the `Rotation` of the object by cliking on the X, Y, or Z rotation to edit it.
+
+## Adding objects from other Blender scenes
+
+## Lights
+When you open Blender, the default Blender scene contains a light. This light will not be exported by the Blender-to-pbrt exporter, and you can delete it if you'd like. 
+
+
