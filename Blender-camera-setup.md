@@ -1,11 +1,10 @@
 [Back to Create Blender scene](Create-Blender-scene)
 
-## Set up Blender to use the Blender-to-pbrt exporter
-* Open the `Render Properties` tab (circled in yellow below).
 
-![](https://i.imgur.com/YQrEFz3.png)
 
-* Open the drop-down menu for `Render Engine` and select `PBRT_Renderer` (circled in red above).
+Optional instructions for editing the location and rotation of the camera in Blender. For use in iset3d, you may find it useful to align the camera to world coordinates.
+
+
 
 ## Set up the default Blender scene
 * When you open Blender, the default Blender scene contains a light (circled in yellow below). Delete the light (left-click on light; [del]).
