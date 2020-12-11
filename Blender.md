@@ -5,7 +5,7 @@ Blender is a free and open-source 3D computer graphics software toolset that you
 Instructions for installing Blender and the exporter.
 
 ## [Create a scene in Blender](Create-Blender-scene) 
-Instructions for creating a scene in Blender, including instructions for adding Blender images downloaded from the web to your scene.
+Instructions for creating a scene in Blender for iset3d.
 
 ## [Export the Blender scene](Export-Blender-scene)
 Instructions for exporting your Blender scene for iset3d.
