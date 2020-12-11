@@ -3,7 +3,8 @@
 ## Set up the camera
 By default, a camera is included in a new Blender scene (circled in yellow below). You can see in the picture below that the default camera position is off to the side, so that the camera is viewing the cube in the scene (located at the origin) at an angle. For use in iset3d, you may find it useful to align the camera to look head-on at the origin. Then, when you want to move an object in your scene directly to the right, for example, you can move it directly along the x-axis.  
 
-![](https://i.imgur.com/ycrAqDQ.png)
+![](https://i.imgur.com/yfPFgmU.png)
+
 To align the camera to look head-on at the origin:
 * Select the camera by left-clicking the camera in the scene (circled in yellow above).
 * Click [n] to open the `Transform` menu (Circled in cyan above).
@@ -18,6 +19,6 @@ To align the camera to look head-on at the origin:
 
 Your camera should now look like this:
 
-
+![](https://i.imgur.com/2woROAb.png)
 
 ## Switch to camera view
