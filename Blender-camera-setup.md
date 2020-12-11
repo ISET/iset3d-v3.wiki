@@ -5,7 +5,7 @@ By default, a camera is included in a new Blender scene (circled in yellow below
 
 ![](https://i.imgur.com/WkOVbxg.png)
 
-To align the camera to look head-on at the origin:
+To align the camera to look head on at the origin:
 * Select the camera by left-clicking the camera in the scene (circled in yellow above).
 * Click [n] to open the `Transform` menu (Circled in cyan above).
 * Edit the `Location` to:
