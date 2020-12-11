@@ -10,7 +10,7 @@ To align the camera to look head on at the origin:
 * Click [n] to open the `Transform` menu (Circled in red above).
 * Edit the `Location` to:
   * X: 0 m
-  * Y: -10 m (this sets the distance of the camera to 10 m - you may edit this later to zoom in or zoom out)
+  * Y: -10 m (this sets the distance of the camera to 10 m - you may want to edit this later to zoom in or zoom out)
   * Z: 0 m
 * Edit the `Rotation` to:
   * X: 90 deg
