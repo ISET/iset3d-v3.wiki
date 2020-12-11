@@ -1,7 +1,7 @@
 [Back to Blender](Blender)
 
 ## Install Blender
-The exporter is written for Blender version 2.8x. These instructions were tested with [Blender v2.81a](https://www.blender.org/download/releases/2-81/). Blender is free to download.
+The exporter is written for Blender version 2.8x. These instructions were tested with [Blender v2.81a](https://www.blender.org/download/releases/2-81/). Blender is free to download and use.
 
 ## Install the Blender-to-pbrt exporter
 * Download the code zip file from the [exporter release page](https://github.com/stig-atle/io_scene_pbrt).
