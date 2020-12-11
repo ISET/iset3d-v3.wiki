@@ -1,6 +1,6 @@
 [Back to Create Blender scene](Create-Blender-scene)
 
-** Lights
+## Lights
 * When you open Blender, the default Blender scene contains a light (circled in yellow below). Delete the light (left-click on light; [del]).
 
 ![](https://i.imgur.com/atM0b4o.png)
