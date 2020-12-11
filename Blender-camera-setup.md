@@ -9,6 +9,6 @@ To align the camera to look head-on at the origin:
 * Select the camera, either by left-clicking the camera in the scene (circled in yellow above) or by left-clicking the camera in the `Scene Collection` list (circled in red above). 
 * Click [n] to open the `Transform` menu (Circled in cyan above).
 * Edit the `Location` to:
-* * d
+ * d
 
 ## Switch to camera view
