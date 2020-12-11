@@ -3,7 +3,7 @@
 ## Overview
 This wiki page provides links to step-by-step instructions for setting up your camera in Blender, creating the geometry of objects in your scene, and setting up your object materials in pbrt format. These instructions are tailored for creating a Blender scene for use in iset3d. You can also find a link to video tutorials on general exporter use on the [exporter release page](https://github.com/stig-atle/io_scene_pbrt).
 
-## [Set up the camera](Blender-scene-setup) 
+## [Set up the camera](Blender-camera-setup) 
 **Optional** instructions for editing the location and rotation of the camera in Blender. For use in iset3d, you may find it useful to align the camera to world coordinates.
 
 ## [Create objects](Blender-objects)
