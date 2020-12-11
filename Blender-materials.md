@@ -11,5 +11,5 @@ We recommend setting up object materials in pbrt format in Blender. You can expo
 * Click `Add` (circled in red above), then `PBRT -> [the material of your choice]`. A new material box will appear.
 * Connect this new material box to `Surface` on the `Material Output` box (as circled in yellow below), by left-clicking and holding the circle next to the name of your material and draggin a line over to the `Surface` circle.
 
-** Edit the pbrt material of an object
+## Edit the pbrt material of an object
 * To edit the color of a material....
