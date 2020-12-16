@@ -10,7 +10,9 @@ If you are working with a new Blender scene, the default scene will come with a 
 
 ## Creating an object
 To create a new object in your Blender scene:
-* Click the `Add` (circled in yellow below), then `Mesh -> [your object of choice]`.
+* Click `Add -> Mesh -> [your object of choice]` (as pictured below).
+
+
 
 ## Naming your objects
 You will need to know the name of an object to edit it in iset3d. Our [Blender tutorial](https://github.com/ISET/iset3d/blob/blender/tutorials/blender/t_piIntro_Blender.m) in iset3d will list the objects in your scene, but you will need to know what name goes with what object. 
