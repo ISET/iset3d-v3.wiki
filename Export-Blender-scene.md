@@ -5,7 +5,7 @@
 
 ![](https://i.imgur.com/PYF4dUx.png)
 
-* Open the drop-down menu for `Render Engine` and select `PBRT_Renderer` (circled in red above).
+* Open the drop-down menu for `Render Engine` (circled in red above) and select `PBRT_Renderer`.
 * Scroll down to the `PBRT Render settings`.
 * For the `Output folder path`:
   * Navigate to your choice of output folder for the exporter output.
