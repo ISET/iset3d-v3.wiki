@@ -29,7 +29,7 @@ To set up pbrt materials, first switch the render engine to the pbrt renderer:
 
 ![](https://i.imgur.com/iCkrYtF.png)
 
-* Connect this new material box to `Surface` on the `Material Output` box by left-clicking and holding the circle next to the name of your chosen material (circled in yellow below) and dragging a line over to the `Surface` circle (circled in red below).
+* Connect this new material box to the `Surface` dot on the `Material Output` box by left-clicking and holding the dot next to the name of your chosen material (circled in yellow below) and dragging a line over to the `Surface` dot (circled in red below).
 
 ![](https://i.imgur.com/xFxyIKb.png)
 
