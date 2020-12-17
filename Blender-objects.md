@@ -29,7 +29,7 @@ To change the name of an object:
 
 ## Moving and rotating your objects
 * Select an object (left-click on the object).
-* Click the `Move` button (circled in yellow below) or the 'Rotate' button (circled in red below), then click-and-hold a directional arrow and drag to move/rotate the object in that direction.
+* Click the `Move` button (circled in yellow below) or the `Rotate` button (circled in red below), then click-and-hold a directional arrow and drag to move/rotate the object in that direction.
 * Alternatively, click [n] to open the `Transform` menu (circled in blue below) and edit the `Location` or the `Rotation` of the object by clicking on the X, Y, or Z location/rotation to edit it.
 
 ![](https://i.imgur.com/9RogSLs.png)
