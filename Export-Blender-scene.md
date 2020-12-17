@@ -3,7 +3,7 @@
 ## Export the Blender scene
 * Open the `Render Properties` tab (circled in yellow below).
 
-![](https://i.imgur.com/YQrEFz3.png)
+![](https://i.imgur.com/PYF4dUx.png)
 
 * Open the drop-down menu for `Render Engine` and select `PBRT_Renderer` (circled in red above).
 * Scroll down to the `PBRT Render settings`.
