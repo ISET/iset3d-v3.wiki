@@ -12,18 +12,22 @@ If you are working with a new Blender scene, the default scene will come with a 
 To create a new object in your Blender scene:
 * Click `Add -> Mesh -> [your object of choice]` (as pictured below).
 
-
+![](https://i.imgur.com/pD74yt2.png)
 
 ## Naming your objects
-You will need to know the name of an object to edit it in iset3d. Our [Blender tutorial](https://github.com/ISET/iset3d/blob/blender/tutorials/blender/t_piIntro_Blender.m) in iset3d will list the objects in your scene, but you will need to know what name goes with what object. 
+You will need to know the name of an object to edit it in iset3d, so we recommend giving your objects unique names in Blender*. Our [Blender tutorial](https://github.com/ISET/iset3d/blob/blender/tutorials/blender/t_piIntro_Blender.m) in iset3d will list the names of the objects in your scene, but you will need to know what name goes with what object.
 
-You may also find it helpful to use the same string in the names of all related objects, so that you can easily modify all related objects in iset3d. For example, if you create a robot in Blender, you may want to name its parts "RobotTorso" and "RobotLeftArm" so that you can use the string "Robot" to modify all of the robot's parts in iset3d. 
+You may also find it helpful to use the same string in the names of all related objects. For example, if you create a robot in your scene, you may want to name its parts "RobotTorso" and "RobotLeftArm". You will then be able to easily modify all related objects in iset3d by, for example, modifying all objects with names that contain the string "Robot".
+
+*
+
+There is one exception: plane objects will not be matched to their names in iset3d. Planes will be given arbitrary names ('Object#n').
 
 To change the name of an object:
 * Right-click the name of the object under `Scene Collection` (circled in yellow below).
 * Click `ID Data -> Rename`, then type in the new name.
 
-**Note:** Plane objects will not be matched to their names in iset3d. Planes will be given arbitrary names ('Object#n').
+![](https://i.imgur.com/KP8SKT5.png)
 
 ## Moving your objects
 * Select an object (left-click on the object).
