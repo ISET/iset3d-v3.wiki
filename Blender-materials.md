@@ -9,7 +9,7 @@ To set up pbrt materials, first switch the render engine to the pbrt renderer:
 
 ![](https://i.imgur.com/PYF4dUx.png)
 
-* Open the drop-down menu for `Render Engine` and select `PBRT_Renderer` (circled in red above).
+* Open the drop-down menu for `Render Engine` (circled in red above) and select `PBRT_Renderer`.
 
 ## Set up the pbrt material of an object
 * Left-click the object to select it.
