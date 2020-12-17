@@ -18,4 +18,4 @@
 
 ## Set up Blender output for iset3d
 * The image will be exported as a .pbrt file named 'test00001.pbrt' into the output folder you selected above, along with a 'meshes' folder and a 'textures' folder. The 'textures' folder will be empty.
-* Move/copy the .pbrt file and the 'meshes' folder into a new folder within the local/scenes directory of your iset3d installation. This folder will be ignored by github, so it won't be synced up with the repository. You will be able to point to your new folder and your pbrt file in our [Blender tutorial](https://github.com/ISET/iset3d/blob/blender/tutorials/blender/t_piIntro_Blender.m) in iset3d.
+* Move/copy the .pbrt file and the 'meshes' folder into a new folder within the local directory of your iset3d installation: iset3d/local/scenes/[your new folder]. This folder will be ignored by github, so it won't be synced up with the repository. It is important to place your new folder in iset3d/local/scenes and not into iset3d/local directly. You will be able to point to your new folder and your pbrt file in our [Blender tutorial](https://github.com/ISET/iset3d/blob/blender/tutorials/blender/t_piIntro_Blender.m) in iset3d.
