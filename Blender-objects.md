@@ -37,7 +37,7 @@ To change the name of an object:
 ## Scaling your objects
 * Select an object (left-click on the object).
 * Click [s], move the mouse cursor outwards or inwards to scale, then left-click to set the scale.
-* Alternatively, click [n] to open the `Transform` menu (circled in blue above), and edit the `Scale` of the object by cliking on the X, Y, or Z scale to edit it.
+* Alternatively, click [n] to open the `Transform` menu (circled in blue above), and edit the `Scale` of the object by clicking on the X, Y, or Z scale to edit it.
 
 ## Adding objects from other Blender scenes
 You may want to copy objects from other Blender scenes (such as scenes downloaded from 3D scene libraries) into your Blender scene.
