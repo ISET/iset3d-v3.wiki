@@ -17,6 +17,7 @@
   * [Blender](Blender)
 * [Assets](Assets)
   * [Asset trees](Asset-trees)
+  * [Asset transforms](Object-transforms)
   * [Asset motion](Asset-motion)
 * [Materials](Materials)
   * [Material properties](Materials)
@@ -28,7 +29,6 @@
   * [ISETCam/Bio Videos](https://github.com/iset/isetcam/wiki/ISETCam-Videos)
   * [Docker](Docker-functions)
   * [Read/Write](Read-Write-functions)
-  * [Object transforms](Object-transforms)
   * [Cloud overview](Cloud-overview)
     * [GCP replication](Cloud-replication)
 
