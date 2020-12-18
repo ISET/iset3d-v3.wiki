@@ -3,7 +3,7 @@
 * [Conceptual overview](Conceptual-overview-(Rendering))
   * [Getting started](Tutorial-scripts)
   * [Recipes](Recipe-class)
-  * [Pixel labels](Pixel-labels)
+  * [Metadata](Pixel-labels)
 * [Cameras](Cameras)
   * [Camera position/motion](Camera-position)
   * [Camera lens](Realistic-lens)
