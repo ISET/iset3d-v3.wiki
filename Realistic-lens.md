@@ -33,7 +33,5 @@ thisR.set('autofocus',true);
 
 ### Notes
 
-We added functionality into the **vistalab/pbrt-V3-spectral** docker container.  At this time, we are testing the ability to move the (x,y,z) position of the lens surfaces and to specify additional properties of a sensor microlens array. The stable features are in the main function, and the new features (which we use in the lab) are in the version labeled 'test'.
+In 2019 we added significant functionality to the lens modeling. We added functionality for detailed modeling of certain aspherical lenses and microlenses (thanks Michael Mara!).  You can read much more about this in the lightfield section of this wiki page.
 
-    docker pull vistalab/pbrt-v3-spectral
-    docker pull vistalab/pbrt-v3-spectral:test
