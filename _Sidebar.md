@@ -24,7 +24,7 @@
   * [Lighting and skymaps](Lights)
 * [Scenes](Assembling-scenes)
    * [Scenes: driving](Scene-Generation)
-   * [Assets database](Asset-database-and-scenes)
+   * [Scene database](Scene-database)
    * [Archiva and Stanford database](Archiva-database)
    * [Flywheel database](Flywheel-database)
 * [Programming overview](Programming-guide)
