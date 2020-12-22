@@ -5,6 +5,10 @@ The **iset3d** repository contains methods to render PBRT files into **isetcam**
 <img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene.png" width="500" height="281">
 </p>
 
+We are developing this toolbox to enable vision scientists and engineers to work with quantitative graphics methods, specifying three-dimensional scenes with physical units.  We think the ability to simulate relatively complex scenes that accurately reflect natural scene properties (illumination, surface reflectance, multiple bounces) will be informative.
+
+A goal in developing the ISET3d functions is to create code that is easy to use and helps make the ideas clear. Computational efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.  Double thanks if you can speed up a calculation and still keept it clear!
+
 We assume that **iset3d** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
 
 ## Overview
@@ -18,12 +22,6 @@ When the recipe specifies pinhole optics, piRender returns a scene spectral radi
 ## Name space
 
 We use the name space pi<X> for functions in this repository. The two letters refer to **P**BRT and **I**SET. (The original name of this repository was pbrt2iset).
-
-## Project goals
-
-We developed this toolbox to enable vision scientists and engineers to work with quantitative graphics methods, specifying three-dimensional scenes with physical units.
-
-A goal in developing the ISET3d functions is to create code that is easy to understand and use. Efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.  Double thanks if you can speed up a calculation and still keept it clear!
 
 ### Current information
 
