@@ -2,6 +2,11 @@
 
 [Return to Assets Database](Asset-database-and-scenes)
 ***
+### Flywheel and Matlab:  Scientific Transparency Toolbox
+
+The [scitran](https://github.com/vistalab/scitran) toolbox and its [wiki](https://github.com/vistalab/scitran/wiki) may be useful for managing our graphics assets.  To use scitran with these assets you must have permission on the stanfordlabs site. 
+
+See the [scitran wiki page](https://github.com/vistalab/scitran/wiki/Installation) for installation instructions.
 
 ## Docker and Flywheel
 
