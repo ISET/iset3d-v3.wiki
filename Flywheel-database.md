@@ -3,6 +3,18 @@
 [Return to Assets Database](Asset-database-and-scenes)
 ***
 
+## Docker and Flywheel - Notes for Yichao's thing and then there is this
+
+If you are working in the older way with Flywheel, you need this Docker container
+
+    docker pull vistalab/pbrt-v3-spectral:flywheel
+
+We are developing a newer version that allows more flexibility for working with Flywheel.  This one will become the flywheel version after we are done testing.
+
+    docker pull vistalab/pbrt-v3-spectral:flywheel-dev
+
+## Assets and Flywheel
+
 We store individual assets on Flywheel.  Our list of assets includes the car below, other vehicles, city street models, pedestrians, trees, buildings, traffic signs and sky maps. A few examples starting at the left are below. We assemble driving scenes procedurally from those assets (example at the right).
 
 <p align="center">
