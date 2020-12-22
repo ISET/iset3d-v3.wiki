@@ -3,7 +3,11 @@
 [Return to Assets Database](Asset-database-and-scenes)
 ***
 
-## Docker and Flywheel - Notes for Yichao's thing and then there is this
+## Docker and Flywheel
+
+Notes for Yichao's Gear should go here
+
+Not sure what this is about (BW):
 
 If you are working in the older way with Flywheel, you need this Docker container
 
