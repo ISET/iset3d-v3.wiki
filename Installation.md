@@ -1,6 +1,10 @@
-The **iset3d** tools have several dependencies that are explained here.  In terms of Matlab, we think we only rely on Matlab's image processing toolbox.
+The **iset3d** tools have several dependencies that are explained here.  
 
 ## Required 
+
+## Matlab
+
+In terms of Matlab, we think we only rely on Matlab's image processing toolbox.  (To check!)
 
 ### Docker
 You must be able to run docker commands on your computer. 
