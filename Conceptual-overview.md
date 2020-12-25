@@ -3,10 +3,10 @@ The ISET3d workflow
 * reads a PBRT scene text file, 
 * allows the user to inspect and modify the scene assets, lights, materials, textures and optics in Matlab, 
 * renders the modified scene to produce various outputs, including
-* *  scene spectral irradiance at the sensor
-* *  a depth map, 
-* *  labels of the materials and objects, 
-* *  an illumination map. 
+  *  scene spectral irradiance at the sensor
+  *  a depth map, 
+  *  labels of the materials and objects, 
+  *  an illumination map. 
 
 ISET3d enables us to take advantage of advanced computer graphics methods (PBRT ray tracing) from within the simple Matlab programming environment. 
 
