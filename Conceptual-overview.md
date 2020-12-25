@@ -1,4 +1,4 @@
-## The ISET3d workflow  
+The ISET3d workflow  
 
 * reads a PBRT scene text file, 
 * allows the user to inspect and edit the scene properties in Matlab, and
