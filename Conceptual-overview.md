@@ -17,8 +17,6 @@ We use the toolbox to generate relatively complex 3D scenes with many objects, t
 
 This overview briefly introduces you to the three components listed above - the PBRT scene file, the Matlab methods for modifying the scene, and the Docker methods for rendering the scene. In fact, the entire Wiki is an explanation of different aspects of these three components. To help users (and ourselves) we have implemented tutorials showing how to use ISET3d. This wiki frequently makes reference to those tutorials, and we hope you will try them and ultimately contribute to them.
 
-At this moment, we are still using PBRT V3.  We have started to move to PBRT V4.  Let us know if you want to help.
-
 ## PBRT Scene definition
 
 PBRT-V3 processing starts with a scene file.  An example of a very simple PBRT scene file is **data/V3/teapot/teapot-area-light.pbrt**.  All the information needed for PBRT to render the teapot is included inside that file.
