@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
-* [Conceptual overview](Conceptual-overview-(Rendering))
+* [Conceptual overview](Conceptual-overview)
   * [Getting started](Tutorial-scripts)
   * [Recipes](Recipe-class)
   * [Metadata](Pixel-labels)
