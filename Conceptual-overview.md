@@ -8,14 +8,16 @@ The ISET3d workflow
   *  labels of the materials and objects, 
   *  an illumination map. 
 
-The PBRT scene text files are generally readable and well-described in the PBRT Book.  The ISET3d environment enables the user to programmatically control the content of the PBRT files from within the simple Matlab programming environment. In this way, we can take advantage of advanced computer graphics methods (PBRT ray tracing).
+The PBRT scene text files are generally readable and well-described in the PBRT Book.  The ISET3d environment enables the user to programmatically control the content of the PBRT files from within the simple Matlab programming environment. In this way, we can express what we want in Matlab and still take advantage of advanced computer graphics methods (PBRT ray tracing).
 
-We are vision scientists interested in complex scenes, optics and visual perception. To make progress, we are particularly interested in specifying the physical units of the scenes, optics, and sensors in our models.  If you have worked with the wonderful artistry of the computer graphics community, you may be aware that often their amazing images are designed to be appreciated by the eye, not for the quantitative scientist. We are working to bridge that gap here.
+We are vision scientists interested in complex scenes, optics and visual perception. We are particularly interested in specifying the physical units of the scenes, optics, and sensors in our models.  If you have worked with the wonderful artistry of the computer graphics community, you may be aware that often their amazing images are designed to be appreciated by the eye, not for the quantitative scientist. We are working to bridge that gap by keeping track of the sizes, intensities, and spectral quantities throughout these calculations.
 
 ## Applications
-We use the toolbox to generate relatively complex 3D scenes with many objects and complex lighting.  We also can experiment with different types of optics, including models of the human eye, multi-element spherical lens, certain types of aspherics, and various types of light field optics.  The ISET3d rendered scenes are provided as ISETCam and ISETBio scenes and optical image structures.
+We use the toolbox to generate relatively complex 3D scenes with many objects, textures, surfaces, and lights. We also experiment with different types of optics, including models of the human eye, multi-element spherical lens, certain types of aspherics, and various types of light field optics.  The ISET3d renderings work with the ISETCam and ISETBio scenes and optical image structures.
 
-This overview beifly introduces you to the three main components listed above - the PBRT scene file, the Matlab methods for modifying the scene, and the Docker methods for rendering the scene.  The toolbox is extensive so that we can only cover a small amount here.  To help users (and ourselves) we have implemented tutorials showing how to use ISET3d to perform many tasks. This wiki frequently makes reference to those tutorials, and we hope you will try them and ultimately contribute to them.
+This overview briefly introduces you to the three components listed above - the PBRT scene file, the Matlab methods for modifying the scene, and the Docker methods for rendering the scene. In fact, the entire Wiki is an explanation of different aspects of these three components. To help users (and ourselves) we have implemented tutorials showing how to use ISET3d. This wiki frequently makes reference to those tutorials, and we hope you will try them and ultimately contribute to them.
+
+At this moment, we are still using PBRT V3.  We have started to move to PBRT V4.  Let us know if you want to help.
 
 ## PBRT Scene definition
 
