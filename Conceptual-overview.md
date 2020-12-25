@@ -1,3 +1,9 @@
+The ISET3d workflow  (a) reads a PBRT scene text file, (b) allows the user to inspect and modify the scene assets, lights, materials, textures and optics in Matlab, (c) renders the modified scene to produce the scene spectral irradiance at the sensor, a depth map, labels of the materials and objects, an illumination map. ISET3d enables us to take advantage of advanced computer graphics methods (PBRT ray tracing) from within the simple Matlab programming environment. 
+
+We use the toolbox to generate relatively complex 3D scenes with many objects and complex lighting.  We also can experiment with different types of optics, including models of the human eye, multi-element spherical lens, certain types of aspherics, and various types of light field optics.  The ISET3d rendered scenes are provided as ISETCam and ISETBio scenes and optical image structures.
+
+This conceptual overview introduces you to the three main components listed above - the PBRT scene file, the Matlab methods for modifying the scene, and the Docker methods for rendering the scene.  The toolbox is extensive so that we can only cover a small amount here.  To help users (and ourselves) we have implemented tutorials showing how to use ISET3d to perform many tasks. This wiki frequently makes reference to those tutorials, and we hope you will try them and ultimately contribute to them.
+
 ## PBRT Scene definition
 
 PBRT-V3 processing starts with a scene file.  An example of a very simple PBRT scene file is **data/V3/teapot/teapot-area-light.pbrt**.  All the information needed for PBRT to render the teapot is included inside that file.
