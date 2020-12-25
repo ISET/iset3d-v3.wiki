@@ -1,18 +1,21 @@
-The ISET3d workflow  
+## The ISET3d workflow  
 
 * reads a PBRT scene text file, 
-* allows the user to inspect and modify the scene assets, lights, materials, textures and optics in Matlab, 
-* renders the modified scene to produce various outputs, including
+* allows the user to inspect and edit the scene properties in Matlab, and
+* renders the modified scene to produce outputs, including
   *  scene spectral irradiance at the sensor
   *  a depth map, 
   *  labels of the materials and objects, 
   *  an illumination map. 
 
-ISET3d enables us to take advantage of advanced computer graphics methods (PBRT ray tracing) from within the simple Matlab programming environment. 
+The PBRT scene text files are generally readable and well-described in the PBRT Book.  The ISET3d environment enables the user to programmatically control the content of the PBRT files from within the simple Matlab programming environment. In this way, we can take advantage of advanced computer graphics methods (PBRT ray tracing).
 
+We are vision scientists interested in complex scenes, optics and visual perception. To make progress, we are particularly interested in specifying the physical units of the scenes, optics, and sensors in our models.  If you have worked with the wonderful artistry of the computer graphics community, you may be aware that often their amazing images are designed to be appreciated by the eye, not for the quantitative scientist. We are working to bridge that gap here.
+
+## Applications
 We use the toolbox to generate relatively complex 3D scenes with many objects and complex lighting.  We also can experiment with different types of optics, including models of the human eye, multi-element spherical lens, certain types of aspherics, and various types of light field optics.  The ISET3d rendered scenes are provided as ISETCam and ISETBio scenes and optical image structures.
 
-This conceptual overview introduces you to the three main components listed above - the PBRT scene file, the Matlab methods for modifying the scene, and the Docker methods for rendering the scene.  The toolbox is extensive so that we can only cover a small amount here.  To help users (and ourselves) we have implemented tutorials showing how to use ISET3d to perform many tasks. This wiki frequently makes reference to those tutorials, and we hope you will try them and ultimately contribute to them.
+This overview beifly introduces you to the three main components listed above - the PBRT scene file, the Matlab methods for modifying the scene, and the Docker methods for rendering the scene.  The toolbox is extensive so that we can only cover a small amount here.  To help users (and ourselves) we have implemented tutorials showing how to use ISET3d to perform many tasks. This wiki frequently makes reference to those tutorials, and we hope you will try them and ultimately contribute to them.
 
 ## PBRT Scene definition
 
