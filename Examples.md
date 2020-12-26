@@ -1,7 +1,8 @@
 
 [San Miguel Example](San-Miguel-example)
 
-Cornell box links from here
+
+[Cornell box links from here](Example-Cornell-box)
 
 In which our hero Krithin does some writing to describe how he built the nano and mini Cornell boxes.  Materials and such.
 
