@@ -1,4 +1,4 @@
-ISET3D includes a number of tutorial scripts (t_pi*) to help new users explore the ISET3d functions. These scripts cover topics such as image formation with and without lenses, changing material properties, and moving cameras and assets.  The directory (iset3d/tutorials/*) contains multiple scripts.  This page briefly describes two of the scripts in the 'Introduction' sub-directory.
+ISET3D includes a number of tutorial scripts (t_piIntro*) to help new users explore the ISET3d functions. These scripts cover topics such as image formation with and without lenses, changing material properties, and moving cameras and assets.  The directory (iset3d/tutorials/*) contains multiple scripts.  This page briefly describes two of the scripts in the 'Introduction' sub-directory.
 
 ## Pinhole optics scene
 
