@@ -19,6 +19,10 @@ This overview briefly introduces you to the three components listed above - the 
 
 ## PBRT Scene definition
 
+## Background
+
+This [link describing pbrt](https://www.pbrt.org/fileformat-v3.html#overview) is important for understanding the parameters that control PBRT rendering.
+
 PBRT-V3 processing starts with a scene file.  An example of a very simple PBRT scene file is **data/V3/teapot/teapot-area-light.pbrt**.  All the information needed for PBRT to render the teapot is included inside that file.
 
 For more typical (and complex) scenes, the scene PBRT file (**sceneName.pbrt**) contains "Include" statements that incorporate other files. In ISET3d the most common files are named **sceneName_geometry.pbrt** and **sceneName_material.pbrt**. Additional resource files for rendering textures and spectral power distributions are in local directories. Many scenes use **exr** files to define the skymap.
