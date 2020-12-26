@@ -1,6 +1,6 @@
 The **iset3d** tools have several dependencies that are explained here.  
 
-## Required 
+# Required 
 
 ### Matlab
 
@@ -33,7 +33,7 @@ The Remote Data Toolbox and possibly other portions of the code use Guillaume Fl
 
     git clone https://github.com/gllmflndn/JSONio
 
-## Optional 
+# Optional 
     
 ### Lightfield Toolbox
 
