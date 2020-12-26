@@ -29,7 +29,7 @@
    * [Driving scenes](Database-driving-scenes)
    * [Archiva and Stanford database](Database-Archiva)
    * [Flywheel database](Database-Flywheel)
-   * [Cinema4D](Cinema4d-overview)
+   * [Cinema4D](Cinema4d)
    * [Blender](Blender)
 * [Programming overview](Programming-guide)
   * [ISETCam/Bio Videos](https://github.com/iset/isetcam/wiki/ISETCam-Videos)
