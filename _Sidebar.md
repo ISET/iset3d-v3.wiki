@@ -22,7 +22,7 @@
   * [Lighting and skymaps](Lights)
 * [Scenes](Assembling-scenes)
    * [ISET3d scenes](Database-ISET3d)
-   * [Driving scenes](Scene-Generation)
+   * [Driving scenes](Database-driving-scenes)
    * [Archiva and Stanford database](Database-Archiva)
    * [Flywheel database](Database-Flywheel)
 * [Rendering](Rendering-main)
