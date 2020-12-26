@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
-* [Overview](ISET3d-overview)
+* [Overview](ISET3d-workflow)
   * [Quick start](ISET3d-starting)
   * [Recipe editing](ISET3d-editing)
   * [Rendering](ISET3d-rendering)
