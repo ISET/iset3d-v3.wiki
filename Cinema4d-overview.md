@@ -7,13 +7,13 @@ Cinema 4D provides us with a graphical means of setting up scenes.  For many of 
 ## [Simulating the Cornell Box](Simulating-the-Cornell-box) 
 The Cornell Box experimental work is one of the first applications using Cinema 4D.
 
-## [Creating a scene](Creating-A-Cinema4d-Scene)
+## [Creating a scene](Cinema4d-scene)
 Setting up the scene environment.
 
-## [Geometry](How-to-define-shapes,-change-their-positions)
+## [Geometry](Cinema4d-define-shapes)
 Placing the shapes in the scene
 
-## [Materials](How-to-define-materials)
+## [Materials](Cinema4d-define-materials)
 Choosing the materials and textures.
 
 ## [Lighting](How-to-define-light)
