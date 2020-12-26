@@ -13,7 +13,7 @@
   * [Asset transforms](Asset-transforms)
   * [Asset motion](Asset-motion)
 * [Materials](Materials)
-  * [Material properties](Materials)
+  * [Material properties](Materials-properties)
   * [Spectral representations](Wavelength)
 * [Textures](Textures)
 * [Lights](Lights)
