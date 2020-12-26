@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
-* [Conceptual overview](ISET3d-overview)
+* [Overview](ISET3d-overview)
   * [Getting started](ISET3d-starting)
   * [Recipe editing](ISET3d-editing)
 * [Camera overview](Camera-overview)
