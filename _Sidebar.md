@@ -2,7 +2,7 @@
 * [Installation](Installation)
 * [Conceptual overview](Conceptual-overview)
   * [Getting started](Conceptual-overview-starting)
-  * [Recipes](Conceptual-overview-editing)
+  * [Recipe editing](Conceptual-overview-editing)
 * [Camera overview](Camera-overview)
   * [Position/motion](Camera-position)
   * [Lens](Camera-lens)
