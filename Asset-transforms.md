@@ -1,4 +1,9 @@
 
+Relative and world coordinates.
+
+Rotations and translations.
+
+Not clear the rest below here is still relevant.
 
 * In which we explain TL's new methods for finding and editing objects within a scene. Maybe we can illustrate with the teapot-area-light example.
 
