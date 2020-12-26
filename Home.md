@@ -31,7 +31,4 @@ We are now working on integrating the methods we added to PBRT V3 into PBRT V4. 
 
 We are reorganizing the representation of graphics objects (assets) in the Matlab code.  This work is well under-way in the _material_ branch. We hope to merge that work into the dev branch in January, 2021.
 
-## Background
-This [link describing pbrt](https://www.pbrt.org/fileformat-v3.html#overview) is important for understanding the parameters  that control PBRT rendering.
-
 
