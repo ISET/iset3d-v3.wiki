@@ -3,7 +3,7 @@
 * [Conceptual overview](Conceptual-overview)
   * [Getting started](Conceptual-overview-starting)
   * [Recipes](Conceptual-overview-editing)
-* [Cameras](Cameras)
+* [Camera overview](Camera-overview)
   * [Camera position/motion](Camera-position)
   * [Camera lens](Realistic-lens)
   * [Light field](Lightfield)
