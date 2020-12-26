@@ -12,7 +12,7 @@
   * [Asset transforms](Object-transforms)
   * [Asset motion](Asset-motion)
   * [Assets: importing](Conceptual-overview-(Assets))
-      * [Cinema4D](cinema4d)
+      * [Cinema4D](Cinema4d-overview)
       * [Blender](Blender)
 * [Materials](Materials)
   * [Material properties](Materials)
