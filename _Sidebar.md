@@ -22,7 +22,7 @@
   * [Irradiance](Rendering-irradiance)
   * [Depth](Rendering-depth)
   * [Metadata](Pixel-labels)
-* [Scenes](Scene-overview)
+* [Scene data](Scene-overview)
    * [ISET3d scenes](Database-ISET3d)
    * [Driving scenes](Database-driving-scenes)
    * [Databases](Database-overview)
