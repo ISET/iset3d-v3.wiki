@@ -25,7 +25,7 @@
   * [Irradiance](Rendering-irradiance)
   * [Depth](Rendering-depth)
   * [Metadata](Pixel-labels)
-* [Scenes](Assembling-scenes)
+* [Databases](Database-overview)
    * [ISET3d scenes](Database-ISET3d)
    * [Driving scenes](Database-driving-scenes)
    * [Archiva and Stanford database](Database-Archiva)
