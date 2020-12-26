@@ -39,7 +39,6 @@
     * [GCP replication](Cloud-replication)
 
 ***
-* [Examples](Examples-Cornell-Box)
-* [San Miguel (V2) example](San-Miguel-example)
+* [Examples](Examples)
 * [Notes](Notes)
 * [TODO](TODO)
