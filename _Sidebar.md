@@ -4,7 +4,7 @@
   * [Quick start](ISET3d-starting)
   * [Recipe editing](ISET3d-editing)
   * [Rendering](ISET3d-rendering)
-* [Camera](Camera-overview)
+* [Camera](Camera)
   * [Position/motion](Camera-position)
   * [Lens](Camera-lens)
   * [Light field](Camera-lightfield)
