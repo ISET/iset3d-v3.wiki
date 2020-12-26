@@ -11,7 +11,10 @@ Read 1 materials
 Reading C4D geometry information.
 >> 
 ```
-The variable **thisR** is an instance of the recipe class.  It contains a combination of data and rendering parameters that will be passed to the Docker container that renders the scene.  
+
+The variable **thisR** is an instance of the recipe class.  For now, the main thing to know is this:  When we invoked piRecipeDefault('scene name','sphere'), that function called **piRead**.  The piRead function opened the PBRT scene file and parsed its contents.  The data in the scene file were stored in thisR. 
+
+The recipe contains a data and rendering parameters that will be used to render the scene. There is no reason to worry about most of these slots now.  But from the listing below, you can see that many of the slots describe camera (optics), sensor (film), rendering properties, and scene contents (assets, materials, lights, textures).  
 
 ```
 >> thisR
@@ -46,19 +49,32 @@ thisR =
 >> 
 ```
 
+The recipe class also has many methods. The ones that will be the most important for you are the 'set' and 'get' methods, as in
 
+```
+thisR.get('parameter')
+thisR.set('parameter',val)
+```
 
+More on these later, but in general we try edit the recipes by calls to thisR.set().  This type of object programming makes the code relatively easy to read.
 
+## Rendering a recipe
 
+To render a recipe, we write it out.  This command is simply
 
+```
+piWrite(thisR);
+```
 
-<p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="450" height="350">
-</p>
+The piWrite command converts the recipe into a PBRT scene text file written out in directory specified in the recipe itself (outputFile).  By default we place the output file in the 'local' directory of ISET3d.
 
-## Realistic camera with optics
-[**t_piIntro_fisheyelens**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_fisheyelens.m).  Illustrates how to compute the irradiance at the sensor, which we call the optical image. This inserts a 'realistic' camera with a fisheye lens, for a large effect. An array of different lenses are available in the data/lens directory.  Many lens parameters can be set using the recipe.set() commands.
+To call the Docker container that renders the new scene text file using PBRT we call
 
-<p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/fisheyelens.png" width="450" height="300">
-</p>
+```
+scene = piRender(thisR);
+```
+
+The piRender function sets up the Docker environment so that the container can read the modified PBRT file and write the spectral radiance (or irradiance if your recipe has a lens).  The piRender function also reads the data that is written out by PBRT, returning it in the form of an ISETCam/Bio scene structure, or if there is a lens an optical image structure.
+
+That's it.   On to editing.
+
