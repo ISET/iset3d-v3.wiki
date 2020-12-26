@@ -1,4 +1,4 @@
-[See this](Cinema4d - Getting started)
+[See this](Cinema4d-Getting-started)
 
 ## Overview of Cinema 4D
 
