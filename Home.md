@@ -1,5 +1,5 @@
 
-The **iset3d** repository contains methods to render PBRT files into **isetcam** (or **isetbio**) scenes and optical images.  This is an example of a rendered image using these methods.
+The **ISET3d** repository contains methods to render PBRT files into **isetcam** (or **isetbio**) scenes and optical images.  This is an example of a rendered image using these methods.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene.png" width="500" height="281">
@@ -9,7 +9,7 @@ We are developing this toolbox to enable vision scientists and engineers to work
 
 A goal in developing the ISET3d functions is to create code that is easy to use and helps make the ideas clear. Computational efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.  Double thanks if you can speed up a calculation and still keept it clear!
 
-We assume that **iset3d** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
+We assume that **ISET3d** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
 
 ## Overview
 
