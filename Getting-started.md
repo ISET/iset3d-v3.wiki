@@ -11,8 +11,46 @@ Read 1 materials
 Reading C4D geometry information.
 >> 
 ```
+The variable **thisR** is an instance of the recipe class.  It contains a combination of data and rendering parameters that will be passed to the Docker container that renders the scene.  
 
-The ISETCam scene output window is:
+```
+>> thisR
+
+thisR = 
+
+  recipe with properties:
+
+            camera: [1×1 struct]
+           sampler: [1×1 struct]
+              film: [1×1 struct]
+            filter: [0×0 struct]
+        integrator: [1×1 struct]
+          renderer: []
+            lookAt: [1×1 struct]
+             scale: []
+             world: {5×1 cell}
+            lights: {1×0 cell}
+    transformTimes: [0×0 struct]
+         inputFile: '/Users/wandell/Documents/MATLAB/iset3d/data/V3/sphere/sphere.pbrt'
+        outputFile: '/Users/wandell/Documents/MATLAB/iset3d/local/sphere/sphere.pbrt'
+      renderedFile: ''
+           version: 3
+         materials: [1×1 struct]
+          textures: [1×1 struct]
+            assets: [1×1 tree]
+          exporter: 'C4D'
+             media: []
+          metadata: []
+         recipeVer: 2
+
+>> 
+```
+
+
+
+
+
+
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/teapotScene.png" width="450" height="350">
