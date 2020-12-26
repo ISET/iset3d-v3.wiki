@@ -1,4 +1,9 @@
 
+OVERVIEW HERE
+
+
+
+
 ### Building driving scenes 
 
 We assemble driving scenes from assets that have been carefully curated and stored in the Flywheel database.  These include city scenes and various types of objects.  We use the scitran toolbox to find and download assets. We use SUMO (Simulation of Urban Mobility) to position the assets in the driving scene. The iset3d tools are used to edit the positions and many other properties of the assets, cameras, lights and the materials. 
