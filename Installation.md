@@ -26,7 +26,7 @@ We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISE
 * **ISETCam** is downloaded using: ```git clone http://github.com/ISET/isetcam.git```
 * **ISETBio** is downloaded using: ```git clone https://github.com/isetbio/isetbio.git```
 
-Some scripts require one or the other.  The system will not run when both are on your path. In that case, use _ieCamOrBio_ to determine which is on your path.
+ISET3d will not run when both are on your path. You can determine which is on your path using _ieCamOrBio_.
 
 ### JSONio
 The Remote Data Toolbox and possibly other portions of the code use Guillaume Flandin's code to read and write JSON files (JSONio).  You can install this toolbox using
