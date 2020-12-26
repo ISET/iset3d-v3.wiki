@@ -1,19 +1,19 @@
-The **iset3d** tools have several dependencies that are explained here.  
+The **ISET3d** toolbox dependencies are here.  
+
+Remember that ISET3d is designed to work with ISETCam and ISETBio.
 
 # Required 
 
 ### Matlab
 
-In terms of Matlab, we think we only rely on Matlab's image processing toolbox.  (To check!)
+We think we only rely on Matlab's image processing toolbox.  (To check!)
 
 ### Docker
-You must be able to run docker commands on your computer. 
+To render, you must be able to run docker commands on your computer. 
 
 [Docker installation instructions are here](https://docs.docker.com/).
 
-The tutorial ISET3d scrips should automatically pull the correct docker container, as long as you have Docker installed and running on your machine. 
-
-We are now relying PBRT version 3 as the default.  The modified docker containers that we use can be downloaded from dockhub directly using the following command:
+The tutorial ISET3d scripts automatically pull the correct docker container, as long as you have Docker installed and running on your machine. We are now relying PBRT version 3 as the default.  The Docker containers that we use can be downloaded from dockhub directly using the following command:
 
     docker pull vistalab/pbrt-v3-spectral
 
