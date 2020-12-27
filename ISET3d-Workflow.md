@@ -14,9 +14,7 @@ The PBRT scene text files are readable and well-described in the PBRT Book. **IS
 
 The [PBRT book](https://www.pbrt.org) and this [link describing pbrt file formats](https://www.pbrt.org/fileformat-v3.html#overview) are important for understanding the parameters that control PBRT rendering. Please look to those original sources for definitive information about PBRT. 
 
-PBRT processing starts by reading a scene file (text) using **piRead**. The Matlab recipe stores the critical information in these files so that the user can manipulate them.
-
-An example of a very simple PBRT scene file is **data/V3/teapot/sphere.pbrt**.  The information to render a sphere is included inside that file.
+PBRT processing starts by reading a scene file (text) using **piRead**. An example of a very simple PBRT scene file is **data/V3/teapot/sphere.pbrt**.  The information to render a sphere is included inside that file.
 
 ```
 # Exported by PBRT exporter for Cinema 4D 
@@ -32,10 +30,10 @@ WorldBegin
 	Include "sphere_geometry.pbrt"
 WorldEnd
 ```
+The **piRead** function returns an **ISET3d** recipe that stores the critical information in the PBRT files. The user edits the recipe to control the scene. 
 
-PBRT allows the user to write very complex, almost free-form, scene text files.  Parsing these files is not straightforward, and at this moment we have limited ability to read the full world of PBRT files.
-
-We can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). These methods are described in more detail elsewhere in the wiki.  We are working at expanding the range of scenes we can read in (ask Zhenyi Liu).
+#### File limitations
+PBRT allows the user to write very complex, almost free-form, scene text files.  Parsing these files is not straightforward, and at this moment we have limited ability to read the full world of PBRT files. We can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). These methods are described in more detail elsewhere in the wiki.  We are working at expanding the range of scenes we can read in (ask Zhenyi Liu).
 
 ### Editing
 
@@ -43,10 +41,12 @@ The Matlab representation of the scene is organized within the recipe into rende
 
 When you are done, you use **piWrite** to write out new versions of the PBRT files.  These are the files that will serve as the new input to be rendered by the PBRT Docker container.  The Docker container is run from within Matlab and returns its output to a Matlab variable.
 
-### Integration
+### Rendering
+
+The edited recipe is rendered using **piRender**.  The renderer returns Matlab structures that can be used with ISETCam and ISETBio.  This image shows the work flow from a [recent paper](https://openaccess.thecvf.com/content_ICCVW_2019/papers/ADW/Liu_Soft_Prototyping_Camera_Designs_for_Car_Detection_Based_on_a_ICCVW_2019_paper.pdf) that used the system.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/workflow_drivingScene.png" width="500" height="281">
 </p>
 
-Over time [the scenes we create](https://scarlet.stanford.edu/~brian/papers/ise/2019-EI-Automotive-Cameras.pdf) have become increasingly elaborate.  We are also working towards building a database of graphics assets and related resources by (a) converting graphics assets from other programs into Cinema4D, (b) making sure the parts are labeled and the units are correct, and then (c) invoking the PBRT plugin to write out the scene, geometry and material files.
+Over time [the scenes we create](https://scarlet.stanford.edu/~brian/papers/ise/2019-EI-Automotive-Cameras.pdf) have become increasingly elaborate.  In addition to expanding the set of PBRT scenes we can read, we are also working towards building a database of graphics assets and related resources for experimental testing.
