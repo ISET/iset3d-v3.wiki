@@ -12,7 +12,7 @@ The PBRT scene text files are readable and well-described in the PBRT Book. **IS
 
 ## Reading
 
-ISET3d processing starts by reading a scene file (text) using **piRead**. An example of a very simple PBRT scene file is **data/V3/teapot/sphere.pbrt**.  The information to render a sphere is included inside that file.
+ISET3d processing starts by reading a scene file (text) using **piRead**. An example of a very simple PBRT scene file is **data/V3/sphere/sphere.pbrt**.  The information to render a sphere is included inside that file.
 
 ```
 # Exported by PBRT exporter for Cinema 4D 
