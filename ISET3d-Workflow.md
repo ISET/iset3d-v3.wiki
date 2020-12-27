@@ -10,7 +10,7 @@ The ISET3d workflow:
 
 The PBRT scene text files are readable and well-described in the PBRT Book. **ISET3d** enables the user to programmatically control the parameters of the PBRT files within Matlab.
 
-## PBRT scenes
+## Reading
 
 The [PBRT book](https://www.pbrt.org) and this [link describing pbrt file formats](https://www.pbrt.org/fileformat-v3.html#overview) are important for understanding the parameters that control PBRT rendering. Please look to those original sources for definitive information about PBRT. 
 
