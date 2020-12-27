@@ -12,9 +12,7 @@ The PBRT scene text files are readable and well-described in the PBRT Book. **IS
 
 ## Reading
 
-The [PBRT book](https://www.pbrt.org) and this [link describing pbrt file formats](https://www.pbrt.org/fileformat-v3.html#overview) are important for understanding the parameters that control PBRT rendering. Please look to those original sources for definitive information about PBRT. 
-
-PBRT processing starts by reading a scene file (text) using **piRead**. An example of a very simple PBRT scene file is **data/V3/teapot/sphere.pbrt**.  The information to render a sphere is included inside that file.
+ISET3d processing starts by reading a scene file (text) using **piRead**. An example of a very simple PBRT scene file is **data/V3/teapot/sphere.pbrt**.  The information to render a sphere is included inside that file.
 
 ```
 # Exported by PBRT exporter for Cinema 4D 
@@ -43,10 +41,13 @@ When you are done, you use **piWrite** to write out new versions of the PBRT fil
 
 ### Rendering
 
-The edited recipe is rendered using **piRender**.  The renderer returns Matlab structures that can be used with ISETCam and ISETBio.  This image shows the work flow from a [recent paper](https://openaccess.thecvf.com/content_ICCVW_2019/papers/ADW/Liu_Soft_Prototyping_Camera_Designs_for_Car_Detection_Based_on_a_ICCVW_2019_paper.pdf) that used the system.
+The recipe is rendered using **piRender**.  This function returns Matlab structures that can be used with ISETCam and ISETBio.  This image shows the work flow from a [recent paper](https://openaccess.thecvf.com/content_ICCVW_2019/papers/ADW/Liu_Soft_Prototyping_Camera_Designs_for_Car_Detection_Based_on_a_ICCVW_2019_paper.pdf) that used the system.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/workflow_drivingScene.png" width="500" height="281">
 </p>
 
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene2.png" width="500" height="281">
+</p>
 Over time [the scenes we create](https://scarlet.stanford.edu/~brian/papers/ise/2019-EI-Automotive-Cameras.pdf) have become increasingly elaborate.  In addition to expanding the set of PBRT scenes we can read, we are also working towards building a database of graphics assets and related resources for experimental testing.
