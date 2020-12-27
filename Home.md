@@ -11,7 +11,7 @@ A goal in developing the ISET3d functions is to create code that is easy to use 
 
 We assume that **ISET3d** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
 
-## Overview
+## Workflow
 
 The **ISET3d** functions read (**piRead**) a PBRT scene file, parsing its contents into a Matlab class we call a **recipe**.  The user can adjust the recipe properties (**recipe.set()**) to specify how the scene will be rendered. This includes specifying the resolution, number of rays, the optics, the material properties, and the object positions. The recipe data are then written out to a PBRT scene file (**piWrite**).  Finally, the function **piRender** calls a docker image (**vistalab/pbrt-v3-spectral**) to render the scene PBRT file. The rendering options include generating (a) the radiance or irradiance, (b) the depth map, and (c) pixel-by-pixel labels for the material or object.
 
