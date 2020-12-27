@@ -35,7 +35,7 @@ PBRT allows the user to write very complex, almost free-form, scene text files. 
 
 ### Editing
 
-The Matlab representation of the scene is organized within the recipe into rendering, camera, sensor, assets, and material properties. The [Quick Start](ISET3d-starting) and subsequent workflow sections provide information about how you can inspect and edit the recipe. Through the recipe, you control a wide range of parameters.  
+The ISET3d representation of the scene is called a **recipe**.  Its contents define the rendering, camera, sensor, assets, and material properties. The [Quick Start](ISET3d-starting) and subsequent workflow sections provide information about how you can inspect and edit the recipe. Through the recipe, you control a wide range of parameters.  
 
 When you are done, you use **piWrite** to write out new versions of the PBRT files.  These are the files that will serve as the new input to be rendered by the PBRT Docker container.  The Docker container is run from within Matlab and returns its output to a Matlab variable.
 
