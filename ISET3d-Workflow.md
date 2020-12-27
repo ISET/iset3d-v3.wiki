@@ -18,11 +18,13 @@ We use **ISET3d** to generate 3D scenes with many objects, textures, surfaces, a
 
 The remainder of this page briefly adds a little more depth to the three components listed above - the PBRT scene, the ISET3d methods for editing scenes, and the Docker methods for rendering the scene. The entire Wiki is a deeper dive into different aspects of these components.
 
-## PBRT input
+## PBRT scenes
 
 The [PBRT book](https://www.pbrt.org) and this [link describing pbrt file formats](https://www.pbrt.org/fileformat-v3.html#overview) are important for understanding the parameters that control PBRT rendering. Please look to those original sources for definitive information about PBRT. 
 
-PBRT processing starts by reading a scene file (text).  An example of a very simple PBRT scene file is **data/V3/teapot/sphere.pbrt**.  The information to render a sphere is included inside that file.
+PBRT processing starts by reading a scene file (text) using **piRead**. The Matlab recipe stores the critical information in these files so that the user can manipulate them.
+
+An example of a very simple PBRT scene file is **data/V3/teapot/sphere.pbrt**.  The information to render a sphere is included inside that file.
 
 ```
 # Exported by PBRT exporter for Cinema 4D 
@@ -39,19 +41,17 @@ WorldBegin
 WorldEnd
 ```
 
-The scene PBRT file (**sphere.pbrt**) contains "Include" statements that incorporate other files. In ISET3d the most common files are named **sceneName_geometry.pbrt** and **sceneName_material.pbrt**. Additional resource files for rendering textures and spectral power distributions are in local directories. Many scenes use **exr** files to define the skymap.
-
-The first step in ISET3d is to read in the scene files (**piRead**), potentially following through the Include files.  Reading these files returns the ISET3d recipe object.  The Matlab recipe stores the critical information in these files so that the user can manipulate them.  
-
 PBRT allows the user to write very complex, almost free-form, scene text files.  Parsing these files is not straightforward, and at this moment we have limited ability to read the full world of PBRT files.
 
 We can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). These methods are described in more detail elsewhere in the wiki.  We are working at expanding the range of scenes we can read in (ask Zhenyi Liu).
 
-### Editing the rendering and scene properties
+### Editing
 
 The Matlab representation of the scene is organized within the recipe into rendering, camera, sensor, assets, and material properties. The [Quick Start](ISET3d-starting) and subsequent workflow sections provide information about how you can inspect and edit the recipe. Through the recipe, you control a wide range of parameters.  
 
 When you are done, you use **piWrite** to write out new versions of the PBRT files.  These are the files that will serve as the new input to be rendered by the PBRT Docker container.  The Docker container is run from within Matlab and returns its output to a Matlab variable.
+
+### Integration
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/workflow_drivingScene.png" width="500" height="281">
