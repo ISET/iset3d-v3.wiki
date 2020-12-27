@@ -31,7 +31,9 @@ WorldEnd
 The **piRead** function returns an **ISET3d** recipe that stores the critical information in the PBRT files. The user edits the recipe to control the scene. 
 
 #### File limitations
-PBRT allows the user to write very complex, almost free-form, scene text files.  Parsing these files is not straightforward, and at this moment we have limited ability to read the full world of PBRT files. We can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). These methods are described in more detail elsewhere in the wiki.  We are working at expanding the range of scenes we can read in (ask Zhenyi Liu).
+We have the ability to render - but not edit - nearly all PBRT scenes.
+
+But PBRT scenes files can be very complex, and parsing these files into recipes is not straightforward. At this moment we have limited ability to read PBRT files. We can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). We are working on a plan to significantly expand the range of PBRT scenes we can read into recipes.
 
 ### Editing
 
