@@ -10,14 +10,6 @@ The ISET3d workflow:
 
 The PBRT scene text files are readable and well-described in the PBRT Book. **ISET3d** enables the user to programmatically control the parameters of the PBRT files within Matlab.
 
-## Why we built this toolbox
-
-We are vision scientists interested in natural scenes, optics and visual perception. We need to specify the physical units of the scenes, optics, and sensors in vision models. If you have worked with the wonderful artistry of the computer graphics community, you may be aware that their amazing images are designed to be appreciated by the eye, not for quantitative scientists. **ISET3d* helps to bridge that gap by specifying the critical units throughout the rendering calculations.
-
-We use **ISET3d** to generate 3D scenes with many objects, textures, surfaces, and lights.  We also experiment with different types of optics, including models of the human eye, multi-element spherical lens, certain types of aspherics, and microlens arrays that are used in certain types of light field cameras. Our applications range from autonomous driving, medical imaging, and vision science. 
-
-The remainder of this page briefly adds a little more depth to the three components listed above - the PBRT scene, the ISET3d methods for editing scenes, and the Docker methods for rendering the scene. The entire Wiki is a deeper dive into different aspects of these components.
-
 ## PBRT scenes
 
 The [PBRT book](https://www.pbrt.org) and this [link describing pbrt file formats](https://www.pbrt.org/fileformat-v3.html#overview) are important for understanding the parameters that control PBRT rendering. Please look to those original sources for definitive information about PBRT. 
