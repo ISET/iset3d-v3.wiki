@@ -35,15 +35,15 @@ We have the ability to render - but not edit - nearly all PBRT scenes.
 
 But PBRT scenes files can be very complex, and parsing these files into recipes is not straightforward. At this moment we have limited ability to read PBRT files. We can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). We are working on a plan to significantly expand the range of PBRT scenes we can read into recipes.
 
-### Editing
+## Editing
 
 The ISET3d representation of the scene is called a **recipe**.  Its contents define the rendering, camera, sensor, assets, and material properties. The [Quick Start](ISET3d-starting) and subsequent workflow sections provide information about how you can inspect and edit the recipe. Through the recipe, you control a wide range of parameters.  
 
 When you are done, you use **piWrite** to write out new versions of the PBRT files.  These are the files that will serve as the new input to be rendered by the PBRT Docker container.  The Docker container is run from within Matlab and returns its output to a Matlab variable.
 
-### Rendering
+## Rendering
 
-The recipe is rendered using **piRender**.  You can specify whether you would like a radiance image, or a depth image, or a set of labels. This function returns Matlab structures that can be used with ISETCam and ISETBio.  
+The recipe is rendered using **piRender**.  You can specify whether you would like a radiance image, or a depth image, or a set of labels. This function returns Matlab structures that can be used with ISETCam and ISETBio.  Here is an example of a fairly complicated scene rendered using ISET3d.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene2.png" width="500" height="281">
