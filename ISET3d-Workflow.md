@@ -41,13 +41,10 @@ When you are done, you use **piWrite** to write out new versions of the PBRT fil
 
 ### Rendering
 
-The recipe is rendered using **piRender**.  This function returns Matlab structures that can be used with ISETCam and ISETBio.  This image shows the work flow from a [recent paper](https://openaccess.thecvf.com/content_ICCVW_2019/papers/ADW/Liu_Soft_Prototyping_Camera_Designs_for_Car_Detection_Based_on_a_ICCVW_2019_paper.pdf) that used the system.
-
-<p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/workflow_drivingScene.png" width="500" height="281">
-</p>
+The recipe is rendered using **piRender**.  You can specify whether you would like a radiance image, or a depth image, or a set of labels. This function returns Matlab structures that can be used with ISETCam and ISETBio.  
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene2.png" width="500" height="281">
 </p>
+
 Over time [the scenes we create](https://scarlet.stanford.edu/~brian/papers/ise/2019-EI-Automotive-Cameras.pdf) have become increasingly elaborate.  In addition to expanding the set of PBRT scenes we can read, we are also working towards building a database of graphics assets and related resources for experimental testing.
