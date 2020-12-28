@@ -1,6 +1,6 @@
 Many parameters are set by editing the recipe. The basic idea of how we to set rendering and material parameters is illustrated here.  These examples are from the **t_materials.m** tutorial.
 
-## Editing assets
+## Assets
 
 Here is a toy scene we use to illustrate editing. We read and render it first without any edits. 
 
@@ -48,7 +48,7 @@ piWrite(thisR); scene = piRender(thisR); sceneWindow(scene);
 <img src="https://github.com/iset/iset3d/wiki/images/workflow_simpleSceneTR.png" width="450" height="350">
 </p>
 
-## Editing materials
+## Materials
 The blue stick figure is made of a blue material.  We can change the color with a set.  First, we need to find the blue figure's material.  Then we set its diffuse color to a shade of green.
 ```
 >> matName = thisR.get('asset','figure_3m_O','material name')
@@ -67,6 +67,4 @@ matName =
 <img src="https://github.com/iset/iset3d/wiki/images/fisheyelens.png" width="450" height="300">
 </p>
 
-thisR = recipe
-recipe.set
-recipe.get
+
