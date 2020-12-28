@@ -36,15 +36,16 @@ ans =
 ```
 The sphere object has a unique name, a material specification and a shape.  If you look in the tree, you will see nodes above the Sphere object. These continue information about position, scale, and rotation. also exist.  Recipes have methods for addressing different branches in the tree, chopping the branches, and grafting on new branches.
 
-A simple set() command can change the position of an asset.  In this case, we translate the sphere to the left and forward
+A simple set() command can change the position of an asset.  In this case, we translate the sphere to the left and forward.  And we rotate the blue figure 3m away (figure_3m_O) around the z axis.
 
 ```
 thisR.set('asset','Sphere_O','translate',[-2 0 2]);
+thisR.set('asset','figure_3m_O','rotate',[0 0 30]);
 piWrite(thisR); scene = piRender(thisR); sceneWindow(scene);
 ```
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow_simpleSceneTranslate.png" width="450" height="350">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_simpleSceneTR.png" width="450" height="350">
 </p>
 
 ## Materials
