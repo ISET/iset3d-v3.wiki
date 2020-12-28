@@ -10,7 +10,12 @@ Reading C4D geometry information.
 >> 
 ```
 
-The variable **thisR** is a recipe.   When we invoked piRecipeDefault('scene name','sphere'), that function called **piRead**.  The piRead function opened the PBRT scene file and parsed its contents and stored them in thisR.  It contains a data and rendering parameters that will be used to render the scene. But from the listing below, you can see that many of the slots describe camera (optics), sensor (film), rendering properties, and scene contents (assets, materials, lights, textures).  
+The variable **thisR** is a recipe.   The function 
+
+```
+piRecipeDefault('scene name','sphere')
+```
+called **piRead** to open the PBRT scene file.  It parsed the scene contents and stored them in thisR.  From the listing of thisR below, you can see that many of the slots describe camera (optics), sensor (film), rendering properties, and scene contents (assets, materials, lights, textures).  
 
 ```
 >> thisR
