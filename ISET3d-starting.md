@@ -74,7 +74,7 @@ piWrite(thisR);
 scene = piRender(thisR);
 ```
 
-The piRender function returns the radiance (or irradiance if there is a lens) data in a form of an ISETCam/Bio scene structure
+By default the piRender function returns the radiance (or irradiance if there is a lens) and a depth map.  These are in the format used by ISETCam/Bio.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/intro_sphere.png" width="512" height="312">
