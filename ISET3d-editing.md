@@ -38,8 +38,10 @@ The sphere object has a unique name, a material specification and a shape.  If y
 
 A simple set() command can change the position of an asset.  In this case, we translate the sphere to the left and forward
 
-   thisR.set('asset','Sphere_O','translate',[-2 0 2]);
-   piWrite(thisR); scene = piRender(thisR); sceneWindow(scene);
+```
+thisR.set('asset','Sphere_O','translate',[-2 0 2]);
+piWrite(thisR); scene = piRender(thisR); sceneWindow(scene);
+```
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/workflow_simpleSceneTranslate.png" width="450" height="350">
