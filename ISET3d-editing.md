@@ -1,6 +1,6 @@
 Many parameters are set by editing the recipe. The basic idea of how we to set rendering and material parameters is illustrated here.  These examples are from the **t_materials.m** tutorial.
 
-## Assets
+## Editing assets
 
 Here is a toy scene we use to illustrate editing. We read and render it first without any edits. 
 
@@ -48,10 +48,17 @@ piWrite(thisR); scene = piRender(thisR); sceneWindow(scene);
 <img src="https://github.com/iset/iset3d/wiki/images/workflow_simpleSceneTR.png" width="450" height="350">
 </p>
 
-## Materials
-
-
-
+## Editing materials
+The blue stick figure is made of a blue material.  We can change the color with a set.  First, we need to find the blue figure's material.  Then we set its diffuse color to a shade of green.
+```
+>> matName = thisR.get('asset','figure_3m_O','material name')
+matName =
+    'uber_blue'
+>> thisR.set('material', matName, 'kd value', [0 0.5 0]);
+```
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_simpleSceneGreen.png" width="450" height="350">
+</p>
 
 ## Optics
 [**t_piIntro_fisheyelens**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_fisheyelens.m).  Illustrates how to compute the irradiance at the sensor, which we call the optical image. This inserts a 'realistic' camera with a fisheye lens, for a large effect. An array of different lenses are available in the data/lens directory.  Many lens parameters can be set using the recipe.set() commands.
