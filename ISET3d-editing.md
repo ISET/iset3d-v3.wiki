@@ -1,3 +1,26 @@
+Many parameters are set by editing the recipe. The basic idea of how we to set rendering and material parameters is illustrated here.  These examples are from the **t_materials.m** tutorial.
+
+## Setting the surface reflectance
+
+Here is a simple toy scene we use to illustrate various features.
+
+```
+thisR = piRecipeDefault('scene name', 'SimpleScene');
+piWrite(thisR); 
+scene = piRender(thisR);
+sceneWindow(scene);
+```
+The scene has a collection of assets - the figures, the dark plane at the top, the red sphere. The assets and their transformations are stored in the recipe, and we can visualize the tree this way.
+
+thisR.assets.show;
+
+We reference an asset using the get() method.
+
+```
+thisAsset = thisR.get('asset','name','Sphere_0');
+```
+
+** Image **
 
 
 
