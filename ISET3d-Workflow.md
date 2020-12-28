@@ -1,7 +1,7 @@
 The ISET3d workflow:
 
 * Read a PBRT scene text file into Matlab, 
-* Inspects and edit the scene properties, and
+* Inspect and edit the scene properties, and
 * Write out and render a modified PBRT scene that returns
   *  scene spectral radiance or irradiance,
   *  a depth map, 
