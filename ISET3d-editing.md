@@ -2,7 +2,7 @@ Many parameters are set by editing the recipe. The basic idea of how we to set r
 
 ## Setting the surface reflectance
 
-Here is a simple toy scene we use to illustrate various features.
+Here is a simple toy scene we use to illustrate various features.  We render it and then show the scene in an ISETCam scene window.
 
 ```
 thisR = piRecipeDefault('scene name', 'SimpleScene');
@@ -10,6 +10,10 @@ piWrite(thisR);
 scene = piRender(thisR);
 sceneWindow(scene);
 ```
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_SimpleScene.png" width="450" height="350">
+</p>
+
 The scene has a collection of assets - the figures, the dark plane at the top, the red sphere. The assets and their transformations are stored in the recipe, and we can visualize the tree this way.
 
 thisR.assets.show;
