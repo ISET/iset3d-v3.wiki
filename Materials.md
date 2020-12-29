@@ -1,7 +1,7 @@
 See
 
-* **t_piIntro_material**
 * **tls_materials.mlx**
+* **t_piIntro_material**
 * **t_materials.m**
 
 [Advanced materials](materials-advanced)
