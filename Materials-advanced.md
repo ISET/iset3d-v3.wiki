@@ -1,5 +1,12 @@
 [Back to materials](materials)
 
+* thisR.set('material',matNameOrId,'property',val)
+* thisR.get('material',matNameOrID,'property')
+
+Special material cases include 'names'
+* get - 'names'
+* set - 'add', 'delete'
+
 ## Materials management
 
 ### Types
