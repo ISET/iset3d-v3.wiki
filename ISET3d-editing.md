@@ -1,6 +1,10 @@
 * **t_materials.m**
+* **t_piIntro_assets.m**
+* **t_piIntro_materials.m**
 
-[Detail here for later.](Read-Write-functions)
+[Detail here for later.](Read-Write-functions).  Not sure which are the right scripts here, yet.
+
+***
 
 ## Assets
 
