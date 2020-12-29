@@ -1,13 +1,10 @@
 * **t_materials.m**
 
-
 [Detail here for later.](Read-Write-functions)
-
-Many parameters are set by editing the recipe. The basic idea of how we to set rendering and material parameters is illustrated here.  These examples are from the **t_materials.m** tutorial.
 
 ## Assets
 
-Here is a toy scene we use to illustrate editing. We read and render it first without any edits. 
+A recipe will include information about assets. Here is a default, simple, scene we use to illustrate editing. First we read and render it without any edits.
 
 ```
 thisR = piRecipeDefault('scene name', 'SimpleScene');
