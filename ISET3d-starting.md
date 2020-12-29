@@ -2,10 +2,10 @@
 
 ***
 
-To get started quickly, we walk through **t_piIntro_start** in the 'Introduction' sub-directory. This introduces the ISET3d recipe class.
+To get started quickly, we walk through **t_piIntro_start** in the sub-directory 'Introduction' of the tutorials folder. 
 
 ## ISET3d recipe
-The most important ISET3d object is a rendering **recipe**, a Matlab class that has many different methods. The tutorial [**t_piIntro_start**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_start.m) begins by calling **piRecipeDefault** to read a very simple scene, the sphere.
+The most important ISET3d object is a rendering **recipe**, a Matlab class that has many different methods. The tutorial **t_piIntro_start** begins by calling **piRecipeDefault** to read a very simple scene, the sphere.  (There are about 15 different scenes stored in the 'default' directory).
 
 ```
 >> thisR = piRecipeDefault('scene name','sphere');
@@ -14,12 +14,9 @@ Reading C4D geometry information.
 >> 
 ```
 
-The variable **thisR** is a recipe.   The function 
+The variable **thisR** is a recipe.   The function piRecipeDefault('scene name','sphere') called **piRead** to open the PBRT scene file.  It parsed the scene contents and stored them in thisR.  
 
-```
-piRecipeDefault('scene name','sphere')
-```
-called **piRead** to open the PBRT scene file.  It parsed the scene contents and stored them in thisR.  From the listing of thisR below, you can see that many of the slots describe camera (optics), sensor (film), rendering properties, and scene contents (assets, materials, lights, textures).  
+The listing of thisR shows that is has many slots, describing the camera (optics), sensor (film), rendering properties, and scene contents (assets, materials, lights, textures).  
 
 ```
 >> thisR
@@ -54,31 +51,27 @@ thisR =
 >> 
 ```
 
-In addition to storing data, the recipe class has many methods. The ones that will be the most important for you are the 'set' and 'get' methods, as in
+In addition to storing parameters, the recipe class has many methods. The ones that will be the most important for you are the 'set' and 'get' methods, as in
 
 ```
 thisR.get('parameter')
 thisR.set('parameter',val)
 ```
 
-We edit the recipes by calls to thisR.set().  This type of object programming makes the code relatively easy to read.
+We change recipes using thisR.set().  We read the current values using thisR.get(). This type of object programming makes the code relatively easy to read.
 
 ## Rendering a recipe
 
-To render a recipe, we write it and then render it. The commands are 
+To render, we write the recipe to disk and then render it. 
 
-```
-piWrite(thisR);
-```
-
-**piWrite** converts the data in thisR into a PBRT scene text file in a directory specified in the recipe itself (outputFile).  By default we place the output file in the 'local' directory of ISET3d.
+**piWrite** converts the recipe into a PBRT scene text file in a directory specified in the recipe itself (outputFile).  By default we place the output file in the 'local' directory of ISET3d.
 
 **piRender** calls the PBRT Docker container to renders the new scene text file 
 ```
 scene = piRender(thisR);
 ```
 
-By default the piRender function returns the radiance (or irradiance if there is a lens) and a depth map.  These are in the format used by ISETCam/Bio.
+By default the piRender function returns the radiance (or irradiance if the recipe includes a lens) as well as a depth map.  These are in the format used by ISETCam/Bio.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/intro_sphere.png" width="512" height="312">
