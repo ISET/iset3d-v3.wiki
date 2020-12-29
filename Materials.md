@@ -21,7 +21,7 @@ ans =
              outputfile: '/Users/wandell/Documents/MATLAB/iset3d/local/sphere/sphere_materials.pbrt'
 
 ```
-And individual material is defined by a structure that defines the specific parameters of that material.  This is an instance of a glass material.
+An individual material is defined by a structure that defines the parameters of that instance of the material.  This is an instance of a glass material.
 
 ```
 >> thisR.materials.list{3}
@@ -57,8 +57,8 @@ ans =
                kr: [1×1 struct]
 ```
 
-## Example
-This example changes the simple sphere material, first simply and then in a more complex way.
+## Example (**t_piIntro_material.m**)
+This tutorial starts with the simple sphere, adds an environmental light, and then changes the sphere from a matte surface, to glass, and then a mirror. 
 
 ```
 sceneName = 'sphere';
