@@ -5,8 +5,13 @@
 ***
 
 ## Rendering
+We can render more files than we can manipulate.  Any PBRT file can be rendered.  Only some can be programmatically edited.
 
-Spectral radiance, irradiance, depth, metadata
+### Spectral radiance and irradiance 
+
+### Depth
+
+### Metadata
 
 ## Example
 
