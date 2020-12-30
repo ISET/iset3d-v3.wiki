@@ -58,7 +58,7 @@ imagesc(material); colormap(hsv); axis image
 ```
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow_material.png" width="350" height="300">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_material.png" width="400" height="300">
 </p>
 
 ## Irradiance 
