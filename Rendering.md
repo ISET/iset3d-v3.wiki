@@ -1,7 +1,9 @@
 
-Not sure what goes here.
+Describe the interface to piRender better.
 
 ***
 
 
-THe interface to piRender
+
+Link to here.
+[Advanced rendering](Rendering-advanced)
