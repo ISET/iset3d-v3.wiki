@@ -42,23 +42,49 @@ Called this way, the piRender returns a scene along with its depth map.  You can
 <img src="https://github.com/iset/iset3d/wiki/images/workflow_depthMap.png" width="450" height="300">
 </p>
 
-There are a number of ways to call piRender, however.  Here are a few
+There are a number of ways to call piRender, and it will return different quantities. These include the default ('both') for radiance and depth.  In addition you can specify different types of pixel level labels.
 ```
 piRender(thisR,'render type','radiance only')
 piRender(thisR,'render type','both')
 piRender(thisR,'render type','illuminant only')
 piRender(thisR,'render type','illuminant')
-piRender(thisR,'render type,'depth');
+```
+Here is a means of label the materials
 
 ```
-
-
-
-## Irradiance 
-[**t_piIntro_fisheyelens**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_fisheyelens.m).  Illustrates how to compute the irradiance at the sensor, which we call the optical image. This inserts a 'realistic' camera with a fisheye lens, for a large effect. An array of different lenses are available in the data/lens directory.  Many lens parameters can be set using the recipe.set() commands.
+material = piRender(thisR,'render type','material');
+ieNewGraphWin;
+imagesc(material); colormap(hsv); axis image
+```
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/fisheyelens.png" width="450" height="300">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_material.png" width="350" height="300">
+</p>
+
+## Irradiance 
+When you add a lens to the render recipe, the returned value describes the light falling on the sensor after passing through the lens.  This is the spectral irradiance at the sensor.
+
+There are many types of lenses, and even an entire repository devoted to creating, analyzing and editing lenses (isetlens).
+
+Here is how we render the chess set scene with a fisheye lens.
+
+```
+lensfile = 'fisheye.87deg.6.0mm.json';
+thisR.camera = piCameraCreate('omni','lensFile',lensfile);
+thisR.set('focus distance',0.45);
+thisR.set('film diagonal',10);
+thisR.set('aperture diameter',3);
+piWrite(thisR,'create materials',true);
+
+oi = piRender(thisR,'render type','radiance');
+oiWindow(oi);
+oiSet(oi,'render flag','hdr');
+```
+
+An array of different lenses are available in the data/lens directory.  Many lens parameters can be set using the thisR.set() commands.
+
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_chessSetFisheye.png" width="550" height="350">
 </p>
 
 
