@@ -7,7 +7,7 @@ The **piWrite** and **piRender** commands are often executed together.  The piWr
 
 Any PBRT file and its auxiliary information, arranged in the proper directory structure, can be rendered by a **piRender** command. But not all PBRT files are equal (yet).  At this time, we cannot parse arbitrary PBRT text files to label the assets and materials in the recipe. So editing those files in ISET3d is limited.  Even so we copy the scene and its related files and use *piRender* to create scene radiance or irradiance images.  We are working on expanding the set of PBRT files we can parse.
 
-This is a quick overview of how piRender command returns different types of radiance, irradiance, or metadata.  More information is provided in the [Render](Rendering) section of the wiki.
+This is a quick overview of how piRender command returns different types of radiance, irradiance, or metadata.  More information is provided in the [Rendering](Rendering) section of the wiki.
 
 ### Radiance
 
