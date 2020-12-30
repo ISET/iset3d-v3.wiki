@@ -3,8 +3,11 @@
 
 ***
 
-## Rendering
-Any PBRT file arranged in the proper directory structure can be rendered.  We cannot parse the PBRT text files to find the assets and materials, but even so we copy the scene and its related files and use *piRender* to create these images.
+The **piWrite** and **piRender** commands are often executed together.  The piWrite(thisR) command parses the information in the recipe and writes out all of the files needed to render.  By default these files are written in the user's ISET3d local directory.  The piRender(thisR) command invokes the Docker container that runs PBRT on the files in the user's ISET3d local directory.  The piRender command returns an ISETCam (ISETBio) struct or different types of metadata.
+
+Any PBRT file and its auxiliary information, arranged in the proper directory structure, can be rendered by a **piRender** command. But not all PBRT files are equal (yet).  At this time, we cannot parse arbitrary PBRT text files to label the assets and materials in the recipe. So editing those files in ISET3d is limited.  Even so we copy the scene and its related files and use *piRender* to create scene radiance or irradiance images.  We are working on expanding the set of PBRT files we can parse.
+
+This is a quick overview of how piRender command returns different types of radiance, irradiance, or metadata.  More information is provided in the [Render](Render) section of the wiki.
 
 ### Radiance
 
