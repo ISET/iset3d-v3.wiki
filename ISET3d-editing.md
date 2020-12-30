@@ -51,7 +51,7 @@ piWrite(thisR); scene = piRender(thisR); sceneWindow(scene);
 ```
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleSceneTR.png" width="450" height="350">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleSceneTR.png" width="450" >
 </p>
 
 Recipes have methods for editing the tree branches in many ways, including chopping and grafting on branches.
@@ -65,7 +65,7 @@ matName =
 >> thisR.set('material', matName, 'kd value', [0 0.5 0]);
 ```
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleSceneGreen.png" width="450" height="350">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleSceneGreen.png" width="450" >
 </p>
 
 There are many color properties of a material, and there are many types of materials (including glass, mirrors, matte and so forth).  You can specify material properties with RGB values or with full spectral functions.
