@@ -70,5 +70,5 @@ matName =
 
 There are many color properties of a material, and there are many types of materials (including glass, mirrors, matte and so forth).  You can specify material properties with RGB values or with full spectral functions.
 
-On to [Rendering](Rendering)
+On to [Rendering](ISET3d-rendering)
 
