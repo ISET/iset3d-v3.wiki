@@ -39,7 +39,7 @@ sceneWindow(scene);
 Called this way, the piRender returns a scene along with its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow_depthMap.png" width="450" height="300">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_depthMap.png" width="350" height="300">
 </p>
 
 There are a number of ways to call piRender, and it will return different quantities. These include the default ('both') for radiance and depth.  In addition you can specify different types of pixel level labels.
