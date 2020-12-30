@@ -101,7 +101,7 @@ thisR.set('material', redMatte, 'kd value', spdRef);
 ```
 
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/material_redSphere.png" width="512" height="312">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/redSphere.png" width="512" height="312">
 </p>
 
 After adding an environmental light, which creates the background image, and scaling the sphere size, we change the sphere material to glass.
@@ -113,7 +113,7 @@ thisR.set('asset', 'Sphere_O', 'material name', glassName);
 ```
 
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/material_glassSphere.png" width="512" height="312">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/glassSphere.png" width="512" height="312">
 </p>
 
 And then we change it to a mirror, shifting the camera position a little along the way.
@@ -130,7 +130,7 @@ thisR.set('material', 'add', mirror);
 thisR.set('asset', 'Sphere_O', 'material name', mirrorName);
 ```
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/material_mirrorSphere.png" width="512" height="312">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/mirrorSphere.png" width="512" height="312">
 </p>
 
 
