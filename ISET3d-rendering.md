@@ -33,7 +33,7 @@ sceneWindow(scene);
 ```
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow_chessSetScene.png" width="450" height="300">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow/chessSetScene.png" width="450" height="300">
 </p>
 
 Called this way, the piRender returns a scene along with its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
@@ -84,7 +84,7 @@ oiSet(oi,'render flag','hdr');
 An array of different lenses are available in the data/lens directory.  Many lens parameters can be set using the thisR.set() commands.
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow_chessSetFisheye.png" width="550" height="350">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow/chessSetFisheye.png" width="550" height="350">
 </p>
 
 
