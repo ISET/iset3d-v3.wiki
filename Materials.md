@@ -77,7 +77,7 @@ thisR.set('fov',45);
 thisR.set('nbounces',5);
 ```
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/intro_sphere.png" width="512" height="312">
+<img src="https://github.com/isetcam/iset3d/wiki/images/workflow/sphere.png" width="512">
 </p>
 
 We then change the material, which is a matte white, to a new spectral reflectance
