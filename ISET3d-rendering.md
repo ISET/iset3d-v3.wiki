@@ -24,7 +24,7 @@ ans =
         fov: [1×1 struct]
 ```
 
-The basic *piWrite followed by *piRender* produces this scene.
+The basic **piWrite** followed by **piRender** produces this scene.
 
 ```
 piWrite(thisR); 
@@ -35,6 +35,23 @@ sceneWindow(scene);
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/workflow_chessSetScene.png" width="450" height="300">
 </p>
+
+Called this way, the piRender returns a scene along with its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
+
+<p align="center">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_depthMap.png" width="450" height="300">
+</p>
+
+There are a number of ways to call piRender, however.  Here are a few
+```
+piRender(thisR,'render type','radiance only')
+piRender(thisR,'render type','both')
+piRender(thisR,'render type','illuminant only')
+piRender(thisR,'render type','illuminant')
+piRender(thisR,'render type,'depth');
+
+```
+
 
 
 ## Irradiance 
