@@ -34,7 +34,10 @@ The Remote Data Toolbox and possibly other portions of the code use Guillaume Fl
     git clone https://github.com/gllmflndn/JSONio
 
 # Optional 
-    
+
+### ISETLens
+The [ISETLens](https://github.com/ISET/isetlens/wiki) toolbox is used from time-to-time in ISET3d to visualize and edit lenses. The toolbox is not used often or required for most things. But it is often useful for understanding.
+
 ### Lightfield Toolbox
 
 Donald Dansereau has written a very useful [Lightfield Toolbox for Matlab](https://github.com/doda42/LFToolbox).  We are organizing our data to take advantage of Donald's work, and we typically clone his repository into the external/ directory.  We suggest that you use Donald's directory rather than the one placed on github by [Hazirbas](https://github.com/hazirbas).
