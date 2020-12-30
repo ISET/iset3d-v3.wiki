@@ -9,9 +9,9 @@ Any PBRT file and its auxiliary information, arranged in the proper directory st
 
 This is a quick overview of how piRender command returns different types of radiance, irradiance, or metadata.  More information is provided in the [Rendering](Rendering) section of the wiki.
 
-### Radiance
+## Radiance render type
 
-Here is an example of a chess set that we found online.  We read it and by default set the camera to a 'perspective', which means a pinhole camera.  
+This example is a chess set that we found online.  We cannot parse the file. Still, we can read it in.  By default the camera is set to a 'perspective', which means a pinhole camera.  
 ```
 thisR = piRecipeDefault('scene name','chessSet');
 thisR.set('film resolution',[300 200]);
@@ -27,7 +27,7 @@ ans =
         fov: [1×1 struct]
 ```
 
-The basic **piWrite** followed by **piRender** produces this scene.
+**piWrite** followed by **piRender** produces this scene.
 
 ```
 piWrite(thisR); 
@@ -39,21 +39,22 @@ sceneWindow(scene);
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/chessSetScene.png" width="450" height="300">
 </p>
 
-Called this way, the piRender returns a scene along with its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
+## Metadata render types
+
+By default, the piRender returns a scene and its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/depthMap.png" width="400" height="300">
 </p>
 
-There are a number of ways to call piRender, and it will return different quantities. These include the default ('both') for radiance and depth.  In addition you can specify different types of pixel level labels.
+Using the 'render type' keyword, piRender can be set to return different quantities. The default is ('both') which means radiance and depth.  Here are some other settings (check 'doc piRender' from time to time in case we update the function).
 ```
 piRender(thisR,'render type','radiance only')
 piRender(thisR,'render type','both')
 piRender(thisR,'render type','illuminant only')
 piRender(thisR,'render type','illuminant')
 ```
-Here is a means of label the materials
-
+You can specify 'render type' as 'depth', or 'material'.  The first is a pixel map of the depth and the second is an image where each pixel is a label for the material type.
 ```
 material = piRender(thisR,'render type','material');
 ieNewGraphWin;
@@ -65,11 +66,7 @@ imagesc(material); colormap(hsv); axis image
 </p>
 
 ## Irradiance 
-When you add a lens to the render recipe, the returned value describes the light falling on the sensor after passing through the lens.  This is the spectral irradiance at the sensor.
-
-There are many types of lenses, and even an entire repository devoted to creating, analyzing and editing lenses (isetlens).
-
-Here is how we render the chess set scene with a fisheye lens.
+When you add a lens to the render recipe, the returned value describes the light falling on the sensor after passing through the lens.  This is the spectral irradiance at the sensor. Here is how we render the chess set scene with a fisheye lens.
 
 ```
 lensfile = 'fisheye.87deg.6.0mm.json';
@@ -84,43 +81,10 @@ oiWindow(oi);
 oiSet(oi,'render flag','hdr');
 ```
 
-An array of different lenses are available in the data/lens directory.  Many lens parameters can be set using the thisR.set() commands.
+There are many types of lenses, and even an entire repository devoted to creating, analyzing and editing lenses (isetlens).
+Many lens parameters can be set using the thisR.set() commands, and these will be described in the [Camera section of the wiki](Camera).
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/chessSetFisheye.png" width="550" height="350">
 </p>
 
-
-### Stereo
-
-You can also move the camera around.  This illustrates how to generate a stereo pair.
-
-```
-thisR = piRecipeDefault('scene name','SimpleScene');
-
-% Modify it here
-thisR.set('film resolution',[200 150]);
-thisR.set('rays per pixel',64);
-thisR.set('fov',45);
-thisR.set('nbounces',5);
-
-% Instead of perspective (pinhole) let's put in a camera lens
-lensname = 'dgauss.22deg.12.5mm.json';
-c = piCameraCreate('omni','lens file',lensname);
-thisR.set('camera',c);
-thisR.set('fov',35);
-
-%% Look at the blue stick figure
-blueStick = thisR.get('asset','figure_3m_O','world position');
-to   = thisR.set('to',blueStick);
-
-piWrite(thisR); oi = piRender(thisR);
-oiWindow(oi);
-oiSet(oi,'render flag','hdr');
-
-% Move the camera to the left
-from = thisR.get('from');
-thisR.set('from',from + [0.1 0 0]);
-piWrite(thisR); oi = piRender(thisR);
-oiWindow(oi);
-```
