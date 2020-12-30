@@ -33,13 +33,13 @@ sceneWindow(scene);
 ```
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow_chessSetScene.png" width="450" height="300">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow/chessSetScene.png" width="450" height="300">
 </p>
 
 Called this way, the piRender returns a scene along with its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow_depthMap.png" width="450" height="300">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_depthMap.png" width="400" height="300">
 </p>
 
 There are a number of ways to call piRender, and it will return different quantities. These include the default ('both') for radiance and depth.  In addition you can specify different types of pixel level labels.
@@ -58,7 +58,7 @@ imagesc(material); colormap(hsv); axis image
 ```
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow_material.png" width="350" height="300">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow_material.png" width="400" height="300">
 </p>
 
 ## Irradiance 
@@ -84,13 +84,40 @@ oiSet(oi,'render flag','hdr');
 An array of different lenses are available in the data/lens directory.  Many lens parameters can be set using the thisR.set() commands.
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow_chessSetFisheye.png" width="550" height="350">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow/chessSetFisheye.png" width="550" height="350">
 </p>
 
 
-### Depth
+### Stereo
 
-### Metadata
+You can also move the camera around.  This illustrates how to generate a stereo pair.
 
-## Example
+```
+thisR = piRecipeDefault('scene name','SimpleScene');
 
+% Modify it here
+thisR.set('film resolution',[200 150]);
+thisR.set('rays per pixel',64);
+thisR.set('fov',45);
+thisR.set('nbounces',5);
+
+% Instead of perspective (pinhole) let's put in a camera lens
+lensname = 'dgauss.22deg.12.5mm.json';
+c = piCameraCreate('omni','lens file',lensname);
+thisR.set('camera',c);
+thisR.set('fov',35);
+
+%% Look at the blue stick figure
+blueStick = thisR.get('asset','figure_3m_O','world position');
+to   = thisR.set('to',blueStick);
+
+piWrite(thisR); oi = piRender(thisR);
+oiWindow(oi);
+oiSet(oi,'render flag','hdr');
+
+% Move the camera to the left
+from = thisR.get('from');
+thisR.set('from',from + [0.1 0 0]);
+piWrite(thisR); oi = piRender(thisR);
+oiWindow(oi);
+```
