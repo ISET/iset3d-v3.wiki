@@ -17,7 +17,7 @@ scene = piRender(thisR);  % The render returns a scene because the optics are a 
 sceneWindow(scene);       % This is an ISETCam window
 ```
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleScene.png" width="450" height="350">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleScene.png" width="450" >
 </p>
 
 The scene has a collection of assets - the figures, the dark plane at the top, the red sphere. The assets and their transformations are stored in the recipe, and we can visualize the asset tree this way.
@@ -25,7 +25,7 @@ The scene has a collection of assets - the figures, the dark plane at the top, t
     thisR.assets.show;
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleSceneAssets.png" width="650" height="200">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleSceneAssets.png" width="650" >
 </p>
 
 We reference a specific asset using the get() method.
