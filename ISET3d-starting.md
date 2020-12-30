@@ -74,7 +74,7 @@ scene = piRender(thisR);
 By default the piRender function returns the radiance (or irradiance if the recipe includes a lens) as well as a depth map.  These are in the format used by ISETCam/Bio.
 
 <p align="center">
-<img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleSceneAssets.png" width="650" height="200">
+<img src="https://github.com/iset/iset3d/wiki/images/workflow/sphere.png" width="400" height="300">
 </p>
 
 That's it.   On to editing.
