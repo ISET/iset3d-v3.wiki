@@ -1,4 +1,4 @@
-[Back to Create Blender scene](Create-Blender-scene)
+[Back to Create Blender scene](Blender-create-scene)
 
 ## Overview
 If you already have a completed Blender scene, you can skip these instructions (though, we recommend checking out the section below on **Naming your objects**). The instructions below will walk through some basics of creating the geometry of objects in Blender. These are general Blender instructions (not specific to the use of the Blender-to-pbrt exporter), as the exporter does not require any special modifications to object geometry.
