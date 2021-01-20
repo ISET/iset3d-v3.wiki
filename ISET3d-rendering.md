@@ -11,7 +11,7 @@ This is a quick overview of how piRender command returns different types of radi
 
 ## Radiance render type
 
-This example is a chess set that we found online.  We cannot parse the file. Still, we can read it in.  By default the camera is set to a 'perspective', which means a pinhole camera.  
+This **example** is a chess set that we found online.  We cannot parse the file. Still, we can read it in.  By default the camera is set to a 'perspective', which means a pinhole camera.  
 ```
 thisR = piRecipeDefault('scene name','chessSet');
 thisR.set('film resolution',[300 200]);
