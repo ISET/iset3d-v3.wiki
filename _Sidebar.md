@@ -15,7 +15,7 @@
 * [Materials](Materials)
   * [Spectral representations](Wavelength)
   * [Material properties](Materials-properties)
-  * [Textures](Textures)
+* [Textures](Textures)
 * [Lights](Lights)
   * [Points, area, spot](Lights-types)
   * [Skymaps](Lights-skymaps)
