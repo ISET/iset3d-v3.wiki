@@ -31,6 +31,10 @@ thisR.set('object distance',3.5*objDist);
 thisR.set('autofocus',true);
 ```
 
+[Lens Chromatic aberration]
+
+
+
 ### Notes
 
 In 2019 we added significant functionality to the lens modeling. We added functionality for detailed modeling of certain aspherical lenses and microlenses (thanks Michael Mara!).  You can read much more about this in the [lightfield](Lightfield) section of this wiki.
