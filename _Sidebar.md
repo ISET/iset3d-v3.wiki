@@ -14,7 +14,6 @@
   * [Asset motion](Asset-motion)
 * [Materials](Materials)
   * [Spectral representations](Wavelength)
-  * [Material properties](Materials-properties)
 * [Textures](Textures)
 * [Lights](Lights)
   * [Points, area, spot](Lights-types)
