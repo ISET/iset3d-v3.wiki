@@ -31,7 +31,7 @@ thisR.set('object distance',3.5*objDist);
 thisR.set('autofocus',true);
 ```
 
-[Lens Chromatic aberration]
+[Lens Chromatic aberration](Lens-Chromatic-Aberration)
 
 
 
