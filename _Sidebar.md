@@ -14,6 +14,7 @@
   * [Asset motion](Asset-motion)
 * [Materials](Materials)
   * [Spectral representations](Materials-wavelength)
+  * [Fluorescence](Materials-fluorescence)
 * [Textures](Textures)
   * [Spectral representations](Textures-wavelength)
 * [Lights](Lights)
