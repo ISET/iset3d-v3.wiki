@@ -17,28 +17,10 @@ To change the property of a material, you need to know two things: the material 
 1. **Using the Material List**- You can print out the material list of a scene, which will print out all the material names and types in the PBRT file.
 
 `thisR.get('material print')`  
-`Scene materials: coloredCube
--------------------------------
-  Name  	 [Type]
--------------------------------
-1: YellowMaterial: 	 [ uber ]
-2: GreenMaterial: 	 [ uber ]
-3: BlueMaterial: 	 [ uber ]
-4: RedMaterial: 	 [ uber ]
-5: PurpleMaterial: 	 [ uber ]
-6: CyanMaterial: 	 [ uber ]
--------------------------------`
 
 2. **Using An Asset's information**- If you want to change the reflectance of a particular asset, you can print out the material name and type of that asset.
 `matName = thisR.get('asset', assetName, 'material name')
 matType = thisR.get('asset', assetName, 'material type')` 
-`matName =
-
-    'GreenMaterial'
-
-matType =
-
-    'uber'`
 
 ### Changing the reflectance using RGB values
 The simplest way of changing the reflectance of a material is by assigning it a new RGB value. 
