@@ -35,9 +35,9 @@ The simplest way of changing the reflectance of a material is by assigning it a 
 
 ### Changing the reflectance using a data file
 We can also extract data from a reflectance file. Here, we use the tongue reflectance file, which is stored in in isetcam's data folder. This dataset contains the tongue reflectance for 12 subjects, we are arbitrarily using subject 7's data here.  
-`wave = 400:10:700;  
-tongueRefs = ieReadSpectra('tongue', wave);  
-thisRef = tongueRefs(:, 7);`
+`wave = 400:10:700;`  
+`tongueRefs = ieReadSpectra('tongue', wave);`  
+`thisRef = tongueRefs(:, 7);`
 *compare tongue spectral info and scene reflectance
 
 ### Changing the reflectance by creating an array
