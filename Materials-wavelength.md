@@ -16,17 +16,7 @@ In this tutorial the scene used has a cube with 3 sides visible, each a differen
 To change the property of a material, you need to know two things: the material name and the type. You can get this information 2 ways:
 1. **Using the Material List**- You can print out the material list of a scene, which will print out all the material names and types in the PBRT file.
 `thisR.get('material print)`
-`Scene materials: coloredCube
--------------------------------
-  Name  	 [Type]
--------------------------------
-1: YellowMaterial: 	 [ uber ]
-2: GreenMaterial: 	 [ uber ]
-3: BlueMaterial: 	 [ uber ]
-4: RedMaterial: 	 [ uber ]
-5: PurpleMaterial: 	 [ uber ]
-6: CyanMaterial: 	 [ uber ]
--------------------------------`
+
 2. **Using An Asset's information**- If you want to change the reflectance of a particular asset, you can print out the material name and type of that asset.
 `matName = thisR.get('asset', assetName, 'material name')
 matType = thisR.get('asset', assetName, 'material type')` 
