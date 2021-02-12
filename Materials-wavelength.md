@@ -18,7 +18,7 @@ To change the property of a material, you need to know two things: the material 
 
 `thisR.get('material print')`  
 
-2. **Using An Asset's information**- If you want to change the reflectance of a particular asset, you can print out the material name and type of that asset.
+2. **Using An Asset's information**- If you want to change the reflectance of a particular asset, you can print out the material name and type of that asset.  
 `matName = thisR.get('asset', assetName, 'material name')
 matType = thisR.get('asset', assetName, 'material type')` 
 
