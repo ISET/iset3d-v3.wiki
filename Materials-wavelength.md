@@ -21,6 +21,11 @@ To change the property of a material, you need to know two things: the material 
 `matName = thisR.get('asset', assetName, 'material name')`  
 `matType = thisR.get('asset', assetName, 'material type')`
 
+Knowing the material name is important for changing the properties of the material and the type is important to know which properties the material has.
+
+To check the current value of a material's property we use the following line of code:  
+`kd_orig = thisR.get('material', matName,'kd value')`
+
 ### Changing the reflectance using RGB values
 The simplest way of changing the reflectance of a material is by assigning it a new RGB value. 
 `thisR.set('material', matName, 'kd value', [0 0 1]);`
