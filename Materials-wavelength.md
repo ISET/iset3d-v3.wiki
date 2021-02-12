@@ -9,7 +9,7 @@ Regardless of the specific spectral property, there are three main ways to contr
 ## Tutorial: `t_materials_wavelength.m`
 In this tutorial the scene used has a cube with 3 sides visible, each a different color: green, cyan, magenta. We we'll be changing the green face using the three methods described above. The cube in this scene is made up of the material 'uber' which, as previously stated, has 4 spectral properties. We will focus on changing the reflectance by modifying the coefficient of diffuse reflection ('kd').
 
-![](refCube.png)
+![](https://github.com/ISET/iset3d/wiki/images/material/refCube.png)
 [insert reflectance plot]
 
 ### Changing the reflectance using RGB values
