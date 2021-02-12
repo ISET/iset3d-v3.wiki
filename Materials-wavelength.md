@@ -10,7 +10,7 @@ Regardless of the specific spectral property, there are three main ways to contr
 In this tutorial the scene used has a cube with 3 sides visible, each a different color: green, cyan, magenta, as shown in Figure 1. We we'll be changing the green face using the three methods described above. The cube in this scene is made up of the material 'uber' which, as previously stated, has 4 spectral properties. We will focus on changing the reflectance by modifying the coefficient of diffuse reflection ('kd'). For more information on the properties of other materials, see `piMaterialCreate.m`
 
 ![refCube](images/material/refCube.PNG)
-<div align="center">*Figure 1: Reference Scene*</div>
+*Figure 1: Reference Scene*
 
 ### Getting the current reflectance values
 To change the property of a material, you need to know two things: the material name and the type. You can get this information 2 ways:
