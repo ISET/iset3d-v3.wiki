@@ -18,8 +18,10 @@ To change the property of a material, you need to know two things: the material 
 `thisR.get('material print')`  
 
 2. **Using An Asset's information**- If you want to change the reflectance of a particular asset, you can print out the material name and type of that asset.  
-`matName = thisR.get('asset', assetName, 'material name')`  
-`matType = thisR.get('asset', assetName, 'material type')`
+```
+matName = thisR.get('asset', assetName, 'material name')  
+matType = thisR.get('asset', assetName, 'material type')
+```
 
 Knowing the material name is important for changing the properties of the material and the type is important to know which properties the material has.
 
@@ -36,7 +38,6 @@ The simplest way of changing the reflectance of a material is by assigning it a 
 ### Changing the reflectance using a data file
 We can also extract data from a reflectance file. Here, we use the tongue reflectance file, which is stored in in isetcam's data folder. This dataset contains the tongue reflectance for 12 subjects, we are arbitrarily using subject 7's data here.  
 ```
-
 wave = 400:10:700;  
 tongueRefs = ieReadSpectra('tongue', wave);  
 thisRef = tongueRefs(:, 7);
