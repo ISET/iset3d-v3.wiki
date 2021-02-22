@@ -1,7 +1,7 @@
 [Back to Blender create scene](Blender-create-scene)
 
 ## Overview
-We recommend setting up object materials in pbrt format in Blender. You can export a Blender scene to use in iset3d without setting up pbrt materials, but non-pbrt materials will not be exported. Our [Blender tutorial](https://github.com/ISET/iset3d/blob/blender/tutorials/blender/t_piIntro_Blender.m) in iset3d includes instructions on modifying object materials/textures in iset3d (instructions for adding a material to an object exported without a material are pending).
+We recommend setting up object materials in pbrt format in Blender. You can export a Blender scene to use in iset3d without setting up pbrt materials, but non-pbrt materials will not be exported. Objects exported without pbrt materials will be given a default gray matte material in iset3d. Our Blender tutorial in iset3d includes instructions on modifying object materials/textures in iset3d.
 
 ## Switch to the pbrt renderer
 To set up pbrt materials, first switch the render engine to the pbrt renderer:
