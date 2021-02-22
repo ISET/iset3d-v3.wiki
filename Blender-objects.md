@@ -17,7 +17,7 @@ To create a new object in your Blender scene:
 ![](https://i.imgur.com/pD74yt2.png)
 
 ## Naming your objects
-You will need to know the name of an object to edit it in iset3d, so we recommend giving your objects unique names in Blender (with one exception: planes will not be matched to their names). Our [Blender tutorial](https://github.com/ISET/iset3d/blob/blender/tutorials/blender/t_piIntro_Blender.m) in iset3d will list the names of the objects in your scene, but you will need to know what name goes with what object.
+You will need to know the name of an object to edit it in iset3d, so we recommend giving your objects unique names in Blender (with one exception: planes will not be matched to their names). Our [Blender tutorial](https://github.com/ISET/iset3d/blob/master/tutorials/blender/t_piIntro_Blender.m) in iset3d will list the names of the objects in your scene, but you will need to know what name goes with what object.
 
 You may also find it helpful to use the same string in the names of all related objects. For example, if you create a robot in your scene, you may want to name its parts "RobotTorso" and "RobotLeftArm". You will then be able to easily modify all related objects in iset3d by, for example, modifying all objects with names that contain the string "Robot".
 
