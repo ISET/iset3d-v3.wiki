@@ -76,11 +76,11 @@ reflectance(11:end)=0;
 spd = piMaterialCreateSPD(wave, reflectance);
 thisR.set('material', uberName, 'kd value', spd);
 ```
-![uber_1](images/material/uber_1.png)
+![uber_1](images/material/uber_1.png)  
 *Figure 7: Uber material with kd set*
 
-![uberRad_1](images/material/uberRad_1.png)
-*Figure 8: Radiance of uber sphere with only kd set
+![uberRad_1](images/material/uberRad_1.png)  
+*Figure 8: Radiance of uber sphere with only kd set*
 
 
 #### Glossy Reflectivity
@@ -97,7 +97,7 @@ thisR.set('material', uberName, 'ks value', spd);
 In this scene we can see a green-like spot in the center of the sphere. This brighter spot is due to the distant light we added earlier. Since we have set the light to be coming from the camera's coordinates and set the surface to be glossy, we are seeing the green component of the distant light reflected back at us. There also seems to be a change in color at the edges of the sphere, due to the environment light. As before, we can analyze this quantitatively with radiance plots shown in Figure 10.   
 
 ![uberRad_2](images/material/uberRad_2.png)  
-*Figure 10: Radiance of uber sphere with only kd & ks set  
+*Figure 10: Radiance of uber sphere with only kd & ks set*  
 
 Similar to figure 8, there is a lot of blue light reflected off the sphere in both regions. However, now there is a substantial amount of green light reflected back. There is much more being reflected back from the center region because of both lights illuminating it. There is still green being reflected from the fringe region because the environmental light is illuminating it from all directions.
 
@@ -113,6 +113,9 @@ thisR.set('material', uberName, 'kr value', spd);
 *Figure 11: Uber material with kd, ks, & kr set*  
 
 The biggest change we notice here is a red-ish ring around the edge of sphere. So the specular reflectivity is affecting the reflections in the outer region more than it is the reflections in the center. We can see that this is true from the radiance plots in Figure 12. We can see the diffuse and glossy reflectivity affects in the blue and green channels. Now we see the specular reflection of red light in the fringe regions, but not in the center region.
+
+![uberRad_3](images/material/uberRad_3.png)  
+*Figure 12: Radiance of uber sphere with kd, ks, & kr set *
 
 ### Plastic Properties
 
