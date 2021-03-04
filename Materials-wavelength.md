@@ -84,16 +84,38 @@ thisR.set('material', uberName, 'kd value', spd);
 
 
 #### Glossy Reflectivity
-Next, we'll assign the glossy reflectivity to reflect green using the reflectance array method. The resulting scene is shown in Figure 9 and the corresponding radiance plots in Figure 10.
+Next, we'll assign the glossy reflectivity to reflect green using the reflectance array method. The resulting scene is shown in Figure 9.  
 ```
 ref_g = zeros(1, length(wave));
 ref_g(wave>500 & wave<600) = 1;
 spd = piMaterialCreateSPD(wave, ref_g);
 thisR.set('material', uberName, 'ks value', spd);
 ```
-![uber_2](images/material/uber_2.png)
-*Figure 9: Uber material with kd & ks set*
+![uber_2](images/material/uber_2.png)  
+*Figure 9: Uber material with kd & ks set*  
 
-![uberRad_2](images/material/uberRad_2.png)
-*Figure 10: Radiance of uber sphere with only kd & ks set
+In this scene we can see a green-like spot in the center of the sphere. This brighter spot is due to the distant light we added earlier. Since we have set the light to be coming from the camera's coordinates and set the surface to be glossy, we are seeing the green component of the distant light reflected back at us. There also seems to be a change in color at the edges of the sphere, due to the environment light. As before, we can analyze this quantitatively with radiance plots shown in Figure 10.   
 
+![uberRad_2](images/material/uberRad_2.png)  
+*Figure 10: Radiance of uber sphere with only kd & ks set  
+
+Similar to figure 8, there is a lot of blue light reflected off the sphere in both regions. However, now there is a substantial amount of green light reflected back. There is much more being reflected back from the center region because of both lights illuminating it. There is still green being reflected from the fringe region because the environmental light is illuminating it from all directions.
+
+#### Specular Reflectivity
+Lastly, we'll assign the specular reflectivity to reflect red light. The reflectance array method is used again. Figure 11 shows the resulting scene.
+```
+ref_kr = zeros(1, length(wave));
+ref_kr(wave>600) = 1;
+spd = piMaterialCreateSPD(wave, ref_kr);
+thisR.set('material', uberName, 'kr value', spd);
+```
+![uber_3](images/material/uber_3.png)  
+*Figure 11: Uber material with kd, ks, & kr set*  
+
+The biggest change we notice here is a red-ish ring around the edge of sphere. So the specular reflectivity is affecting the reflections in the outer region more than it is the reflections in the center. We can see that this is true from the radiance plots in Figure 12. We can see the diffuse and glossy reflectivity affects in the blue and green channels. Now we see the specular reflection of red light in the fringe regions, but not in the center region.
+
+### Plastic Properties
+
+Note how for the matte material the specular reflectivity was called ks but for the uber material ks is glossy reflection and kr is specular reflection. The property flags across the materials are not uniform, check `piMaterialCreate.m` to see descriptions for each property. 
+
+### Glass Properties
