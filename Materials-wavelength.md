@@ -31,26 +31,26 @@ In this tutorial, the kd value is changed to reflect green light. The sigma valu
 thisR.set('material', 'white', 'kd value', [0 0.4 0]);
 thisR.set('material', 'white', 'sigma value', 0);
 ```
-![matte_sig0](images/material/matte_sig0.png)
+![matte_sig0](images/material/matte_sig0.png) 
 *Figure 3: Green Matte sphere with ideal reflection*
 
 The sigma value is then changed to 100. The results are shown in Figure 4. 
 ```
 thisR.set('material', 'white', 'sigma value', 100);
 ```
-![matte_sig100](images/material/matte_sig100.png)
+![matte_sig100](images/material/matte_sig100.png) 
 *Figure 4: Green Matte sphere with non-ideal reflection* 
 
 The two spheres are compared by getting the average radiance values in a center region and in a fringe region. These regions are shown in Figure 5 and the results are shown in Figures 6 and 7.
 
 ![sphere_ROI](images/material/sphere_ROI.PNG)
-*Figure 5: Regions of Interest on sphere
+*Figure 5: Regions of Interest on sphere*
 
-![rad_sig0](images/material/matteRad_sig0.png)
-*Figure 6: Radiance with sigma=0
+![rad_sig0](images/material/matteRad_sig0.png) 
+*Figure 6: Radiance with sigma=0*
 
-![rad_sig100](images/material/matteRad_sig100.png)
-*Figure 6: Radiance with sigma=100
+![rad_sig100](images/material/matteRad_sig100.png) 
+*Figure 6: Radiance with sigma=100*
 
 ### Getting the current reflectance values
 To change the property of a material, you need to know two things: the material name and the type. You can get this information 2 ways:
