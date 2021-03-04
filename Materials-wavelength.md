@@ -46,14 +46,15 @@ The two spheres are compared by getting the average radiance values in a center 
 ![sphere_ROI](images/material/sphere_ROI.PNG)
 *Figure 5: Regions of Interest on sphere*
 
-![rad_sig0](images/material/matteRad_sig0.png) ![rad_sig100](images/material/matteRad_sig100.png)   
+![rad_sig0](images/material/matteRad_sig0.png)   
 *Figure 6: Radiance with sigma=0*
 
-
-*Figure 6: Radiance with sigma=100*
+ ![rad_sig100](images/material/matteRad_sig100.png)
+*Figure 7: Radiance with sigma=100*
 
 ### Uber Properties 
-With a better understanding of matte properties, we now change the sphere's material to uber. Uber materials have many properties but we will focus on just three in this tutorial: diffuse reflectivity (kd), glossy reflectivity (ks), and specular reflectivity (kr). 
+With a better understanding of matte properties, we now change the sphere's material to uber. Uber materials have many properties but we will focus on just three in this tutorial: diffuse reflectivity (kd), glossy reflectivity (ks), and specular reflectivity (kr). Diffuse reflectivity was explained in the previous section. Glossy reflection represents the smoothness of the surface and its affect on the specular light. Specular reflectivity affects how the specular light is reflected.  
+ 
 The first thing we have to do is create the uber material and add it to our material list:
 ```
 uberName = 'uber';
@@ -65,7 +66,9 @@ Then we can assign material to the sphere:
 assetName = '005ID_Sphere_O';
 thisR.set('asset', assetName, 'material name', uberName);
 ```
-Once we have the material assigned to the sphere, we adjust the diffuse property to a blue color. We do this by creating a reflectance array then converting it to PBRT's spd format:
+#### Diffuse Reflectivity
+Once we have the material assigned to the sphere, we adjust the diffuse property to a blue color. Instead of using RGB values, this time we create a reflectance array then convert it to PBRT's spd format. We then assign this to the kd value. The results of this are shown in Figure 8. As with the matte material, we plot the radiance values in the center and fringe regions. This is shown in Figure 8. Unsurprisingly, there is a lot of radiance coming through the blue channel for both regions. 
+
 ```
 wave = 400:10:700;
 reflectance = 0.1*ones(1,length(wave));
@@ -73,38 +76,24 @@ reflectance(11:end)=0;
 spd = piMaterialCreateSPD(wave, reflectance);
 thisR.set('material', uberName, 'kd value', spd);
 ```
+![uber_1](images/material/uber_1.png)
+*Figure 7: Uber material with kd set*
+
+![uberRad_1](images/material/uberRad_1.png)
+*Figure 8: Radiance of uber sphere with only kd set
 
 
-### Getting the current reflectance values
-To change the property of a material, you need to know two things: the material name and the type. You can get this information 2 ways:
-1. **Using the Material List**- You can print out the material list of a scene, which will print out all the material names and types in the PBRT file.  
-`thisR.get('material print')`  
-
-2. **Using An Asset's information**- If you want to change the reflectance of a particular asset, you can print out the material name and type of that asset.  
-`matName = thisR.get('asset', assetName, 'material name')`  
-`matType = thisR.get('asset', assetName, 'material type')`
-
-Knowing the material name is important for changing the properties of the material and the type is important to know which properties the material has.
-
-To check the current value of a material's property we use the following line of code:  
-`kd_orig = thisR.get('material', matName,'kd value')`
-
-### Changing the reflectance using RGB values
-The simplest way of changing the reflectance of a material is by assigning it a new RGB value. In this tutorial we make the cube's face blue.  
-`thisR.set('material', matName, 'kd value', [0 0 1]);`
-
-![blueCube](images/material/blueCube.PNG)  
-*Figure 2: Changed RGB value*
-
-### Changing the reflectance using a data file
-We can also extract data from a reflectance file. Here, we use the tongue reflectance file, which is stored in in isetcam's data folder. This dataset contains the tongue reflectance for 12 subjects, we are arbitrarily using subject 7's data here.  
+#### Glossy Reflectivity
+Next, we'll assign the glossy reflectivity to reflect green using the reflectance array method. The resulting scene is shown in Figure 9 and the corresponding radiance plots in Figure 10.
 ```
-wave = 400:10:700;  
-tongueRefs = ieReadSpectra('tongue', wave);  
-thisRef = tongueRefs(:, 7);
+ref_g = zeros(1, length(wave));
+ref_g(wave>500 & wave<600) = 1;
+spd = piMaterialCreateSPD(wave, ref_g);
+thisR.set('material', uberName, 'ks value', spd);
 ```
-*compare tongue spectral info and scene reflectance
+![uber_2](images/material/uber_2.png)
+*Figure 7: Uber material with kd & ks set*
 
-### Changing the reflectance by creating an array
+![uberRad_2](images/material/uberRad_2.png)
+*Figure 8: Radiance of uber sphere with only kd & ks set
 
-*compare input spectrum and scene reflectance
