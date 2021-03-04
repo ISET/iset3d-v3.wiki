@@ -6,11 +6,51 @@ Regardless of the specific spectral property, there are three main ways to contr
 2. Extracting data from a reflectance file
 3. Creating an array of reflectance information
 
-## Tutorial: `t_materials_wavelength.m`
-In this tutorial the scene used has a cube with 3 sides visible, each a different color: green, cyan, magenta, as shown in Figure 1. We we'll be changing the green face using the three methods described above. The cube in this scene is made up of the material 'uber' which, as previously stated, has 4 spectral properties. We will focus on changing the reflectance by modifying the coefficient of diffuse reflection ('kd'). For more information on the properties of other materials, see `piMaterialCreate.m`
+## Tutorial: `t_materials_properties.m`
+### The Scene
+In this tutorial the scene used in this tutorial is shown in Figure 1. It is a matte sphere with 2 lights, a distant light and an environmental light. A distant light source is placed at infinity and the light from it arrives to the scene from a single direction. An environmental light is an infinite light with an image map casting illumination from many, if not all, directions. In this tutorial, the image map shown in Figure 2 is used. Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene.
 
-![refCube](images/material/refCube.PNG)  
+![refSphere](images/material/ref_Sphere.PNG)  
 *Figure 1: Reference Scene*
+
+![imageMap](images/material/imageMapEx.PNG)
+*Figure 2: Image Map*
+
+### Useful Functions
+In this tutorial, there are several useful functions to understand. 
+* `piMaterialCreate(materialName, 'type', materialType)` creates a new material. The name can be anything you would like and the type must be chosen from the options in the function. When new materials are made, their properties appear empty. However, when pbrt renders them, the default values are used.
+* `thisR.get('material', materialName, 'propFlag value')` gets a property value of a material, where propFlag is the property's flag.
+* `thisR.set('material', materialName, 'propFlag value', #)` sets a property value.
+* `thisR.get('material print')` prints the material list.
+
+### Matte Properties
+The matte material has 2 properties: the diffuse reflectivity and the sigma parameter. The diffuse reflectivity (kd) of a surface is the light that is reflected uniformly in all directions. It is essentially the property that changes the color of the surface. The sigma parameter comes from the Oren-Nayar model which affects how light is reflected from rough surfaces.
+
+In this tutorial, the kd value is changed to reflect green light. The sigma value is first set to 0, which represents pure Lambertian reflection and is the ideal property of a matte surface. The results of this are shown in Figure 3. 
+```
+thisR.set('material', 'white', 'kd value', [0 0.4 0]);
+thisR.set('material', 'white', 'sigma value', 0);
+```
+![matte_sig0](images/material/matte_sig0.PNG)
+*Figure 3: Green Matte sphere with ideal reflection*
+
+The sigma value is then changed to 100. The results are shown in Figure 4. 
+```
+thisR.set('material', 'white', 'sigma value', 100);
+```
+![matte_sig100](images/material/matte_sig100.PNG)
+*Figure 4: Green Matte sphere with non-ideal reflection* 
+
+The two spheres are compared by getting the average radiance values in a center region and in a fringe region. These regions are shown in Figure 5 and the results are shown in Figures 6 and 7.
+
+![sphere_ROI](images/material/sphere_ROI.PNG)
+*Figure 5: Regions of Interest on sphere
+
+![rad_sig0](images/material/matteRad_sig0.PNG)
+*Figure 6: Radiance with sigma=0
+
+![rad_sig100](images/material/matteRad_sig100.PNG)
+*Figure 6: Radiance with sigma=100
 
 ### Getting the current reflectance values
 To change the property of a material, you need to know two things: the material name and the type. You can get this information 2 ways:
