@@ -43,13 +43,13 @@ thisR.set('material', 'white', 'sigma value', 100);
 
 It appears that changing sigma to 100 decreased the brightness of the center region and increased it in the outer edges of the sphere. We can understand this quantitatively by comparing the average radiance values in a center region and in a fringe region of the sphere. These regions are shown in Figure 5 and the results are shown in Figures 6 and 7. In Figure 6, with the ideal reflection shown, we can see that the center is much brighter than the fringe region with the ratio of their peaks being about 1.4. With the non-ideal reflection shown in Figure 6, the fringe radiance remains almost the same but the center radiance decreases significantly. The ratio between center and fringe here is about 0.8. These results match up with what we can see in the two scenes.
 
-![sphere_ROI](images/material/sphere_ROI.PNG)
+![sphere_ROI](images/material/sphere_ROI.PNG)  
 *Figure 5: Regions of Interest on sphere*
 
 ![rad_sig0](images/material/matteRad_sig0.png)   
 *Figure 6: Radiance with sigma=0*
 
- ![rad_sig100](images/material/matteRad_sig100.png)
+ ![rad_sig100](images/material/matteRad_sig100.png)  
 *Figure 7: Radiance with sigma=100*
 
 ### Uber Properties 
