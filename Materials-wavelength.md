@@ -26,7 +26,7 @@ In this tutorial, there are several useful functions to understand.
 ### Matte Properties
 The matte material has 2 properties: the diffuse reflectivity and the sigma parameter. The diffuse reflectivity (kd) of a surface is the light that is reflected uniformly in all directions. It is essentially the property that changes the color of the surface. The sigma parameter comes from the Oren-Nayar model which affects how light is reflected from rough surfaces.
 
-In this tutorial, the kd value is changed to reflect green light. The sigma value is first set to 0, which represents pure Lambertian reflection and is the ideal property of a matte surface. The results of this are shown in Figure 3. 
+In this tutorial, the kd value is changed to reflect green light by setting the RGB values to [0 0.4 0]. The sigma value is first set to 0, which represents pure Lambertian reflection and is the ideal property of a matte surface. The results of this are shown in Figure 3. 
 ```
 thisR.set('material', 'white', 'kd value', [0 0.4 0]);
 thisR.set('material', 'white', 'sigma value', 0);
@@ -46,11 +46,34 @@ The two spheres are compared by getting the average radiance values in a center 
 ![sphere_ROI](images/material/sphere_ROI.PNG)
 *Figure 5: Regions of Interest on sphere*
 
-![rad_sig0](images/material/matteRad_sig0.png)  
+![rad_sig0](images/material/matteRad_sig0.png) ![rad_sig100](images/material/matteRad_sig100.png)   
 *Figure 6: Radiance with sigma=0*
 
-![rad_sig100](images/material/matteRad_sig100.png)  
+
 *Figure 6: Radiance with sigma=100*
+
+### Uber Properties 
+With a better understanding of matte properties, we now change the sphere's material to uber. Uber materials have many properties but we will focus on just three in this tutorial: diffuse reflectivity (kd), glossy reflectivity (ks), and specular reflectivity (kr). 
+The first thing we have to do is create the uber material and add it to our material list:
+```
+uberName = 'uber';
+uber = piMaterialCreate(uberName, 'type', 'uber');
+thisR.set('material', 'add', uber);
+```
+Then we can assign material to the sphere:
+```
+assetName = '005ID_Sphere_O';
+thisR.set('asset', assetName, 'material name', uberName);
+```
+Once we have the material assigned to the sphere, we adjust the diffuse property to a blue color. We do this by creating a reflectance array then converting it to PBRT's spd format:
+```
+wave = 400:10:700;
+reflectance = 0.1*ones(1,length(wave));
+reflectance(11:end)=0;
+spd = piMaterialCreateSPD(wave, reflectance);
+thisR.set('material', uberName, 'kd value', spd);
+```
+
 
 ### Getting the current reflectance values
 To change the property of a material, you need to know two things: the material name and the type. You can get this information 2 ways:
