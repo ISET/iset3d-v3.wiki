@@ -10,10 +10,10 @@ Regardless of the specific spectral property, there are three main ways to contr
 ### The Scene
 In this tutorial the scene used in this tutorial is shown in Figure 1. It is a matte sphere with 2 lights, a distant light and an environmental light. A distant light source is placed at infinity and the light from it arrives to the scene from a single direction. An environmental light is an infinite light with an image map casting illumination from many, if not all, directions. In this tutorial, the image map shown in Figure 2 is used. Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene.
 
-![refSphere](images/material/ref_Sphere.PNG)  
+![refSphere](images/material/ref_Sphere.png)  
 *Figure 1: Reference Scene*
 
-![imageMap](images/material/imageMapEx.PNG)
+![imageMap](images/material/imageMapEx.png)
 *Figure 2: Image Map*
 
 ### Useful Functions
@@ -31,14 +31,14 @@ In this tutorial, the kd value is changed to reflect green light. The sigma valu
 thisR.set('material', 'white', 'kd value', [0 0.4 0]);
 thisR.set('material', 'white', 'sigma value', 0);
 ```
-![matte_sig0](images/material/matte_sig0.PNG)
+![matte_sig0](images/material/matte_sig0.png)
 *Figure 3: Green Matte sphere with ideal reflection*
 
 The sigma value is then changed to 100. The results are shown in Figure 4. 
 ```
 thisR.set('material', 'white', 'sigma value', 100);
 ```
-![matte_sig100](images/material/matte_sig100.PNG)
+![matte_sig100](images/material/matte_sig100.png)
 *Figure 4: Green Matte sphere with non-ideal reflection* 
 
 The two spheres are compared by getting the average radiance values in a center region and in a fringe region. These regions are shown in Figure 5 and the results are shown in Figures 6 and 7.
@@ -46,10 +46,10 @@ The two spheres are compared by getting the average radiance values in a center 
 ![sphere_ROI](images/material/sphere_ROI.PNG)
 *Figure 5: Regions of Interest on sphere
 
-![rad_sig0](images/material/matteRad_sig0.PNG)
+![rad_sig0](images/material/matteRad_sig0.png)
 *Figure 6: Radiance with sigma=0
 
-![rad_sig100](images/material/matteRad_sig100.PNG)
+![rad_sig100](images/material/matteRad_sig100.png)
 *Figure 6: Radiance with sigma=100
 
 ### Getting the current reflectance values
