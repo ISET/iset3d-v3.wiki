@@ -41,7 +41,7 @@ thisR.set('material', 'white', 'sigma value', 100);
 ![matte_sig100](images/material/matte_sig100.png)  
 *Figure 4: Green Matte sphere with non-ideal reflection* 
 
-The two spheres are compared by getting the average radiance values in a center region and in a fringe region. These regions are shown in Figure 5 and the results are shown in Figures 6 and 7.
+The two spheres are compared by getting the average radiance values in a center region and in a fringe region. These regions are shown in Figure 5 and the results are shown in Figures 6 and 7. In Figure 6, with the ideal reflection shown, we can see that the center is much brighter than the fringe region with the ratio of their peaks being about 1.4. With the non-ideal reflection shown in Figure 6, the fringe radiance remains almost the same but the center radiance decreases significantly. The ratio between center and fringe here is about 0.8.
 
 ![sphere_ROI](images/material/sphere_ROI.PNG)
 *Figure 5: Regions of Interest on sphere*
