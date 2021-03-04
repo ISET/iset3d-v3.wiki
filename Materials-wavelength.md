@@ -115,7 +115,7 @@ thisR.set('material', uberName, 'kr value', spd);
 The biggest change we notice here is a red-ish ring around the edge of sphere. So the specular reflectivity is affecting the reflections in the outer region more than it is the reflections in the center. We can see that this is true from the radiance plots in Figure 12. We can see the diffuse and glossy reflectivity affects in the blue and green channels. Now we see the specular reflection of red light in the fringe regions, but not in the center region.
 
 ![uberRad_3](images/material/uberRad_3.png)  
-*Figure 12: Radiance of uber sphere with kd, ks, & kr set *
+*Figure 12: Radiance of uber sphere with kd, ks, & kr set*
 
 ### Plastic Properties
 
