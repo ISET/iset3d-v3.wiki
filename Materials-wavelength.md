@@ -8,18 +8,25 @@ Regardless of the specific spectral property, there are three main ways to contr
 
 ## Tutorial: `t_materials_properties.m`
 ### The Scene
-In this tutorial the scene used in this tutorial is shown in Figure 1. It is a matte sphere with 2 lights, a distant light and an environmental light. A distant light source is placed at infinity and the light from it arrives to the scene from a single direction. An environmental light is an infinite light with an image map casting illumination from many, if not all, directions. In this tutorial, the image map shown in Figure 2 is used. Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 3 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. 
+In this tutorial the scene used in this tutorial is shown in Figure 1. It is a matte sphere with 2 lights, a distant light and an environmental light. A distant light source is placed at infinity and the light from it arrives to the scene from a single direction. An environmental light is an infinite light with an image map casting illumination from many, if not all, directions. In this tutorial, the image map shown in Figure 2 is used. 
 
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/ref_Sphere.png" width="400" height="300">  
-_Figure 1: Reference Scene_
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/ref_Sphere.png" width="400" height="300"> <br/> 
+Figure 1: Reference Scene
 </p>  
-_Figure 1: Reference Scene_
 
-![imageMap](images/material/imageMapEx.png) 
-*Figure 2: Image Map*
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/imageMapEx.png" width="50%" height="50%"> <br/> 
+Figure 2: Image Map
+</p>  
 
-![mirrorS](images/material/mirrorS.PNG)
+Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 3 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. 
+
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirrorS.PNG"> <br/> 
+Figure 3: (a) mirror sphere in envrinoment light and (b) flipped camera view
+</p>  
+
 
 ### Useful Functions
 In this tutorial, there are several useful functions to understand. 
@@ -31,20 +38,21 @@ In this tutorial, there are several useful functions to understand.
 ### Matte Properties
 The matte material is a purely diffuse surface meaning that all the light incident upon it is scattered at many angles. It has only 2 properties: the diffuse reflectivity and the sigma parameter. The diffuse reflectivity (kd) of a surface is the light that is reflected uniformly in all directions. It is essentially the property that changes the color of the surface. Sigma is a scalar roughness parameter.
 
-In this tutorial, the kd value is changed to reflect green light by setting the RGB values to [0 0.4 0]. The sigma value is first set to 0, which represents pure Lambertian reflection and is the ideal property of a matte surface. The results of this are shown in Figure 3. 
+In this tutorial, the kd value is changed to reflect green light by setting the RGB values to [0 0.4 0]. The sigma value is first set to 0, which represents pure Lambertian reflection and is the ideal property of a matte surface. The results of this are shown in Figure 4a. 
 ```
 thisR.set('material', 'white', 'kd value', [0 0.4 0]);
 thisR.set('material', 'white', 'sigma value', 0);
 ```
-![matte_sig0](images/material/matte_sig0.png)  
-*Figure 3: Green Matte sphere with ideal reflection*
 
-The sigma value is then changed to 100. The results are shown in Figure 4. 
+The sigma value is then changed to 100. The results are shown in Figure 4b. 
 ```
 thisR.set('material', 'white', 'sigma value', 100);
 ```
-![matte_sig100](images/material/matte_sig100.png)  
-*Figure 4: Green Matte sphere with non-ideal reflection* 
+<p align="center">
+a. <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/matte_sig0.png" width="400" height="300"> 
+b. <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/matte_sig100.png" width="400" height="300"> <br/> 
+Figure 4: Green Matte sphere with (a) ideal reflection and (b) non-ideal reflection
+</p>  
 
 It appears that changing sigma to 100 decreased the brightness of the center region and increased it in the outer edges of the sphere. We can understand this quantitatively by comparing the average radiance values in a center region and in a fringe region of the sphere. These regions are shown in Figure 5 and the results are shown in Figures 6 and 7. In Figure 6, with the ideal reflection shown, we can see that the center is much brighter than the fringe region with the ratio of their peaks being about 1.4. With the non-ideal reflection shown in Figure 6, the fringe radiance remains almost the same but the center radiance decreases significantly. The ratio between center and fringe here is about 0.8. These results match up with what we can see in the two scenes.
 
