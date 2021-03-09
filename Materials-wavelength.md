@@ -24,7 +24,7 @@ In this tutorial, there are several useful functions to understand.
 * `thisR.get('material print')` prints the material list.
 
 ### Matte Properties
-The matte material has 2 properties: the diffuse reflectivity and the sigma parameter. The diffuse reflectivity (kd) of a surface is the light that is reflected uniformly in all directions. It is essentially the property that changes the color of the surface. The sigma parameter comes from the Oren-Nayar model which affects how light is reflected from rough surfaces.
+The matte material is a purely diffuse surface meaning that all the light incident upon it is scattered at many angles. It has only 2 properties: the diffuse reflectivity and the sigma parameter. The diffuse reflectivity (kd) of a surface is the light that is reflected uniformly in all directions. It is essentially the property that changes the color of the surface. Sigma is a scalar roughness parameter.
 
 In this tutorial, the kd value is changed to reflect green light by setting the RGB values to [0 0.4 0]. The sigma value is first set to 0, which represents pure Lambertian reflection and is the ideal property of a matte surface. The results of this are shown in Figure 3. 
 ```
