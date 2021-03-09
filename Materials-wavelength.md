@@ -12,7 +12,7 @@ In this tutorial the scene used in this tutorial is shown in Figure 1. It is a m
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/ref_Sphere.png" width="400" height="300">
-</p>
+</p>  
 *Figure 1: Reference Scene*
 
 ![imageMap](images/material/imageMapEx.png) 
