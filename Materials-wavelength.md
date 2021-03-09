@@ -23,8 +23,8 @@ Figure 2: Image Map
 Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 3 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. 
 
 <p align="center">
-(a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirror.png"> 
-(b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirror_flipped.png"> <br/> 
+(a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirror.png" width="400" height="300"> 
+(b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirror_flipped.png" width="400" height="300"> <br/> 
 Figure 3: (a) mirror sphere in envrinoment light and (b) flipped camera view
 </p>  
 
