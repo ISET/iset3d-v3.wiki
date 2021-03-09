@@ -10,7 +10,7 @@ Regardless of the specific spectral property, there are three main ways to contr
 ### The Scene
 In this tutorial the scene used in this tutorial is shown in Figure 1. It is a matte sphere with 2 lights, a distant light and an environmental light. A distant light source is placed at infinity and the light from it arrives to the scene from a single direction. An environmental light is an infinite light with an image map casting illumination from many, if not all, directions. In this tutorial, the image map shown in Figure 2 is used. Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 3 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. 
 
-![refSphere](images/material/ref_Sphere.png){:height="50%" width="50%"}  
+![refSphere](images/material/ref_Sphere.png){:height="300x" width="400x"}  
 *Figure 1: Reference Scene*
 
 ![imageMap](images/material/imageMapEx.png) 
