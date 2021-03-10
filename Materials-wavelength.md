@@ -58,16 +58,15 @@ Figure 4: Green Matte sphere with (a) ideal reflection and (b) non-ideal reflect
 It appears that changing sigma to 100 decreased the brightness of the center region and increased it in the outer edges of the sphere. We can understand this quantitatively by comparing the average radiance values in a center region and in a fringe region of the sphere. These regions are shown in Figure 5 and the results are shown in Figures 6 and 7. In Figure 6, with the ideal reflection shown, we can see that the center is much brighter than the fringe region with the ratio of their peaks being about 1.4. With the non-ideal reflection shown in Figure 6, the fringe radiance remains almost the same but the center radiance decreases significantly. The ratio between center and fringe here is about 0.8. These results match up with what we can see in the two scenes.
 
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/sphere_ROI.png" width="774" height="503"> 
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/sphere_ROI.PNG" width="774" height="503"> <br/>
 Figure 5: Regions of Interest on sphere
 </p>  
 
 <p align="center">
-a. <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/matteRad_sig0.png" width="75%" height="75%"> 
-b. <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/matteRad_sig100.png" width="75%" height="75%"> <br/> 
+a. <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/matteRad_sig0.png" width="45%" height="45%"> 
+b. <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/matteRad_sig100.png" width="45%" height="45%"> <br/> 
 Figure 6: Radiance with (a) sigma=0 and (b) sigma=100
 </p>  
-
 
 ### Uber Properties 
 With a better understanding of matte properties, we now change the sphere's material to uber. Uber materials have many properties but we will focus on just three in this tutorial: diffuse reflectivity (kd), glossy reflectivity (ks), and specular reflectivity (kr). Diffuse reflectivity was explained in the previous section. Glossy reflection represents the smoothness of the surface and its affect on the specular light. Specular reflectivity affects how the specular light is reflected.  
@@ -93,11 +92,15 @@ reflectance(11:end)=0;
 spd = piMaterialCreateSPD(wave, reflectance);
 thisR.set('material', uberName, 'kd value', spd);
 ```
-![uber_1](images/material/uber_1.png)  
-*Figure 7: Uber material with kd set*
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/uber_1.png" width="400" height="300"> <br/>
+Figure 7: Uber material with kd set 
+</p>  
 
-![uberRad_1](images/material/uberRad_1.png)  
-*Figure 8: Radiance of uber sphere with only kd set*
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/uberRad_1.png" width="45%" height="45%"> <br/>
+Figure 8: Radiance of uber sphere with only kd set 
+</p>
 
 
 #### Glossy Reflectivity
@@ -108,13 +111,17 @@ ref_g(wave>500 & wave<600) = 1;
 spd = piMaterialCreateSPD(wave, ref_g);
 thisR.set('material', uberName, 'ks value', spd);
 ```
-![uber_2](images/material/uber_2.png)  
-*Figure 9: Uber material with kd & ks set*  
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/uber_2.png" width="400" height="300"> <br/>
+Figure 9: Uber material with kd & ks set
+</p>
 
 In this scene we can see a green-like spot in the center of the sphere. This brighter spot is due to the distant light we added earlier. Since we have set the light to be coming from the camera's coordinates and set the surface to be glossy, we are seeing the green component of the distant light reflected back at us. There also seems to be a change in color at the edges of the sphere, due to the environment light. As before, we can analyze this quantitatively with radiance plots shown in Figure 10.   
 
-![uberRad_2](images/material/uberRad_2.png)  
-*Figure 10: Radiance of uber sphere with only kd & ks set*  
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/uberRad_2.png" width="45%" height="45%"> <br/>
+Figure 10: Radiance of uber sphere with only kd & ks set 
+</p>
 
 Similar to figure 8, there is a lot of blue light reflected off the sphere in both regions. However, now there is a substantial amount of green light reflected back. There is much more being reflected back from the center region because of both lights illuminating it. There is still green being reflected from the fringe region because the environmental light is illuminating it from all directions.
 
@@ -126,13 +133,17 @@ ref_kr(wave>600) = 1;
 spd = piMaterialCreateSPD(wave, ref_kr);
 thisR.set('material', uberName, 'kr value', spd);
 ```
-![uber_3](images/material/uber_3.png)  
-*Figure 11: Uber material with kd, ks, & kr set*  
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/uber_3.png" width="400" height="300"> <br/>
+Figure 11: Radiance of uber sphere with kd, ks, & kr set 
+</p>
 
 The biggest change we notice here is a red-ish ring around the edge of sphere. So the specular reflectivity is affecting the reflections in the outer region more than it is the reflections in the center. We can see that this is true from the radiance plots in Figure 12. We can see the diffuse and glossy reflectivity affects in the blue and green channels. Now we see the specular reflection of red light in the fringe regions, but not in the center region.
 
-![uberRad_3](images/material/uberRad_3.png)  
-*Figure 12: Radiance of uber sphere with kd, ks, & kr set*
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/uberRad_3.png" width="45%" height="45%"> <br/>
+Figure 12: Radiance of uber sphere with kd, ks, & kr set 
+</p>
 
 ### Plastic Properties
 
