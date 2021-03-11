@@ -37,17 +37,17 @@ Figure 1: Reference Scene
 Figure 2: Image Map
 </p>  
 
-Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 3 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. 
+Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. More information about this can be found in the [PBRT textbook, Chapter 12](http://www.pbr-book.org/3ed-2018/Light_Sources/Infinite_Area_Lights.html). To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 3 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. 
 
 <p align="center">
-(a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirror.png" width="40%" height="40%"> 
-(b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirror_flipped.png" width="40%" height="40%"> <br/> 
+(a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirrorALT.png" width="40%" height="40%"> 
+(b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirror_flippedALT.png" width="40%" height="40%"> <br/> 
 Figure 3: (a) mirror sphere in envrinoment light and (b) flipped camera view
 </p>  
 
 
 ### Matte Properties
-The matte material is a purely diffuse surface meaning that all the light incident upon it is scattered at many angles. It has only 2 properties: the diffuse reflectivity and the sigma parameter. The diffuse reflectivity (kd) of a surface is the light that is reflected uniformly in all directions. It is essentially the property that changes the color of the surface. Sigma is a scalar roughness parameter.
+The matte material is a purely diffuse surface meaning that all the light incident upon it is scattered at many angles. An example of matte materials It has only 2 properties: the diffuse reflectivity and the sigma parameter. The diffuse reflectivity (kd) of a surface is the light that is reflected uniformly in all directions. It is essentially the property that changes the color of the surface. Sigma is a scalar roughness parameter.
 
 In this tutorial, the kd value is changed to reflect green light by setting the RGB values to [0 0.4 0]. The sigma value is first set to 0, which represents pure Lambertian reflection and is the ideal property of a matte surface. The results of this are shown in Figure 4a. 
 ```
@@ -68,7 +68,7 @@ Figure 4: Green Matte sphere with (a) ideal reflection and (b) non-ideal reflect
 It appears that changing sigma to 100 decreased the brightness of the center region and increased it in the outer edges of the sphere. We can understand this quantitatively by comparing the average radiance values in a center region and in a fringe region of the sphere. These regions are shown in Figure 5 and the results are shown in Figures 6 and 7. In Figure 6, with the ideal reflection shown, we can see that the center is much brighter than the fringe region with the ratio of their peaks being about 1.4. With the non-ideal reflection shown in Figure 6, the fringe radiance remains almost the same but the center radiance decreases significantly. The ratio between center and fringe here is about 0.8. These results match up with what we can see in the two scenes.
 
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/sphere_ROI.PNG" width="774" height="503"> <br/>
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/sphere_ROI.PNG" width="75%" height="75%"> <br/>
 Figure 5: Regions of Interest on sphere
 </p>  
 
@@ -79,7 +79,7 @@ Figure 6: Radiance with (a) sigma=0 and (b) sigma=100
 </p>  
 
 ### Uber Properties 
-With a better understanding of matte properties, we now change the sphere's material to uber. Uber materials have many properties but we will focus on just three in this tutorial: diffuse reflectivity (kd), specular reflectivity (kr), and  glossy reflectivity (ks). 
+With a better understanding of matte properties, we now change the sphere's material to uber. Uber is not a real material, however it is a useful "kitchen sink" material that is a mixture of several materials. Because of this, it has many properties. We will focus on just three in this tutorial: diffuse reflectivity (kd), specular reflectivity (kr), and  glossy reflectivity (ks). 
  
 The first thing we have to do is create the uber material and add it to our material list:
 ```
@@ -183,8 +183,29 @@ We can compare the tongue radiance with the sphere's radiance, expecting that th
 (b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/plasticRad_1.png" width="40%" height="40%"> <br/>
 Figure 9: Reflectance data of (a) tongue data and (b) sphere
 </p>
- 
 
-Note how for the matte material the specular reflectivity was called ks but for the uber material ks is glossy reflection and kr is specular reflection. The property flags across the materials are not uniform, check `piMaterialCreate.m` to see descriptions for each property. 
+#### Specular Reflection
+Now we'll set the specular reflection using a spectrum array.
+
+```
+ks_val = linspace(1, 0, size(wave,2));
+spdRef = piMaterialCreateSPD(wave, ks_val);
+thisR.set('material', plasticName, 'ks value', spdRef);
+```
+Note how for the matte material the specular reflectivity was called ks but for the uber material ks is glossy reflection and kr is specular reflection. The property flags across the materials are not uniform, so check `piMaterialCreate.m` to ensure you are changing the correct property.
+
+The scene with specularity is displayed in Figure #. We can see some blue-ish highlights now being reflected off of the sphere.
+
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/plastic_2.png" width="50%" height="50%"> <br/>
+Figure 9: Plastic material with kd set
+</p> 
 
 ### Glass Properties
+Lastly, we'll explore the properties of glass material. Glass has two spectral properties: transmissivity and specular reflectivity.
+
+As before, we add in glass material to our material list and assign it to the sphere.  We then set the transmissivity coefficient using a spectrum array. 
+
+
+```
+
