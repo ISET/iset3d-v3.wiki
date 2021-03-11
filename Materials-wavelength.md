@@ -156,7 +156,7 @@ Similar to figure 8, there is a lot of blue light reflected off the sphere in bo
 
 
 ### Plastic Properties
-The plastic material has two spectral properties: diffuse and specular. 
+The plastic material has two spectral properties: diffuse and glossy specular. 
 
 After making the plastic material and setting it to the sphere like we did for the uber material, we can set the reflection properties.
 
@@ -184,7 +184,7 @@ We can compare the tongue radiance with the sphere's radiance, expecting that th
 Figure 9: Reflectance data of (a) tongue data and (b) sphere
 </p>
 
-#### Specular Reflection
+#### Glossy Specular Reflection
 Now we'll set the specular reflection using a spectrum array.
 
 ```
@@ -192,9 +192,8 @@ ks_val = linspace(1, 0, size(wave,2));
 spdRef = piMaterialCreateSPD(wave, ks_val);
 thisR.set('material', plasticName, 'ks value', spdRef);
 ```
-Note how for the matte material the specular reflectivity was called ks but for the uber material ks is glossy reflection and kr is specular reflection. The property flags across the materials are not uniform, so check `piMaterialCreate.m` to ensure you are changing the correct property.
 
-The scene with specularity is displayed in Figure #. We can see some blue-ish highlights now being reflected off of the sphere.
+The scene with the glossy specularity is displayed in Figure #. We can see some blue-ish highlights now being reflected off of the sphere.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/plastic_2.png" width="50%" height="50%"> <br/>
@@ -204,8 +203,48 @@ Figure 9: Plastic material with kd set
 ### Glass Properties
 Lastly, we'll explore the properties of glass material. Glass has two spectral properties: transmissivity and specular reflectivity.
 
-As before, we add in glass material to our material list and assign it to the sphere.  We then set the transmissivity coefficient using a spectrum array. 
+As before, we add in glass material to our material list and assign it to the sphere. The glass sphere with its default reflection and transmission coefficients is shown in Figure #. These default coefficient values are both 1. This is possible because as the image is being rendered, the coefficients are normalized so that their summation conserves energy, i.e. all the incident energy is accounted for. 
 
+#### Transmissivity
+To understand how changing the transmission coefficient effects the image, we will set the reflection coefficient to 0 in this section.
+
+We change the transmissivity using a spectrum array that is 0 for wavelengths 400 to 500. After 500, the coefficient for the remaining wavelengths increases linearly from 0 to 1. Then we set the reflection coefficient to 0. The resulting scene is in Figure #. We see a reddish color which aligns with the `kt_val` array. 
+```
+wave = 400:10:700;
+kt_val = zeros(1,length(wave));
+kt_val(wave>500)=linspace(0,1,20);
+spd = piMaterialCreateSPD(wave, kt_val);
+thisR.set('material', glassName, 'kt value', spd);
+
+kr_val = zeros(1,length(wave));
+spd = piMaterialCreateSPD(wave, kr_val);
+thisR.set('material', glassName, 'kr value', spd);  
 
 ```
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glass_1ALT.png" width="50%" height="50%"> <br/>
+Figure 9: Glass - kt set
+</p> 
+
+#### Reflection
+Now we will add in a reflection coefficient such that `kt` and `kr` sum to 1. Figure # shows the scene. 
+
+```
+kr_val = 1-kt_val;
+spd = piMaterialCreateSPD(wave, kr_val);
+thisR.set('material', glassName, 'kr value', spd);
+```
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glass_2ALT.png" width="50%" height="50%"> <br/>
+Figure 9: Glass - kt and kr
+</p> 
+
+Now we can compare the radiances of the two spheres to see how the reflection affected it quantitatively. Figure # shows the comparison.
+
+<p align="center">
+(a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glassRAD_1.png" width="40%" height="40%"> 
+(b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glassRAD_2.png" width="40%" height="40%"> <br/>
+Figure 9: Glass - kt and kr
+</p> 
+
 
