@@ -1,15 +1,14 @@
-IN PROGRESS  
-Materials in ISET3D have several spectrum-related properties depending on their type. For example materials of type 'uber' have 4 spectrum properties and those of type 'plastic' have 2. More information about the properties each material type has can be found in the `piMaterialCreate.m` function. 
-
-Regardless of the specific spectral property, there are three main ways to control a material's reflectance:
+There are many materials in ISET3D with various properties. Sometimes it can be difficult to visualize how changing a property will change your scene. The purpose of this page is to expose you to 4 important materials (matte, uber, plastic, and glass) and explore their properties. By the end of this tutorial you will understand how to change the spectral properties of a material with three different methods:
 1. Assigning RGB values
 2. Extracting data from a reflectance file
 3. Creating an array of reflectance information
 
-Before going through the tutorial, we will discuss the different types of reflections and the useful functions when dealing with materials.
+More information about the properties each material type has can be found in the `piMaterialCreate.m` function. 
+
+Before going beginning the tutorial, we will discuss the different types of reflections and useful functions when dealing with materials.
 
 ## Reflections
-Many of the materials used in iset3D have properties determining their reflectivity. These properties could include one or more of the 4 basic categories of reflection: diffuse, glossy specular, perfect specular, and retro-reflective. Diffuse reflection on a surface represents the light that is reflected uniformly in all directions. Changing this parameter typically changes the color of the surface. Glossy specular surfaces reflect light at an angle in many directions. Perfect specular reflection is when the light is reflected at an angle in a small number of directions. Retro-reflective surfaces scatter the light back along the incident direction in many directions. A visualization of these different surface reflections can be scene in Figure 1, taken from the [PBRT Textbook, Chapter 8](http://www.pbr-book.org/3ed-2018/Reflection_Models.html). A full description of the reflection models used in PBRT can be found there as well.
+Many of the materials used in ISET3D have properties determining their reflectivity. These properties could include one or more of the 4 basic categories of reflection: diffuse, glossy specular, perfect specular, and retro-reflective. Diffuse reflection on a surface represents the light that is reflected uniformly in all directions. Changing this parameter is essentially changing the color of the surface. Glossy specular surfaces scatter light at an angle that disperses in many directions. Perfect specular reflection is when the light is reflected at an angle in a small number of directions. Retro-reflective surfaces reflect the light back along the incident angle and scatter it in many directions. A visualization of these different surface reflections can be seen in Figure 1, taken from the [PBRT Textbook, Chapter 8](http://www.pbr-book.org/3ed-2018/Reflection_Models.html). A full description of the reflection models used in PBRT can be found there as well.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/reflection_models.PNG" width="60%" height="60%"> <br/> 
@@ -25,31 +24,31 @@ In this tutorial, there are several useful functions to understand.
 
 ## Tutorial: `t_materials_properties.m`
 ### The Scene
-In this tutorial the scene used in this tutorial is shown in Figure 1. It is a matte sphere with 2 lights, a distant light and an environmental light. A distant light source is placed at infinity and the light from it arrives to the scene from a single direction. An environmental light is an infinite light with an image map casting illumination from many, if not all, directions. In this tutorial, the image map shown in Figure 2 is used. 
+The scene used in this tutorial is shown in Figure 2. It is a matte sphere with 2 lights illuminating it, a distant light and an environment light. A distant light source is placed at infinity and the light from it arrives to the scene from a single direction. An environment light is an infinite light with an image map casting illumination from many, if not all, directions. In this tutorial, the image map shown in Figure 3 is used. 
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/ref_Sphere.png" width="50%" height="50%"> <br/> 
-Figure 1: Reference Scene
+Figure 2: Reference Scene
 </p>  
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/imageMapEx.png" width="50%" height="50%"> <br/> 
-Figure 2: Image Map
+Figure 3: Image Map
 </p>  
 
-Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. More information about this can be found in the [PBRT textbook, Chapter 12](http://www.pbr-book.org/3ed-2018/Light_Sources/Infinite_Area_Lights.html). To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 3 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. 
+Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. More information about this can be found in the [PBRT textbook, Chapter 12](http://www.pbr-book.org/3ed-2018/Light_Sources/Infinite_Area_Lights.html). To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 4 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. 
 
 <p align="center">
 (a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirrorALT.png" width="40%" height="40%"> 
 (b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirror_flippedALT.png" width="40%" height="40%"> <br/> 
-Figure 3: (a) mirror sphere in envrinoment light and (b) flipped camera view
+Figure 4: (a) mirror sphere in envrinoment light and (b) flipped camera view
 </p>  
 
 
 ### Matte Properties
-The matte material is a purely diffuse surface meaning that all the light incident upon it is scattered at many angles. An example of matte materials It has only 2 properties: the diffuse reflectivity and the sigma parameter. The diffuse reflectivity (kd) of a surface is the light that is reflected uniformly in all directions. It is essentially the property that changes the color of the surface. Sigma is a scalar roughness parameter.
+The matte material is a purely diffuse surface meaning that all the light incident upon it is scattered at many angles. It has only 2 properties: the diffuse reflectivity and the sigma parameter. The diffuse reflectivity (kd) of a surface is the light that is reflected uniformly in all directions, as explained previously. Sigma is a scalar roughness parameter that represents. This parameter based off two concepts, Lambertian reflection and the Oren-Nayar Model. Lambertian reflection is the case when all the light incident on a surface is uniformly distributed in all directions. The Oren-Nayar model treats V-shaped micro-facets on a surface as each being a Lambertian reflector. The sigma value is the standard deviation of the microfacets' orientation angle. Now understanding sigma, we can see that sigma=0 means all the microfacets on a surface have the same orientation angle. As sigma is increased, the variation of the orientation angles increases. More information about this can be found in the PBRT Textbook, Chapter 8 at these two links: [Lambertian Reflection](http://www.pbr-book.org/3ed-2018/Reflection_Models/Lambertian_Reflection.html) and [Oren-Nayar Model](http://www.pbr-book.org/3ed-2018/Reflection_Models/Microfacet_Models.html)
 
-In this tutorial, the kd value is changed to reflect green light by setting the RGB values to [0 0.4 0]. The sigma value is first set to 0, which represents pure Lambertian reflection and is the ideal property of a matte surface. The results of this are shown in Figure 4a. 
+In this tutorial, the kd value is changed to reflect green light by setting the RGB values to [0 0.4 0]. The sigma value is first set to 0, which is the ideal property of a matte surface. The results of this are shown in Figure 4a. 
 ```
 thisR.set('material', 'white', 'kd value', [0 0.4 0]);
 thisR.set('material', 'white', 'sigma value', 0);
