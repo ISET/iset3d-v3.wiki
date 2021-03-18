@@ -301,4 +301,5 @@ Now we can compare the radiances of the two spheres to see how the reflection af
 Figure 23: Glass Radiance - kt and kr
 </p> 
 
+## Video of Tutorial
 
