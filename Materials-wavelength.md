@@ -4,7 +4,8 @@ There are many materials in ISET3D with various properties. Sometimes it can be 
 
 This page uses images created in the tutorial `t_materials_properties.m`. More information about the properties each material type has can be found in the `piMaterialCreate.m` function. 
 
-Before beginning the tutorial, we will discuss some helpful background information such as the different types of reflections, how PBRT calculates spectral power densities, and useful functions.
+Below is a video that walks the viewer through the  [`t_materials_properties.m`]("https://github.com/isetcam/iset3d/tutorials/materials/t_materials_properties.m") tutorial.
+
 
 ## Background Information
 ### Reflections
