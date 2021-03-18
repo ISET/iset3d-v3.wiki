@@ -1,14 +1,13 @@
-There are many materials in ISET3D with various properties. Sometimes it can be difficult to visualize how changing a property will change your scene. The purpose of this page is to expose you to 4 important materials (matte, uber, plastic, and glass) and explore their properties. By the end of this tutorial you will understand how to change the spectral properties of a material with three different methods:
+There are many materials in ISET3D with various properties. Sometimes it can be difficult to visualize how changing a property will change your scene. The purpose of this page is to expose you to 4 important materials (matte, uber, plastic, and glass) and explore their properties. Additionally, the two ways to change spectral properties of a material are shown: 
 1. Assigning RGB values
-2. Extracting data from a reflectance file
-3. Creating an array of reflectance information
+2. Assigning Spectral Reflectance Values
 
-More information about the properties each material type has can be found in the `piMaterialCreate.m` function. 
+This page uses images created in the tutorial `t_materials_properties.m`. More information about the properties each material type has can be found in the `piMaterialCreate.m` function. 
 
-Before going beginning the tutorial, we will discuss the different types of reflections and useful functions when dealing with materials.
+Before beginning the tutorial, we will discuss the different types of reflections and useful functions when dealing with materials.
 
 ## Reflections
-Many of the materials used in ISET3D have properties determining their reflectivity. These properties could include one or more of the 4 basic categories of reflection: diffuse, glossy specular, perfect specular, and retro-reflective. Diffuse reflection on a surface represents the light that is reflected uniformly in all directions. Changing this parameter is essentially changing the color of the surface. Glossy specular surfaces scatter light at an angle that disperses in many directions. Perfect specular reflection is when the light is reflected at an angle in a small number of directions. Retro-reflective surfaces reflect the light back along the incident angle and scatter it in many directions. A visualization of these different surface reflections can be seen in Figure 1, taken from the [PBRT Textbook, Chapter 8](http://www.pbr-book.org/3ed-2018/Reflection_Models.html). A full description of the reflection models used in PBRT can be found there as well.
+Many of the materials used in ISET3D have properties determining their reflectivity. These properties could include one or more of the 4 basic categories of reflection: diffuse, glossy specular, perfect specular, and retro-reflective. Diffuse reflection on a surface represents the light that is reflected uniformly in all directions. Glossy specular surfaces scatter light at an angle that disperses in many directions. Perfect specular reflection is when the light is reflected at an angle in a small number of directions. Retro-reflective surfaces reflect the light back along the incident angle and scatter it in many directions. A visualization of these different surface reflections can be seen in Figure 1, taken from the [PBRT Textbook, Chapter 8](http://www.pbr-book.org/3ed-2018/Reflection_Models.html). A full description of the reflection models used in PBRT can be found there as well.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/reflection_models.PNG" width="60%" height="60%"> <br/> 
@@ -22,7 +21,7 @@ In this tutorial, there are several useful functions to understand.
 * `thisR.set('material', materialName, 'propFlag value', #)` sets a property value.
 * `thisR.get('material print')` prints the material list.
 
-## Tutorial: `t_materials_properties.m`
+## Tutorial: [`t_materials_properties.m`]("https://github.com/isetcam/iset3d/tutorials/materials/t_materials_properties.m") 
 ### The Scene
 The scene used in this tutorial is shown in Figure 2. It is a matte sphere with 2 lights illuminating it, a distant light and an environment light. A distant light source is placed at infinity and the light from it arrives to the scene from a single direction. An environment light is an infinite light with an image map casting illumination from many, if not all, directions. In this tutorial, the image map shown in Figure 3 is used. 
 
@@ -36,7 +35,7 @@ Figure 2: Reference Scene
 Figure 3: Image Map
 </p>  
 
-Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. More information about this can be found in the [PBRT textbook, Chapter 12](http://www.pbr-book.org/3ed-2018/Light_Sources/Infinite_Area_Lights.html). To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 4 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. 
+Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. More information about this can be found in the [PBRT textbook, Chapter 12](http://www.pbr-book.org/3ed-2018/Light_Sources/Infinite_Area_Lights.html). To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 4 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. The code to recreate these images is in [`t_materials_properties.m`]("https://github.com/isetcam/iset3d/tutorials/materials/t_materials_properties.m"). Try moving the camera perspective more to better understand the environment light.
 
 <p align="center">
 (a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirrorALT.png" width="40%" height="40%"> 
