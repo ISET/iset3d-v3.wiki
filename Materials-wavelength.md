@@ -276,7 +276,7 @@ thisR.set('material', glassName, 'kr value', spd);
 
 ```
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glass_1.png" width="50%" height="50%"> <br/>
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glass_2.png" width="50%" height="50%"> <br/>
 Figure 21: Glass - kt set
 </p> 
 
@@ -289,7 +289,7 @@ spd = piMaterialCreateSPD(wave, kr_val);
 thisR.set('material', glassName, 'kr value', spd);
 ```
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glass_2.png" width="50%" height="50%"> <br/>
+<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glass_3.png" width="50%" height="50%"> <br/>
 Figure 22: Glass - kt and kr
 </p> 
 
