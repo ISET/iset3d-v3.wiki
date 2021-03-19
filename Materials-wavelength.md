@@ -6,6 +6,8 @@ This page uses images created in the tutorial `t_materials_properties.m`. More i
 
 Below is a video that walks the viewer through the  [`t_materials_properties.m`]("https://github.com/isetcam/iset3d/tutorials/materials/t_materials_properties.m") tutorial.
 
+* Video Coming Soon *
+
 
 ## Background Information
 ### Reflections
@@ -103,7 +105,7 @@ b. <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/m
 Figure 7: Green Matte sphere using (a) RGB values and (b) Spectral Reflectance Values
 </p> 
 
-These two images look almost identical. We can check this quantitatively by plotting the radiance values using the Regions of Interest technique explained previously. The plots are shown in Figure 8. The plots have a nearly identical shape, with there being a slight discrepancy in the magnitude. This small difference is likely due to the way spectral power density is calculated from the RGB values. 
+These two images look almost identical. We can check this quantitatively by plotting the radiance values using the Regions of Interest technique explained previously. The plots are shown in Figure 8. The plots have a nearly identical shape, with there being a slight discrepancy in the magnitude. This small difference is likely due to the way spectral power density is calculated from the RGB values. Also notice that the constant value of 0.4 is used for the reflectance of the surface in the middle wavelengths. However, the radiance of the sphere is not constant at those wavelengths. This is because the radiance is the product of the reflectance of the surface and the incident light. Therefore, the non-uniform radiance is due to the non-uniform lighting in the scene. 
 
 <p align="center">
 a. <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/matteRad_RGBVal.png" width="45%" height="45%"> 
@@ -250,20 +252,29 @@ The scene with the glossy specularity is displayed in Figure 19. We can see some
 Figure 19: Plastic material with kd set
 </p> 
 
+We can compare the plastic sphere with and without the specularilty using the radiance plots shown in Figure 20. We can see an increase in the radiance coming from the shorter wavelengths, which matches the changes in the sphere's appearance.
+
+<p align="center">
+(a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/plasticRad_1.png" width="40%" height="40%"> 
+(b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/plasticRad_2.png" width="40%" height="40%"> <br/>
+Figure 20: Plastic Radiance - kd and ks
+</p> 
+
+
 ### Glass Properties
 Lastly, we'll explore the properties of glass material. Glass has two spectral properties: transmissivity and specular reflectivity.
 
-As before, we add in glass material to our material list and assign it to the sphere. The glass sphere with its default reflection and transmission coefficients is shown in Figure 20. These default coefficient values are both 1. This is possible because as the image is being rendered, the coefficients are normalized so that their summation conserves energy, i.e. all the incident energy is accounted for. 
+As before, we add in glass material to our material list and assign it to the sphere. The glass sphere with its default reflection and transmission coefficients is shown in Figure 21. These default coefficient values are both 1. This is possible because as the image is being rendered, the coefficients are normalized so that their summation conserves energy, i.e. all the incident energy is accounted for. 
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glass_1.png" width="50%" height="50%"> <br/>
-Figure 20: Glass sphere with default properties
+Figure 21: Glass sphere with default properties
 </p> 
 
 #### Transmissivity
 To understand how changing the transmission coefficient effects the image, we will set the reflection coefficient to 0 in this section.
 
-We change the transmissivity using a spectrum array that is 0 for wavelengths 400 to 500. After 500, the coefficient for the remaining wavelengths increases linearly from 0 to 1. Then we set the reflection coefficient to 0. The resulting scene is in Figure 21. We see a reddish color which aligns with the `kt_val` array. 
+We change the transmissivity using a spectrum array that is 0 for wavelengths 400 to 500. After 500, the coefficient for the remaining wavelengths increases linearly from 0 to 1. Then we set the reflection coefficient to 0. The resulting scene is in Figure 22. We see a reddish color which aligns with the `kt_val` array. 
 ```
 wave = 400:10:700;
 kt_val = zeros(1,length(wave));
@@ -278,11 +289,11 @@ thisR.set('material', glassName, 'kr value', spd);
 ```
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glass_2.png" width="50%" height="50%"> <br/>
-Figure 21: Glass - kt set
+Figure 22: Glass - kt set
 </p> 
 
 #### Reflection
-Now we will add in a reflection coefficient such that `kt` and `kr` sum to 1. Figure 22 shows the scene. 
+Now we will add in a reflection coefficient such that `kt` and `kr` sum to 1. Figure 23 shows the scene. 
 
 ```
 kr_val = 1-kt_val;
@@ -291,16 +302,13 @@ thisR.set('material', glassName, 'kr value', spd);
 ```
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glass_3.png" width="50%" height="50%"> <br/>
-Figure 22: Glass - kt and kr
+Figure 23: Glass - kt and kr
 </p> 
 
-Now we can compare the radiances of the two spheres to see how the reflection affected it quantitatively. Figure 23 shows the comparison.
+Now we can compare the radiances of the two spheres to see how the reflection affected it quantitatively. Figure 24 shows the comparison.
 
 <p align="center">
 (a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glassRAD_1.png" width="40%" height="40%"> 
 (b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glassRAD_2.png" width="40%" height="40%"> <br/>
-Figure 23: Glass Radiance - kt and kr
+Figure 24: Glass Radiance - kt and kr
 </p> 
-
-## Video of Tutorial
-
