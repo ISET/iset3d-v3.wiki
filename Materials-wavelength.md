@@ -278,7 +278,7 @@ We change the transmissivity using a spectrum array that is 0 for wavelengths 40
 ```
 wave = 400:10:700;
 kt_val = zeros(1,length(wave));
-kt_val(wave>500)=linspace(0,1,20);
+kt_val(wave>500)=linspace(0,0.4,20);
 spd = piMaterialCreateSPD(wave, kt_val);
 thisR.set('material', glassName, 'kt value', spd);
 
