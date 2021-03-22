@@ -3,7 +3,7 @@ See
 * **tls_materials.mlx**
 * **t_piIntro_material**
 * **t_materials.m**
-* **t_materials_properties ** [Materials wavelength](Materials-wavelength)
+* **t_materials_properties ** [Materials advanced](Spectral-representation)
 
 [Advanced materials](materials-advanced)
 
