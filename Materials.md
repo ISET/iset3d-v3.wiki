@@ -23,6 +23,28 @@ ans =
              outputfile: '/Users/wandell/Documents/MATLAB/iset3d/local/sphere/sphere_materials.pbrt'
 
 ```
+You can print the list of materials stored in a recipe using
+
+```
+>> thisR = piRecipeDefault('scene name', 'SimpleScene');
+Read 6 materials.
+Read 1 textures.
+***Scene parsed.
+>> thisR.get('materials print');
+
+Scene materials: SimpleScene
+-------------------------------
+  Name  	 [Type]
+-------------------------------
+1: uber_blue: 	 [ uber ]
+2: uber: 	 [ uber ]
+3: BODY: 	 [ uber ]
+4: GLASS: 	 [ glass ]
+5: mirror: 	 [ uber ]
+6: Material: 	 [ uber ]
+-------------------------------
+
+```
 An individual material is defined by a structure that defines the parameters of that instance of the material.  This is an instance of a glass material.
 
 ```
@@ -44,9 +66,9 @@ ans =
     remaproughness: [1×1 struct]
 
 ```
+
 Each asset is associated with a particular material in the recipe list.  
 ```
->> thisR.get('asset','Sphere_O','material')
 
 ans = 
 
