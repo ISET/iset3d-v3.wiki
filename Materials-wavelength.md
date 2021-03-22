@@ -37,14 +37,12 @@ In this tutorial, there are several useful functions to understand.
 We will also use a sequence of functions to plot the radiance of a region of interest (ROI) in the scene, which will be explained here. After rendering a scene, we can choose a rectangle on the scene that we are interested in learning more about: 
 ```
 % Draw a rectangle in the scene window and save the rectangles position in rect
-[~, rect] = ieROISelect(scene);
-% Converts the position into an integer
-roi = uint64(rect.position);
+[loc, rect] = ieROISelect(scene);
 ```
 We can then get certain information from that region, such as the mean energy or luminance. Here we will get the mean energy:
 ```
-% Gets the mean energy in ROI
-roiMean = sceneGet(scene, 'roimeanenergy', roi);
+% Gets the mean energy of the radiance within the ROI
+radMean = sceneGet(scene, 'roimeanenergy', loc);
 ```
 
 In this tutorial, we use 2 regions of interest (one in the center of the sphere and one at the edge of the sphere) to quantitatively compare scenes. This can help us better understand how the properties change the image. The ROIs saved in the code are mapped on to the sphere shown in Figure 2. Throughout the tutorial, the "center" region is referring to the rectangle in the middle of the sphere. The "fringe" region is referring to the rectangle at the outer edge of the sphere. If you choose, you may also draw your own rectangles. 
@@ -151,9 +149,9 @@ Once we have the material assigned to the sphere, we adjust the diffuse property
 
 ```
 wave = 400:10:700;
-reflectance = 0.1*ones(1,length(wave));
-reflectance(wave>500)=0;
-spd = piMaterialCreateSPD(wave, reflectance);
+kd_val = 0.1*ones(1,length(wave));
+kd_val(wave>500)=0;
+spd = piMaterialCreateSPD(wave, kd_val);
 thisR.set('material', uberName, 'kd value', spd);
 ```
 <p align="center">
@@ -190,9 +188,9 @@ Figure 14: Radiance of uber sphere with kd & kr set
 #### Glossy Reflectivity
 Next, we'll assign the glossy reflectivity to reflect red using the reflectance array method. The resulting scene is shown in Figure 15.  
 ```
-ref_g = zeros(1, length(wave));
-ref_g(wave>500 & wave<600) = 1;
-spd = piMaterialCreateSPD(wave, ref_g);
+ks_val = zeros(1, length(wave));
+ks_val(wave>500 & wave<600) = 1;
+spd = piMaterialCreateSPD(wave, ks_val);
 thisR.set('material', uberName, 'ks value', spd);
 ```
 <p align="center">
@@ -228,7 +226,7 @@ thisR.set('material', plasticName, 'kd value', spdRef);
 Figure 17: Plastic material with kd set
 </p>
 
-We can compare the tongue radiance with the sphere's radiance, expecting that they will be similar. We can predict this since we set the tongue data to the diffuse reflection, which should reflect the tongue color uniformly in all directions. Figure 18 compare the tongue data and the sphere's radiance.
+We can compare the tongue reflectance with the sphere's radiance, expecting that they will be similar. However, they will not be exactly the same since radiance is the surface reflection multiplied by the lighting. Figure 18 compares the tongue data and the sphere's radiance.
 
 <p align="center">
 (a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/tongueRef.png" width="40%" height="40%">
