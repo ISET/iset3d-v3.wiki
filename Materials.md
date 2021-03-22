@@ -48,13 +48,13 @@ Scene materials: SimpleScene
 An individual material is defined by a structure that defines the parameters of that instance of the material.  This is an instance of a glass material.
 
 ```
->> thisR.materials.list{3}
+>> thisR.get('materials','GLASS')
 
 ans = 
 
   struct with fields:
 
-              name: 'glass'
+              name: 'GLASS'
       fluorescence: [1×1 struct]
      concentration: [1×1 struct]
               type: 'glass'
@@ -65,20 +65,32 @@ ans =
         vroughness: [1×1 struct]
     remaproughness: [1×1 struct]
 
+>> 
+
 ```
 
 Each asset is associated with a particular material in the recipe list.  
 ```
+>> thisR.get('asset','Sphere_O','material')
 
 ans = 
 
   struct with fields:
 
-             name: 'mirror2'
-     fluorescence: [1×1 struct]
-    concentration: [1×1 struct]
-             type: 'mirror'
-               kr: [1×1 struct]
+              name: 'BODY'
+      fluorescence: [1×1 struct]
+     concentration: [1×1 struct]
+              type: 'uber'
+                kd: [1×1 struct]
+                ks: [1×1 struct]
+                kr: [1×1 struct]
+                kt: [1×1 struct]
+         roughness: [1×1 struct]
+        uroughness: [1×1 struct]
+        vroughness: [1×1 struct]
+               eta: [1×1 struct]
+           opacity: [1×1 struct]
+    remaproughness: [1×1 struct]
 ```
 
 ## Example (**t_piIntro_material.m**)
