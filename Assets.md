@@ -1,6 +1,10 @@
 * **tls_assets.mlx**
 * **t_assets.m**
 
+The livescript and script above contain many examples of reading and modifying the assets in a scene.  Please refer to those scripts for specific information.  Please note that t_
+
+## Overview
+
 Assets refer to the meshes that represent objects in the scene.  A mesh might represent a car, or a part of car.  It might be a simple sphere, a table, a person, and so forth.  
 
 We represent the assets within the rendering recipe in the slot **thisR.assets**.  The assets are stored as a class tree.  Each tree has a root and all of the assets are stored under the root of the tree.
