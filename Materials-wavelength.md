@@ -303,10 +303,19 @@ thisR.set('material', glassName, 'kr value', spd);
 Figure 23: Glass - kt and kr
 </p> 
 
-Now we can compare the radiances of the two spheres to see how the reflection affected it quantitatively. Figure 24 shows the comparison.
+Now we can compare the radiances of the two spheres to see how the reflection affected it quantitatively. Figure 24 shows the comparison. The radiance coming from the short and middle wavelengths has greatly increased from adding in the reflection.
 
 <p align="center">
 (a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glassRAD_1.png" width="40%" height="40%"> 
 (b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glassRAD_2.png" width="40%" height="40%"> <br/>
-Figure 24: Glass Radiance - kt and kr
+Figure 24: Glass Radiance - a) only kt set b) kt and kr set
 </p> 
+
+We can also compare the radiance of the reflections on the sphere with the radiance of part of the environment it is reflecting. Following the same Regions of Interest technique, we can choose 4 regions: 1) a top section of the sphere, 2) the sky, 3) a bottom section of the sphere, and 3) the ground. We can compare the radiance of the sky with that of the top portion of the sphere and similarly for the ground and the bottom portion of the sphere. By also including the radiance of the sphere without the reflection in our plots, we can see how the reflection affects the radiance and does it match up with what it is supposed to be reflecting.
+
+<p align="center">
+(a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glassRAD_sky.png" width="40%" height="40%"> 
+(b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/glassRAD_gnd.png" width="40%" height="40%"> <br/>
+Figure 24: Glass Radiance a) of sky reflections and b) of ground reflections
+</p> 
+
