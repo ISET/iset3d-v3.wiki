@@ -2,9 +2,9 @@ There are many materials in ISET3D with various properties. Sometimes it can be 
 1. Assigning RGB values
 2. Assigning Spectral Reflectance Values
 
-This page uses images created in the tutorial `t_materials_properties.m`. More information about the properties each material type has can be found in the `piMaterialCreate.m` function. 
+This page uses images created in the tutorial [`t_materials_properties.m`](https://github.com/ISET/iset3d/blob/dev/tutorials/materials/t_materials_properties.m). More information about the properties each material type has can be found in the [`piMaterialCreate.m`](https://github.com/ISET/iset3d/blob/dev/utilities/material/piMaterialCreate.m) function. 
 
-Below is a video that walks the viewer through the  [`t_materials_properties.m`]("https://github.com/isetcam/iset3d/tutorials/materials/t_materials_properties.m") tutorial.
+Below is a video that walks the viewer through the  [`t_materials_properties.m`](https://github.com/ISET/iset3d/blob/dev/tutorials/materials/t_materials_properties.m) tutorial.
 
 * Video Coming Soon *
 
@@ -24,7 +24,7 @@ As previously mentioned, there are 2 ways to assign a value to a spectrum proper
 
 ### Useful Functions
 In this tutorial, there are several useful functions to understand. 
-* `piMaterialCreate(materialName, 'type', materialType)` creates a new material. The name can be anything you would like and the type must be chosen from the options in the function. When new materials are made, their properties appear empty. However, when pbrt renders them, the default values are used.
+* [`piMaterialCreate(materialName, 'type', materialType`](https://github.com/ISET/iset3d/blob/dev/utilities/material/piMaterialCreate.m) creates a new material. The name can be anything you would like and the type must be chosen from the options in the function. When new materials are made, their properties appear empty. However, when pbrt renders them, the default values are used.
 * `thisR.get('material', materialName, 'propFlag value')` gets a property value of a material, where propFlag is the property's flag.
 * `thisR.set('material', materialName, 'propFlag value', #)` sets a property value.
 * `thisR.get('material print')` prints the material list.
@@ -53,7 +53,7 @@ Figure 2: Regions of Interest on sphere
 </p>  
 
 
-## Tutorial: [`t_materials_properties.m`]("https://github.com/isetcam/iset3d/tutorials/materials/t_materials_properties.m") 
+## Tutorial: [`t_materials_properties.m`](https://github.com/ISET/iset3d/blob/dev/tutorials/materials/t_materials_properties.m) 
 ### The Scene
 The reference scene used in this tutorial is shown in Figure 3. It is a matte sphere with 2 lights illuminating it, a distant light and an environment light. A distant light source is placed at infinity and the light from it arrives to the scene from a single direction. An environment light is an infinite light with an image map casting illumination from many, if not all, directions. In this tutorial, the image map shown in Figure 4 is used. 
 
@@ -67,12 +67,12 @@ Figure 3: Reference Scene
 Figure 4: Image Map
 </p>  
 
-Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. More information about this can be found in the [PBRT textbook, Chapter 12](http://www.pbr-book.org/3ed-2018/Light_Sources/Infinite_Area_Lights.html). To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 5 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. The code to recreate these images is in [`t_materials_properties.m`]("https://github.com/isetcam/iset3d/tutorials/materials/t_materials_properties.m"). Try moving the camera perspective more to better understand the environment light.
+Imagine the image is pasted to the inside of a sphere. Then, each pixel's spherical coordinate is found and used to trace the light rays in the scene. More information about this can be found in the [PBRT textbook, Chapter 12](http://www.pbr-book.org/3ed-2018/Light_Sources/Infinite_Area_Lights.html). To better visualize this, a mirror sphere is placed in the scene. The mirror sphere should reflect the part of the environment behind the camera. We can flip the camera 180 degrees to see if this is accurate. Figure 5 shows (a) the mirror sphere in the scene and (b) the flipped camera view. We can spot similarities in the reflected treeline on the mirror and treeline shown after flipping the view. The code to recreate these images is in [`t_materials_properties.m`](https://github.com/ISET/iset3d/blob/dev/tutorials/materials/t_materials_properties.m). Try moving the camera perspective more to better understand the environment light.
 
 <p align="center">
 (a)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirrorALT.png" width="40%" height="40%"> 
 (b)<img src="https://github.com/isetcam/iset3d/wiki/images/material/properties/mirror_flippedALT.png" width="40%" height="40%"> <br/> 
-Figure 5: (a) mirror sphere in envrinoment light and (b) flipped camera view
+Figure 5: (a) mirror sphere in environment light and (b) flipped camera view
 </p>  
 
 
@@ -90,7 +90,7 @@ First, we change the kd value to reflect green light by setting the RGB values t
 thisR.set('material', 'white', 'kd value', [0 0.4 0]);
 thisR.set('material', 'white', 'sigma value', 0);
 ```
-Next, we change the kd value using spectral reflectance values. To do this, an empty array is created, then filled with the desired values. Lastly, the array must be transformed into a format PBRT understands using [`piMaterialCreateSPD.m`](https://github.com/isetcam/iset3d/utilities/material/piMaterialCreateSPD.m). The results of this are shown in Figure 7b.
+Next, we change the kd value using spectral reflectance values. To do this, an empty array is created, then filled with the desired values. Lastly, the array must be transformed into a format PBRT understands using [`piMaterialCreateSPD.m`](https://github.com/ISET/iset3d/blob/dev/utilities/material/piMaterialCreateSPD.m). The results of this are shown in Figure 7b.
 ```
 kd_val = zeros(1,length(wave));
 kd_val(wave>480 & wave<600)=0.4;
@@ -212,7 +212,7 @@ The plastic material has two spectral properties: diffuse and glossy specular.
 After making the plastic material and setting it to the sphere like we did for the uber material, we can set the reflection properties.
 
 #### Diffuse Reflection
-We'll start with the diffuse reflection and set it using the spectral reflectance values method. We get these values from the tongue reflectivity dataset in [isetcam](https://github.com/isetcam/data/surfaces/reflectances/tongue.mat). We start by using [`ieReadSpectra.m`](https://github.com/isetcam/utility/file/ieReadSpectra.m) to interpolate the dataset to fit our wavelength array. The dataset contains the radiance information for 12 subjects, so we can arbitrarily decide which subset to use. Then the steps are much like before to transform it to the SPD format. The resulting scene is shown in Figure 17. 
+We'll start with the diffuse reflection and set it using the spectral reflectance values method. We get these values from the tongue reflectivity dataset in [isetcam](https://github.com/ISET/isetcam/blob/master/data/surfaces/reflectances/tongue.mat). We start by using [`ieReadSpectra.m`](https://github.com/ISET/isetcam/blob/master/utility/file/ieReadSpectra.m) to interpolate the dataset to fit our wavelength array. The dataset contains the radiance information for 12 subjects, so we can arbitrarily decide which subset to use. Then the steps are much like before to transform it to the SPD format. The resulting scene is shown in Figure 17. 
 ```
 tongueRefs = ieReadSpectra('tongue', wave);
 thisRef = tongueRefs(:, 7);
