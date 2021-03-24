@@ -6,7 +6,12 @@ This page uses images created in the tutorial [`t_materials_properties.m`](https
 
 Below is a video that walks the viewer through the  [`t_materials_properties.m`](https://github.com/ISET/iset3d/blob/dev/tutorials/materials/t_materials_properties.m) tutorial.
 
-<video src="https://github.com/isetcam/iset3d/wiki/MaterialPropertiesTutorial.mp4" controls preload> </video>
+<figure class="video_container">
+  <video controls="true" allowfullscreen="true" poster="https://github.com/isetcam/iset3d/wiki/MaterialPropertiesTutorialPoster.PNG">
+    <source src="https://github.com/isetcam/iset3d/wiki/MaterialPropertiesTutorial.mp4" type="video/mp4">
+  </video>
+</figure>
+
 
 
 ## Background Information
