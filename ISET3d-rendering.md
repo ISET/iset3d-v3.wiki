@@ -3,9 +3,9 @@
 
 ***
 
-The **piWrite** and **piRender** commands are often executed together.  The piWrite(thisR) command parses the information in the recipe and writes out all of the files needed to render.  By default these files are written in the user's ISET3d local directory.  The piRender(thisR) command invokes the Docker container that runs PBRT on the files in the user's ISET3d local directory.  The piRender command returns an ISETCam (ISETBio) struct or different types of metadata.
+The **piWrite** and **piRender** functions are often executed in series.  The piWrite(thisR) command uses the information in the recipe to write the files PBRT will render. By default these files are written in the user's ISET3d/local directory. The location of these files is stored in the recipe itself. 
 
-Any PBRT file and its auxiliary information, arranged in the proper directory structure, can be rendered by a **piRender** command. But not all PBRT files are equal (yet).  At this time, we cannot parse arbitrary PBRT text files to label the assets and materials in the recipe. So editing those files in ISET3d is limited.  Even so we copy the scene and its related files and use *piRender* to create scene radiance or irradiance images.  We are working on expanding the set of PBRT files we can parse.
+The piRender(thisR) command invokes the Docker container that runs PBRT on these output files. The piRender command returns an ISETCam (ISETBio) struct or different types of metadata.  If the recipe includes a lens, the return will typically include an optical image of the irradiance at the film.  If the recipe uses a pinhole, the return will typically be a scene that defines the scene radiance.
 
 This is a quick overview of how piRender command returns different types of radiance, irradiance, or metadata.  More information is provided in the [Rendering](Rendering) section of the wiki.
 
@@ -88,3 +88,5 @@ Many lens parameters can be set using the thisR.set() commands, and these will b
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/chessSetFisheye.png" width="550" height="350">
 </p>
 
+### Limitations
+Any PBRT file and its auxiliary information (e.g., specified by the Include command) can be rendered by a **piRender** command. But as we describe in the introduction, not all PBRT files are equal (yet).  At this time, we cannot parse arbitrary PBRT text files to label the assets and materials in the recipe, and our ability to edit those files in ISET3d is limited or non-existent. In those cases, we try copy the scene and its related files and use *piRender* to create scene radiance or irradiance images.  We are working on expanding the set of PBRT files we can parse.
