@@ -1,14 +1,13 @@
 The ISET3d workflow:
 
-* Read a PBRT scene text file into Matlab, 
-* Inspect and edit the scene properties, and
-* Write out and render the edit PBRT scene, returning
-  *  scene spectral radiance or irradiance,
-  *  a depth map, 
-  *  labels of the materials and objects, or
-  *  an illumination map. 
+* Read a PBRT scene text file into an ISET3d recipe (piRead)
+* Inspect and edit the scene and asset properties (thisR.set/get)
+* Write out and render the recipe into a set of PBRT scene files (piWrite)
+* Render the files, returning ISETCam scene and oi structs of radiance, depth, labels, illumination (piRender)
 
-The PBRT scene text files are readable and well-described in the PBRT Book. **ISET3d** enables the user to programmatically control the parameters of the PBRT files within Matlab.
+The PBRT scene text file syntax and properties are readable and well-described in the PBRT Book. 
+
+The purpose of **ISET3d** is to enable the user to programmatically control the parameters and rendering of the PBRT files within Matlab.
 
 ## Reading
 
