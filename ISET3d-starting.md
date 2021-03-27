@@ -5,7 +5,7 @@
 To get started quickly, we walk through **t_piIntro_start** in the sub-directory 'Introduction' of the tutorials folder. 
 
 ## ISET3d recipe
-The most important ISET3d object is a rendering **recipe**, a Matlab class that has many different methods. The tutorial **t_piIntro_start** begins by calling **piRecipeDefault** to read a very simple scene, the sphere.  (There are about 15 different scenes stored in the 'default' directory).
+The most important ISET3d object is a rendering **recipe**, a Matlab class that has many different methods. The tutorial **t_piIntro_start** begins by calling **piRecipeDefault** to read a very simple scene, the sphere, and return a recipe (**thisR**).  (There are about 15 different scenes stored in the repository: ISET3d/data/V3).
 
 ```
 >> thisR = piRecipeDefault('scene name','sphere');
@@ -14,9 +14,9 @@ Reading C4D geometry information.
 >> 
 ```
 
-The variable **thisR** is a recipe.   The function piRecipeDefault('scene name','sphere') called **piRead** to open the PBRT scene file.  It parsed the scene contents and stored them in thisR.  
+The function piRecipeDefault('scene name','sphere') called **piRead** to open the PBRT scene file called 'sphere'.  piRead parsed the scene file contents and stored them in thisR.  
 
-The listing of thisR shows that is has many slots, describing the camera (optics), sensor (film), rendering properties, and scene contents (assets, materials, lights, textures).  
+The listing of thisR shows its main slots, describing the camera (optics), sensor (film), rendering properties, and scene contents (assets, materials, lights, textures).  
 
 ```
 >> thisR
@@ -58,7 +58,7 @@ thisR.get('parameter')
 thisR.set('parameter',val)
 ```
 
-We change recipes using thisR.set().  We read the current values using thisR.get(). This type of object programming makes the code relatively easy to read.
+We change recipe parameters using thisR.set().  We read recipe values using thisR.get(). This type of object programming makes the code relatively easy to read and also means that the correct way to address parameters is confined to the set/get methods.
 
 ## Rendering a recipe
 
@@ -66,7 +66,7 @@ To render, we write the recipe to disk and then render it.
 
 **piWrite** converts the recipe into a PBRT scene text file in a directory specified in the recipe itself (outputFile).  By default we place the output file in the 'local' directory of ISET3d.
 
-**piRender** calls the PBRT Docker container to renders the new scene text file 
+**piRender** calls the PBRT Docker container to render the new scene text file in ISET3d/local/
 ```
 scene = piRender(thisR);
 ```
