@@ -1,0 +1,1 @@
+See piPBRTReformat for instructions on how to convert an arbitrary PBRT file into a PLY formatted scene.
