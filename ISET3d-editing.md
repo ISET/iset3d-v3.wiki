@@ -8,7 +8,7 @@
 
 ## Assets
 
-A recipe will include information about assets. Here is a default, simple, scene we use to illustrate editing. First we read and render it without any edits.
+A recipe typically includes information about the scene assets (the objects rendered in the scene). This code reads and renders a simple scene we often use to test the code and illustrate editing. 
 
 ```
 thisR = piRecipeDefault('scene name', 'SimpleScene');
@@ -20,7 +20,7 @@ sceneWindow(scene);       % This is an ISETCam window
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleScene.png" width="450" >
 </p>
 
-The scene has a collection of assets - the figures, the dark plane at the top, the red sphere. The assets and their transformations are stored in the recipe, and we can visualize the asset tree this way.
+The scene has a collection of assets - the human-like figures, the dark plane at the top, the red sphere. The assets and their transformations are stored in the recipe, and we can visualize the asset tree this way.
 
     thisR.assets.show;
 
@@ -42,7 +42,7 @@ ans =
 ```
 The sphere object has a unique name, a material specification and a shape.  If you look at the asset tree, you will see nodes above the Sphere object. These branches of the tree contain information about position, scale, and rotation of everything that is below the node. 
 
-A simple set() command can change the position of an asset.  In this case, we translate the sphere to the left and forward.  And we rotate the blue figure 3m away (figure_3m_O) around the z axis.
+A set() command can change the position of an asset.  In this case, we translate the sphere to the left and forward.  And we rotate the blue figure 3m away (figure_3m_O) around the z axis.
 
 ```
 thisR.set('asset','Sphere_O','translate',[-2 0 2]);
