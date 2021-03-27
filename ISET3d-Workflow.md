@@ -33,12 +33,10 @@ Some information is contained within the main scene file.  Typically this file a
 
 The **piRead** function returns an **ISET3d recipe**.  The recipe is a Matlab class that contains information read in from the PBRT files. The user edits the recipe to adjust many of the rendering, geometry, material, and lighting parameters.
 
-#### File limitations
-At this time we have the ability to render - but not edit - nearly all PBRT scenes.
-
+### Limitations
 PBRT scenes files created in the wild can be very complex; parsing these files to create the assets and other rendering parameters into a recipe is not straightforward. At this moment we can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). 
 
-We have a plan to significantly expand the range of PBRT scenes we can read into recipes.  The idea is that we will use PBRT itself to read in the file, but with the 'toply' option set.  In that case PBRT re-writes the original PBRT scene into a standard format.  We will then parse the files that are output by the PBRT -toply option.  In this way, we should be able to load any file that PBRT can read and write out.  As this method is not yet implemented, we can't be sure how well it will work.  Hope spring eternal.
+We have a plan to significantly expand the range of PBRT scenes we can read into recipes.  The idea is that we will use PBRT itself to read in the file, but with the 'toply' option set.  In that case PBRT re-writes the original PBRT scene into a standard format.  We will then parse the files that are output by the PBRT -toply option.  In this way, we should be able to load any file that PBRT can read and write out.  As this method is not yet implemented, we can't be sure how well it will work.  Hope springs eternal.
 
 ## Editing
 
