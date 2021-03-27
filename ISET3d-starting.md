@@ -77,5 +77,5 @@ By default the piRender function returns the radiance (or irradiance if the reci
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/sphere.png" width="600" >
 </p>
 
-That's it.   On to [editing](ISET3d_editing).
+That's it.   On to [ISET3d editing](ISET3d-editing).
 
