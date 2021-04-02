@@ -11,7 +11,7 @@
   * Navigate to your choice of output folder for the exporter output.
   * Click the gear icon in the upper right corner and uncheck `Relative Path`.
   * Click `Accept`.
-* By default, the Resolution is set to X: 1366 Y: 768
+* By default, the `Resolution` is set to X: 1366 Y: 768
 * By default, the `Sampler settings` are set to `halton` and 100 `Samples per pix`. 
   * You can adjust the number of samples to halt on by clicking on the `Samples per pix` box to edit it.
 * Scroll all the way down and click the `Export scene` button.
