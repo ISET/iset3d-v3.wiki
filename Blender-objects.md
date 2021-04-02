@@ -4,9 +4,7 @@
 If you already have a completed Blender scene, you can skip these instructions (though, we recommend checking out the section below on **Naming your objects**). The instructions below will walk through some basics of creating the geometry of objects in Blender. These are general Blender instructions (not specific to the use of the Blender-to-pbrt exporter), as the exporter does not require any special modifications to object geometry.
 
 ## The default Blender scene
-If you are working with a new Blender scene, the default scene will come with a cube object (circled in red below) and a light (circled in yellow below). Unless you want to use the cube in your scene, you can delete it (left-click on the cube, then click [del]). 
-
-The light can also be deleted. Lights are not currently read out into iset3d (light interpretation is pending).
+If you are working with a new Blender scene, the default scene will come with a cube object (circled in red below) and a light (circled in yellow below). Delete the light (left-click on the light, then click [del]). Unless you want to use the cube in your scene, you can delete the cube as well.
 
 ![](https://i.imgur.com/atM0b4o.png)
 
