@@ -10,4 +10,4 @@ This wiki page provides links to step-by-step instructions for setting up your c
 **Optional** instructions for creating the geometry of objects in Blender. If you already have a Blender scene, you can skip these instructions, with one exception: we provide recommendations for naming your objects in a manner that makes them easier to work with in iset3d.
 
 ## [Set up object materials](Blender-materials)
-**Recommended** instructions for setting up object materials in pbrt format. You can export a Blender scene to use in iset3d without setting up pbrt materials, but non-pbrt materials will not be exported. Objects exported without pbrt materials will be given a default gray matte material in iset3d. Our [Blender tutorial](https://github.com/ISET/iset3d/blob/master/tutorials/blender/t_piIntro_Blender.m) includes instructions on modifying object materials/textures in iset3d.
+**Recommended** instructions for setting up object materials in pbrt format. You can export a Blender scene to use in iset3d without setting up pbrt materials, but non-pbrt materials will not be exported. You can add/modify materials/textures in iset3d.
