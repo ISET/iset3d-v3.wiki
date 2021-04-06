@@ -29,6 +29,6 @@ As of December 2020, we are still using PBRT Version 3 as the default throughout
 
 We are now working on integrating the methods we added to PBRT V3 into PBRT V4. We are working to understand how we might take advantage of the new GPU features in the Docker environment and on Macs, which do not have NVidia GPUs.  Let us know if you want to help.
 
-We are reorganizing the representation of graphics objects (assets) in the Matlab code.  This work is well under-way in the _material_ branch. We hope to merge that work into the dev branch in January, 2021.
+We are reorganizing the representation of graphics objects (assets) in the Matlab code.  This work is well under-way in the _dev_ branch. We hope to merge that work into the master branch in April, 2021.
 
 
