@@ -89,4 +89,6 @@ Many lens parameters can be set using the thisR.set() commands, and these will b
 </p>
 
 ### Limitations
-Any PBRT file and its auxiliary information (e.g., specified by the Include command) can be rendered by a **piRender** command. But as we describe in the introduction, not all PBRT files are equal (yet).  At this time, we cannot parse arbitrary PBRT text files to label the assets and materials in the recipe, and our ability to edit those files in ISET3d is limited or non-existent. In those cases, we try copy the scene and its related files and use *piRender* to create scene radiance or irradiance images.  We are working on expanding the set of PBRT files we can parse.
+Any PBRT file and its auxiliary information (e.g., specified by the Include command) can be rendered by a **piRender** command. But as we describe in the introduction, not all PBRT files are equal.  At this time, we cannot parse every PBRT text files into assets and materials in the recipe. If we cannot parse the assets, materials and lights, then our ability to control the assets is limited or non-existent. When we cannot parse, we just copy the scene and its related files and use *piRender* to create scene radiance or irradiance images.  
+
+We are working on expanding the set of PBRT files we can parse.  Files the are exported from Blender and Cinema4D can be parsed.  As we encounter different 'wild' files, with different organizations, we try to figure out how to parse those as well.
