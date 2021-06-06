@@ -3,11 +3,12 @@
 
 It is possible to convert graphics scenes created in Blender to the specific PBRT format that we use to read and render ISET3d scenes.
 
-The two steps are:
+The two key steps are:
 
 * Export the Blender scene in pbrt format using the [Blender-to-pbrt exporter](https://github.com/stig-atle/io_scene_pbrt) created by Stig Atle Steffensen
 * Convert the Blender exporter data into the format ISET3d uses via the function piBlender2C4D.
-* We illustrate these steps in the [Blender tutorial](https://github.com/ISET/iset3d/blob/master/tutorials/blender/t_piIntro_Blender.m)
+
+We illustrate these steps in the [Blender tutorial](https://github.com/ISET/iset3d/blob/master/tutorials/blender/t_piIntro_Blender.m) using an example exported Blender scene stored in (<ISET3DRoot>/data/blender/BlenderScene).
 
 In this wiki page, we walk through the steps needed to install the Blender-to-pbrt exporter, create a scene in Blender, and export your Blender scene for iset3d. 
 
