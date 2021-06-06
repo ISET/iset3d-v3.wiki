@@ -1,5 +1,15 @@
+
 ## Rendering Blender scenes with iset3d
-Blender is a free and open-source 3D computer graphics software toolset that you can use to create 3D scenes. Thanks to an [Blender-to-pbrt exporter](https://github.com/stig-atle/io_scene_pbrt) created by Stig Atle Steffensen, you can export a scene created in Blender into pbrt format. You can then follow our [Blender tutorial](https://github.com/ISET/iset3d/blob/master/tutorials/blender/t_piIntro_Blender.m) to render and modify your Blender scene using iset3d. In this wiki page, we walk through the steps needed to install the Blender-to-pbrt exporter, create a scene in Blender, and export your Blender scene for iset3d. 
+
+It is possible to convert graphics scenes created in Blender to the specific PBRT format that we use to read and render ISET3d scenes.
+
+The two steps are:
+
+* Export the Blender scene in pbrt format using the [Blender-to-pbrt exporter](https://github.com/stig-atle/io_scene_pbrt) created by Stig Atle Steffensen
+* Convert the Blender exporter data into the format ISET3d uses via the function piBlender2C4D.
+* We illustrate these steps in the [Blender tutorial](https://github.com/ISET/iset3d/blob/master/tutorials/blender/t_piIntro_Blender.m)
+
+In this wiki page, we walk through the steps needed to install the Blender-to-pbrt exporter, create a scene in Blender, and export your Blender scene for iset3d. 
 
 ## [Install the Blender-to-pbrt exporter](Blender-install-exporter) 
 Instructions for installing Blender and the exporter.
