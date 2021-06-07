@@ -5,15 +5,15 @@ The **ISET3d** repository contains methods to render PBRT files into **isetcam**
 <img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene.png" width="500" height="281">
 </p>
 
-We are developing this toolbox to enable vision scientists and engineers to work with quantitative graphics methods, specifying three-dimensional scenes with physical units.  We think the ability to simulate relatively complex scenes that accurately reflect natural scene properties (illumination, surface reflectance, multiple bounces) will advance science and engineering. 
+We are developing this toolbox to enable vision scientists and engineers to work with quantitative graphics methods, specifying three-dimensional scenes with physical units.  The ability to simulate relatively complex scenes that accurately represent natural scene properties (illumination, surface reflectance, multiple bounces) will advance science and engineering. 
 
-A goal in developing the ISET3d functions is to create code that is easy to use and helps make the ideas clear. Computational efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.  Double thanks if you can speed up a calculation and still keept it clear!
+A design goal of the ISET3d functions is to make the ideas clear. Computational efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or please propose a clarifying comment in the code or wiki.  Double thanks if you can speed up a calculation and still keep it clear!
 
 We assume that **ISET3d** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
 
 ## Workflow
 
-The **ISET3d** functions read (**piRead**) a PBRT scene file, parsing its contents into a Matlab class we call a **recipe**.  The user can adjust the recipe properties (**recipe.set()**) to specify how the scene will be rendered. This includes specifying the resolution, number of rays, the optics, the material properties, and the object positions. The recipe data are then written out to a PBRT scene file (**piWrite**).  Finally, the function **piRender** calls a docker image (**vistalab/pbrt-v3-spectral**) to render the scene PBRT file. The rendering options include generating (a) the radiance or irradiance, (b) the depth map, and (c) pixel-by-pixel labels for the material or object.
+The **ISET3d** functions read (**piRead**) a PBRT scene file, parsing the PBRT scene file contents into a Matlab class we call a **recipe**.  The user can adjust the recipe properties (**recipe.set()**) to specify how the scene will be rendered. This includes specifying the spatial resolution, number of rays, the multi-element optics, the material properties, and the object positions. The recipe data are then written out to a PBRT scene file (**piWrite**).  Finally, **piRender** calls a docker image (**vistalab/pbrt-v3-spectral**) to render the the recipe. The rendering options include generating (a) the radiance or irradiance, (b) the depth map, and (c) pixel-by-pixel labels for the material or object.
 
 ## ISETCam/Bio integration
 
