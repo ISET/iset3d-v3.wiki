@@ -20,3 +20,5 @@ Basic instructions for creating a scene in Blender for iset3d, including importa
 
 ## [Export the Blender scene](Blender-export-scene)
 Instructions for exporting your Blender scene for iset3d.
+
+Once you have the exported Blender scene, follow the few steps in the tutorial to read it in, convert it to the proper ISET3d format, and render it.
