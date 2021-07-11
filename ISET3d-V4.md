@@ -18,8 +18,15 @@ We also need to install this for now.  Let's see if we can't avoid python as a r
 % ## python test
 % python installation: https://docs.conda.io/en/latest/miniconda.html
 % Install python 3.8 for matlab 2020 and above
+% The installation means downloading a shell script (Miniconda3-latest-MacOSX-x86_64.sh) and then running
+%
+%     sh Miniconda3-latest-MacOSX-x86_64.sh
+%
 % check version in matlab command window:
 %          pe = pyenv; 
+
+```>> pe = pyenv('Version','/Users/wandell/miniconda3/bin/python');```
+
 % Install python library for reading exr files, run this in terminal: 
 %          sudo apt install libopenexr-dev # (ubuntu)
 %          brew install openexr # (mac)
