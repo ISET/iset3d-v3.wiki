@@ -1,7 +1,5 @@
 * **t_piIntro_start**
 
-There is an [ISET3D-V4](ISET3d-V4) page started.
-
 ***
 
 To get started quickly, we walk through **t_piIntro_start** in the sub-directory 'Introduction' of the tutorials folder. 
