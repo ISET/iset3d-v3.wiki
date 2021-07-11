@@ -12,3 +12,17 @@ cmake
 make
 make install
 ```
+
+We also need to install this for now.  Let's see if we can't avoid python as a requirement.
+```
+% ## python test
+% python installation: https://docs.conda.io/en/latest/miniconda.html
+% Install python 3.8 for matlab 2020 and above
+% check version in matlab command window:
+%          pe = pyenv; 
+% Install python library for reading exr files, run this in terminal: 
+%          sudo apt install libopenexr-dev # (ubuntu)
+%          brew install openexr # (mac)
+%          pip install git+https://github.com/jamesbowman/openexrpython.git
+%          pip install pyexr
+```
