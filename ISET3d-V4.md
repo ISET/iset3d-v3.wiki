@@ -22,10 +22,15 @@ We also need to install this for now.  Let's see if we can't avoid python as a r
 %
 %     sh Miniconda3-latest-MacOSX-x86_64.sh
 %
+% We are also checking openexr to replace the need to install miniconda.
+%
+
+
 % check version in matlab command window:
 %          pe = pyenv; 
 
-```>> pe = pyenv('Version','/Users/wandell/miniconda3/bin/python');```
+  To set the installed miniconda on my system, I ran this matlab command.
+  >> pe = pyenv('Version','/Users/wandell/miniconda3/bin/python');
 
 % Install python library for reading exr files, run this in terminal: 
 %          sudo apt install libopenexr-dev # (ubuntu)
