@@ -1,9 +1,13 @@
 
-To get ready for ISET3D-V4 
+To get ready for ISET3D-V4 you need three things.
 
 * docker pull camerasimulation/pbrt-v4-cpu
+
+You need to make a special version of assimp for your computer.  Download from
+
 * https://github.com/Zhenyi-Liu/assimp.git
-* Make assimp on your computer
+
+Then, change to your directory and install this way
 
 ```
 mkdir build
@@ -12,16 +16,10 @@ cmake
 make
 make install
 ```
-
-We need the proper version of openexr, and to make the openexr mex files.
-
-There is in external/openexr a set of files that are used to read exr data (exrXXX).  These are even compiled as mex files.  But to run on your computer, you must have the openexr library files installed.  The version of openexr that we can use is XXXXXX
-
+Finally, we need the proper version of OpenExr libraries.  
 To install this version of openexr on a Mac, you can
 
 ```
-% OpenExr libraries are needed for the matlab openexr MEX file.
-% The issue is caused by openexr version…, 
 % Use this version openexr2.5.3:
 %
 % https://github.com/AcademySoftwareFoundation/openexr/archive/refs/tags/v2.5.3.zip
@@ -33,7 +31,8 @@ To install this version of openexr on a Mac, you can
 %   make
 %   make install
 %
-% Then go to ISET3d=v4/external/openexr and create the MEX file
+% Then go to ISET3d=v4/external/openexr and create the MEX file running
+%
 %   make
 %
 % This produces several mex files that we use for reading the rendered data
