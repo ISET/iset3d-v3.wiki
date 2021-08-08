@@ -73,7 +73,9 @@ We change many different recipe parameters using thisR.set(), and we read many r
 To render the scene, we write the recipe to disk and then render it. 
 
 **piWrite** converts the recipe into a PBRT scene text file in a directory specified in the recipe itself (outputFile).  By default we place the output file in the 'local' directory of ISET3d.
-'''piWrite(thisR);
+```
+piWrite(thisR);
+```
 
 **piRender** calls the PBRT Docker container to render the new scene text file in ISET3d/local/
 ```
