@@ -58,11 +58,19 @@ thisR.get('parameter')
 thisR.set('parameter',val)
 ```
 
-We change recipe parameters using thisR.set().  We read recipe values using thisR.get(). This type of object programming makes the code relatively easy to read and also means that the correct way to address parameters is confined to the set/get methods.
+Notice that when we read the 'sphere' recipe, the slot for 'lights' is empty.  So to render a visible image, we need to add a light.  We do that with the 'set' command
+
+```
+% Add a point light, needed by this scene.
+pointLight = piLightCreate('point','type','point','cameracoordinate', true);
+thisR.set('light','add',pointLight);
+```
+
+We change many different recipe parameters using thisR.set(), and we read many recipe values using thisR.get(). This type of object-oriented programming makes the code relatively easy to read and also means that the correct way to address parameters is confined to the set/get methods.
 
 ## Rendering a recipe
 
-To render, we write the recipe to disk and then render it. 
+To render the scene, we write the recipe to disk and then render it. 
 
 **piWrite** converts the recipe into a PBRT scene text file in a directory specified in the recipe itself (outputFile).  By default we place the output file in the 'local' directory of ISET3d.
 
