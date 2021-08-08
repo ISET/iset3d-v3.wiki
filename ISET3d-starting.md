@@ -73,6 +73,7 @@ We change many different recipe parameters using thisR.set(), and we read many r
 To render the scene, we write the recipe to disk and then render it. 
 
 **piWrite** converts the recipe into a PBRT scene text file in a directory specified in the recipe itself (outputFile).  By default we place the output file in the 'local' directory of ISET3d.
+'''piWrite(thisR);
 
 **piRender** calls the PBRT Docker container to render the new scene text file in ISET3d/local/
 ```
@@ -81,9 +82,18 @@ scene = piRender(thisR);
 
 By default the piRender function returns the radiance (or irradiance if the recipe includes a lens) as well as a depth map.  These are in the format used by ISETCam/Bio.
 
+We bring the scene up in a window using
+```
+sceneWindow(scene);
+```
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/sphere.png" width="600" >
 </p>
+
+We use this sequence of operations so often (write, render, show) that we have a special function that bundles them
+```
+scene = piWRS(thisR);
+```
 
 That's it.   On to [ISET3d editing](ISET3d-editing).
 
