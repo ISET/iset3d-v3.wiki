@@ -1,22 +1,29 @@
 
-To get ready for ISET3D-V4 you need three things.
+To get ready for ISET3D-V4 you need three things: 
 
-* docker pull camerasimulation/pbrt-v4-cpu
+1. The Docker container, which you can get using:
+    `docker pull camerasimulation/pbrt-v4-cpu`
 
-You need to make a special version of assimp for your computer.  Download from
+NOTE for Windows users: You will need to install Docker with support for Linux containers that run using WSL (preferably WSL 2)
 
-* https://github.com/Zhenyi-Liu/assimp.git
+2. You need to make a special version of assimp for your computer.  You can clone the repo using:
 
-Then, change to your directory and install this way
+   `git clone https://github.com/Zhenyi-Liu/assimp.git`
 
-```
-mkdir build
-cd build
-cmake
-make
-make install
-```
-Finally, we need the proper version of OpenExr libraries.  
+   Then, change to the assimp directory and install using:
+
+`````
+`mkdir build`
+`cd build`
+`cmake`
+`make`
+`make install`
+`````
+
+NOTE for Windows Users: Windows does not come with a pre-installed set of build tools, so this can be a bit tricky. You'll need to download using something like Visual Studio Community Edition (Free) with C++ support. So far we have only built using the Linux cross-compiler, so the tool can be used from the Linux VM (where the Linux Docker container can find it). However, Windows support is definitely still a work in progress.
+
+3. We need the proper version of OpenExr libraries.
+  
 To install this version of openexr on a Mac, you can
 
 ```
