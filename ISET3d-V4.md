@@ -31,7 +31,7 @@ To install this version of openexr on a Mac, you can
 %   make
 %   make install
 %
-% Then go to ISET3d=v4/external/openexr and create the MEX file running
+% Then go to ISET3d-v4/external/openexr and create the MEX file running
 %
 %   make
 %
