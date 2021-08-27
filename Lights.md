@@ -10,6 +10,7 @@ thisR.set('lights','delete','all');   % Clear all the lights
 thisR.get('light',idx);               % Return the light structure of a particular index
 thisR.get('light',lightName);         % If you know the name
 piLightCreate('help');                % Lists all the valid types of lights
+piLightCreate('list env lights');     % Lists the EXR files we have for environmental lights
 ```
 
 ## Create
