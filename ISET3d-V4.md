@@ -4,7 +4,7 @@ To get ready for ISET3D-V4 you need three things:
 1. The Docker container, which you can get using:
     `docker pull camerasimulation/pbrt-v4-cpu`
 
-NOTE for Windows users: You will need to install Docker with support for Linux containers that run using WSL (preferably WSL 2)
+**NOTE** for Windows users: You will need to install Docker with support for Linux containers that run using WSL (preferably WSL 2)
 
 2. You need to make a special version of assimp for your computer.  You can clone the repo using:
 
@@ -20,7 +20,7 @@ NOTE for Windows users: You will need to install Docker with support for Linux c
 `make install`
 `````
 
-NOTE for Windows Users: Windows does not come with a pre-installed set of build tools, so this can be a bit tricky. You'll need to download using something like Visual Studio Community Edition (Free) with C++ support. So far we have only built using the Linux cross-compiler, so the tool can be used from the Linux VM (where the Linux Docker container can find it). However, Windows support is definitely still a work in progress.
+**NOTE** for Windows Users: Windows does not come with a pre-installed set of build tools, so this can be a bit tricky. You'll need to download using something like Visual Studio Community Edition (Free) with C++ support. So far we have only built using the Linux cross-compiler, so the tool can be used from the Linux VM (where the Linux Docker container can find it). However, Windows support is definitely still a work in progress.
 
 3. We need the proper version of OpenExr libraries.
   
@@ -48,7 +48,7 @@ To install this version of openexr on a Mac, you can
 %  exrwritechannels.mexmaci64   exrread.mexmaci64
 %  exrwrite.mexmaci64   
 ```
-NOTE for Windows Users: Since Matlab itself is running under Windows, you need to download and build OpenEXR for Windows -- using a Windows C+ toolchain like the version in Visual Studio Community (or Pro) Editions, or another one you download. In principle, the basic steps are the same as for Mac/Linux, but you may also need to install both ZLib and Boost that are not distributed by default. 
+**NOTE** for Windows Users: Since Matlab itself is running under Windows, you need to download and build OpenEXR for Windows -- using a Windows C+ toolchain like the version in Visual Studio Community (or Pro) Editions, or another one you download. In principle, the basic steps are the same as for Mac/Linux, but you may also need to install both ZLib and Boost that are not distributed by default. 
 
-GENERAL NOTE for Windows Users: A number of the Linux commands on this page require su permission, so if you get a permission error, try them with sudo. Similarly, some of the Windows commands that install software require elevated permissions. In that case you'll either need an elevated Command Prompt or if you are running within Visual Studio, you will need to run it as Administrator (which makes the terminal windows you launch admin-capable).
+**GENERAL NOTE** for Windows Users: A number of the Linux commands on this page require su permission, so if you get a permission error, try them with sudo. Similarly, some of the Windows commands that install software require elevated permissions. In that case you'll either need an elevated Command Prompt or if you are running within Visual Studio, you will need to run it as Administrator (which makes the terminal windows you launch admin-capable).
 
