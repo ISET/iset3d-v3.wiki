@@ -1,5 +1,12 @@
 
-To get ready for ISET3D-V4 you need three things: 
+### Operating systems
+
+The installation on Linux and Macs is fairly similar. There are signifcant differences with Windows (see the inserted notes) throughout.  At some point we will separate out the install instructions by OS type.
+
+
+### Here we go
+
+To get ready for ISET3D-V4 you need three things.  
 
 1. The Docker container, which you can get using:
     `docker pull camerasimulation/pbrt-v4-cpu`
