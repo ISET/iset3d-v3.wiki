@@ -3,6 +3,7 @@
 
 The installation on Linux and Macs is fairly similar. There are signifcant differences with Windows (see the inserted notes) throughout.  At some point we will separate out the install instructions by OS type.
 
+In particular, for Windows Users: A number of the Linux commands on this page require su permission, so if you get a permission error, try them with sudo. Similarly, some of the Windows commands that install software require elevated permissions. In that case you'll either need an elevated Command Prompt or if you are running within Visual Studio, you will need to run it as Administrator (which makes the terminal windows you launch admin-capable).
 
 ### Here we go
 
@@ -57,5 +58,4 @@ To install this version of openexr on a Mac, you can
 ```
 **NOTE** for Windows Users: Since Matlab itself is running under Windows, you need to download and build OpenEXR for Windows -- using a Windows C+ toolchain like the version in Visual Studio Community (or Pro) Editions, or another one you download. In principle, the basic steps are the same as for Mac/Linux, but you may also need to install both ZLib and Boost that are not distributed by default. 
 
-**GENERAL NOTE** for Windows Users: A number of the Linux commands on this page require su permission, so if you get a permission error, try them with sudo. Similarly, some of the Windows commands that install software require elevated permissions. In that case you'll either need an elevated Command Prompt or if you are running within Visual Studio, you will need to run it as Administrator (which makes the terminal windows you launch admin-capable).
 
