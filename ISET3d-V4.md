@@ -14,18 +14,25 @@ To get ready for ISET3D-V4 you need three things.
 
 **Windows**: You will need to install Docker with support for Linux containers that run using WSL (preferably WSL 2)
 
-2. You need to make a special version of assimp for your computer.  You can clone the repo using:
+2. You need to make a special version of assimp for your computer.  
+
+Binaries can be found at: https://sourceforge.net/projects/assimp/files/assimp-3.1/assimp-3.1.1-win-binaries.zip/download
+
+If you place the tree in c:\program files (x86)\assimp, then the iset code will find them. If you place them somewhere else, you'll need to change the path in iset, at least for now.
+
+To build assimp from source you can clone the repo using:
 
    `git clone https://github.com/Zhenyi-Liu/assimp.git`
 
+   And possible build the binaries:
    Then, change to the assimp directory and install using:
-
-mkdir build
-cd build
-cmake ..
-make
-make install
-
+````
+`mkdir build`
+`cd build`
+`cmake ..`
+`make`
+`make install`
+````
 **Windows** Windows does not come with a pre-installed set of build tools, so this can be a bit tricky. You'll need to download using something like Visual Studio Community Edition (Free) with C++ support. So far we have only built using the Linux cross-compiler, so the tool can be used from the Linux VM (where the Linux Docker container can find it). However, Windows support is definitely still a work in progress.
 
 Note that even after installing Visual Studio cmake and make may not be in your path unless you launch a Terminal session from VS.
