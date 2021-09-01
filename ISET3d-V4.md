@@ -20,15 +20,15 @@ To get ready for ISET3D-V4 you need three things.
 
    Then, change to the assimp directory and install using:
 
-`````
-`mkdir build`
-`cd build`
-`cmake`
-`make`
-`make install`
-`````
+mkdir build
+cd build
+cmake ..
+make
+make install
 
 **Windows** Windows does not come with a pre-installed set of build tools, so this can be a bit tricky. You'll need to download using something like Visual Studio Community Edition (Free) with C++ support. So far we have only built using the Linux cross-compiler, so the tool can be used from the Linux VM (where the Linux Docker container can find it). However, Windows support is definitely still a work in progress.
+
+Note that even after installing Visual Studio cmake and make may not be in your path unless you launch a Terminal session from VS.
 
 3. We need the proper version of OpenExr libraries.
   
