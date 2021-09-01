@@ -56,6 +56,6 @@ To install this version of openexr on a Mac, you can
 %  exrwritechannels.mexmaci64   exrread.mexmaci64
 %  exrwrite.mexmaci64   
 ```
-**Windows**: Since Matlab itself is running under Windows, you need to download and build OpenEXR for Windows -- using a Windows C+ toolchain like the version in Visual Studio Community (or Pro) Editions, or another one you download. In principle, the basic steps are the same as for Mac/Linux, but you may also need to install both ZLib and Boost that are not distributed by default. 
+**Windows**: Since Matlab itself is running under Windows, you need to download and build OpenEXR for Windows -- using a Windows C+ toolchain like the version in Visual Studio Community (or Pro) Editions, or another one you download. In principle, the basic steps are the same as for Mac/Linux, but you may also need to install both ZLib and Boost that are not distributed by default. However, because this is seriously-fraught with peril, we have made the Matlab bindings for OpenEXR (which include the OpenEXR libraries) part of this repo (the .mexw64 files in external\openexr). 
 
 
