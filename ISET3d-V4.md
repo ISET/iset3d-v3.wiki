@@ -20,12 +20,12 @@ Binaries can be found at: https://sourceforge.net/projects/assimp/files/assimp-3
 
 If you place the tree in c:\program files (x86)\assimp, then the iset code will find them. If you place them somewhere else, you'll need to change the path in iset, at least for now.
 
-To build assimp from source you can clone the repo using:
+For **Mac/Linux** or if you want to build the binaries on Windows: To build assimp from source you can clone the repo using:
 
    `git clone https://github.com/Zhenyi-Liu/assimp.git`
 
-   And possible build the binaries:
-   Then, change to the assimp directory and install using:
+   To build the binaries:
+   Change to the assimp directory and install using:
 ````
 `mkdir build`
 `cd build`
