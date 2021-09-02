@@ -36,6 +36,7 @@ For **Mac/Linux** or if you want to build the binaries on Windows: To build assi
 **Windows** Windows does not come with a pre-installed set of build tools, so this can be a bit tricky. You'll need to download using something like Visual Studio Community Edition (Free) with C++ support. So far we have only built using the Linux cross-compiler, so the tool can be used from the Linux VM (where the Linux Docker container can find it). However, Windows support is definitely still a work in progress.
 
 Note that even after installing Visual Studio cmake and make may not be in your path unless you launch a Terminal session from VS.
+On Linux 'make install' may require being launched with sudo.
 
 3. We need the proper version of OpenExr libraries.
   
