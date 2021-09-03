@@ -12,7 +12,7 @@ To get ready for ISET3D-V4 you need three things.
 1. The Docker container, which you can get using:
     `docker pull camerasimulation/pbrt-v4-cpu`
 
-**Windows**: You will need to install Docker with support for Linux containers that run using WSL (preferably WSL 2)
+**Windows Users**: You will need to install Docker with support for Linux containers that run using WSL (preferably WSL 2)
 
 2. You need to make a special version of assimp for your computer.  
 
@@ -33,7 +33,7 @@ For **Mac/Linux** or if you want to build the binaries on Windows: To build assi
 `make`
 `make install`
 ````
-**Windows** Windows does not come with a pre-installed set of build tools, so this can be a bit tricky. You'll need to download using something like Visual Studio Community Edition (Free) with C++ support. So far we have only built using the Linux cross-compiler, so the tool can be used from the Linux VM (where the Linux Docker container can find it). However, Windows support is definitely still a work in progress.
+**Windows Users** Windows does not come with a pre-installed set of build tools, so this can be a bit tricky. You'll need to download using something like Visual Studio Community Edition (Free) with C++ support. So far we have only built using the Linux cross-compiler, so the tool can be used from the Linux VM (where the Linux Docker container can find it). However, Windows support is definitely still a work in progress.
 
 Note that even after installing Visual Studio cmake and make may not be in your path unless you launch a Terminal session from VS.
 On Linux 'make install' may require being launched with sudo.
@@ -64,6 +64,6 @@ To install this version of openexr on a Mac, you can
 %  exrwritechannels.mexmaci64   exrread.mexmaci64
 %  exrwrite.mexmaci64   
 ```
-**Windows**: Since Matlab itself is running under Windows, you need to download and build OpenEXR for Windows -- using a Windows C+ toolchain like the version in Visual Studio Community (or Pro) Editions, or another one you download. In principle, the basic steps are the same as for Mac/Linux, but you may also need to install both ZLib and Boost that are not distributed by default. However, because this is seriously-fraught with peril, we have made the Matlab bindings for OpenEXR (which include the OpenEXR libraries) part of this repo (the .mexw64 files in external\openexr). 
+**Windows Users**: Since Matlab itself is running under Windows, you need to download and build OpenEXR for Windows -- using a Windows C+ toolchain like the version in Visual Studio Community (or Pro) Editions, or another one you download. In principle, the basic steps are the same as for Mac/Linux, but you may also need to install both ZLib and Boost that are not distributed by default. However, because this is seriously-fraught with peril, we have made the Matlab bindings for OpenEXR (which include the OpenEXR libraries) part of this repo (the .mexw64 files in external\openexr). 
 
 
