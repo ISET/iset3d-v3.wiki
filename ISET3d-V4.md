@@ -39,6 +39,8 @@ Note that even after installing Visual Studio cmake and make may not be in your 
 On Linux 'make install' may require being launched with sudo.
 
 3. We need the proper version of OpenExr libraries.
+
+NOTE: As of the current (:latest) version of the docker container it should be possible not to have to do anything directly with OpenEXR, as the needed functionality should be in the docker container. So we think this step is not currently necessary.
   
 To install this version of openexr on a Mac, you can
 
