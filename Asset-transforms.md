@@ -81,7 +81,22 @@ Often we want to set the position of an object to a specific place in the image,
 
     thisR.set('node',thisNode.name,'world position',[1 2 1.3]);
 
-You can use the function `piAssetGeometry(thisR)` to visualize the positions of all the objects in the scene.  You can also use `thisR.show('objects')` to print a list of the positions and other object properties.
+You can use the function `piAssetGeometry(thisR)` to visualize the positions of all the objects in the scene.  
+
+You can also use `thisR.show('objects')` to print a list of the positions and other object properties.
+
+```
+>> thisR.show('objects');
+                              material            positions (m)           sizes (m)     
+                         __________________    ___________________    __________________
+
+    0004ID_001_Cube_O    {'YellowMaterial'}    {'0.41 -0.11 3.06'}    {'0.65 0.00 0.65'}
+    0005ID_002_Cube_O    {'GreenMaterial' }    {'0.41 -0.11 3.06'}    {'0.00 0.65 0.65'}
+    0006ID_003_Cube_O    {'BlueMaterial'  }    {'0.41 -0.11 3.06'}    {'0.65 0.65 0.00'}
+    0007ID_004_Cube_O    {'RedMaterial'   }    {'0.41 -0.11 3.06'}    {'0.00 0.65 0.65'}
+    0008ID_005_Cube_O    {'PurpleMaterial'}    {'0.41 -0.11 3.06'}    {'0.65 0.65 0.00'}
+    0009ID_006_Cube_O    {'CyanMaterial'  }    {'0.41 -0.11 3.06'}    {'0.65 0.00 0.65'}
+```
 
 ### Rotations 
 
