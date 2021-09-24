@@ -2,6 +2,8 @@
 * **iset3d* is designed to (a) provide functionality for converting from PBRT scene files to ISET data, and (b) write the code clearly so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.
 * The coding conventions follow the [isetcam](https://github.com/isetcam/isetcam/wiki/Programming) conventions. Specific **iset3d conventions are described below.
 
+[ISETCam manual pages](https://scarlet.stanford.edu/~brian/isetcam/manuals/index.html)
+
 ***
 
 ## Naming conventions 
@@ -10,12 +12,5 @@ We use 'pi' to as the name space because the functionality convert **P**BRT to *
 ### Objects
 The critical object for pbrt2ISET is the rendering recipe (see @recipe).  This object contains the information describing how to write out the scene pbrt file that will be rendered.  We are also planning on importing a @lens and related objects from CISET.
 
-## Notes about pbrt files
-
-### PBRT Scene files
-PBRT-V2 scenes [can be downloaded from this site](http://www.pbrt.org/scenes-v2.html). They are offered as one large 618MB file.
-
-### PBRT Coordinate frames
-PBRT is left handed. Z is up.
 
 

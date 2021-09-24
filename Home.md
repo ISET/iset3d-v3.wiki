@@ -1,27 +1,34 @@
 
-The **iset3d** repository contains methods to render PBRT files into **isetcam** (or **isetbio**) scenes and optical images.  This is an example of a rendered image using these methods.
+The **ISET3d** repository contains methods to render PBRT files into **isetcam** (or **isetbio**) scenes and optical images.  This is an example of a rendered image using these methods.
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene.png" width="500" height="281">
 </p>
 
-We assume that **iset3d** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
+We are developing this toolbox to enable vision scientists and engineers to work with quantitative graphics methods, specifying three-dimensional scenes with physical units.  The ability to simulate relatively complex scenes that accurately represent natural scene properties (illumination, surface reflectance, multiple bounces) will advance science and engineering. 
 
-The **iset3d** functions read a PBRT scene file, parsing its contents into a Matlab class we call a **recipe**.  The recipe defines the critical properties that must be known to render the PBRT scene file.  The default settings for the recipe are returned when the user reads the PBRT scene file (**piRead**). The user can adjust the default recipe properties (**recipe.set()**) to modify how the scene will be rendered. The adjusted recipe writes out a new PBRT scene file with the modified parameters (**piWrite**). 
+A design goal of the ISET3d functions is to make the ideas clear. Computational efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or please propose a clarifying comment in the code or wiki.  Double thanks if you can speed up a calculation and still keep it clear!
 
-The function **piRender** calls a docker image (**vistalab/pbrt-v3-spectral**) to renders the modified PBRT file. When the recipe specifies pinhole optics, piRender returns a scene spectral radiance.  If the recipe specifies a lens, then the pRender output is a spectral irradiance at the surface of the sensor (film). The radiance and irradiance formats are those used by ISETBio and ISETCam (scene and optical image). 
+We assume that **ISET3d** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
+
+## Workflow
+
+The **ISET3d** functions read (**piRead**) a PBRT scene file, parsing the PBRT scene file contents into a Matlab class we call a **recipe**.  The user can adjust the recipe properties (**recipe.set()**) to specify how the scene will be rendered. This includes specifying the spatial resolution, number of rays, the multi-element optics, the material properties, and the object positions. The recipe data are then written out to a PBRT scene file (**piWrite**).  Finally, **piRender** calls a docker image (**vistalab/pbrt-v3-spectral**) to render the the recipe. The rendering options include generating (a) the radiance or irradiance, (b) the depth map, and (c) pixel-by-pixel labels for the material or object.
+
+## ISETCam/Bio integration
+
+When the recipe specifies pinhole optics, piRender returns a scene spectral radiance.  If the recipe specifies a lens, then the pRender output is a spectral irradiance at the surface of the sensor (film). The radiance and irradiance formats are those used by ISETBio and ISETCam (scene and optical image). 
+
+## Name space
 
 We use the name space pi<X> for functions in this repository. The two letters refer to **P**BRT and **I**SET. (The original name of this repository was pbrt2iset).
 
-The main criteria we apply in developing code for this toolbox are (a) functionality and (b) writing the code so that the scientific or engineering ideas are transparent to users (especially Stanford students!).  Efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or you propose a clarifying comment in the code or wiki.
+### Current information
 
-### Current status
+As of December 2020, we are still using PBRT Version 3 as the default throughout ISET3d.  We no longer support the V2 legacy functions.   
 
-We use PBRT Version 3 as the default throughout ISET3d.  We no longer support the V2 legacy functions.
+We are now working on integrating the methods we added to PBRT V3 into PBRT V4. We are working to understand how we might take advantage of the new GPU features in the Docker environment and on Macs, which do not have NVidia GPUs.  Let us know if you want to help.
 
-This [link describing pbrt](https://www.pbrt.org/fileformat-v3.html#overview) is important for understanding the parameters  that control PBRT rendering.
+We are reorganizing the representation of graphics objects (assets) in the Matlab code.  This work is well under-way in the _dev_ branch. We hope to merge that work into the master branch in April, 2021.
 
-We continue to add functionality into the **vistalab/pbrt-V3-spectral** docker container.  At this time, we are testing the ability to move the (x,y,z) position of the lens surfaces and to specify additional properties of a sensor microlens array. The stable features are in the main function, and the new features (which we use in the lab) are in the version labeled 'test'.
 
-    docker pull vistalab/pbrt-v3-spectral
-    docker pull vistalab/pbrt-v3-spectral:test
