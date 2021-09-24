@@ -71,6 +71,17 @@ ans =
 Notice that each of the slots (translation, rotation, scale) is a cell array.  Each entry of the cell array contains the parameters for one operation.  The nodes also specify the order of these operations in the slot 'transorder'.  In this example, we apply a TRSTS order (S for scale, T for translate, R for rotate).  There are two translate and two scale calls, and thus the cell arrays for translation and scale have two entries. 
 
 ### Translations
+To apply a translation to a branch node, we use the command
+
+    thisR.set('node', thisNode.name, 'translate', [0.3 0.3 0]);
+
+The parameters in the final slot are (x,y,z) in meters.
+
+Often we want to set the position of an object to a specific place in the image, not just translate it.  For this function you can call
+
+    thisR.set('node',thisNode.name,'world position',[1 2 1.3]);
+
+You can use the function `piAssetGeometry(thisR)` to visualize the positions of all the objects in the scene.  You can also use `thisR.show('objects')` to print a list of the positions and other object properties.
 
 ### Rotations 
 
