@@ -16,22 +16,22 @@ We use the methods in @tree to modify and search through the assets.
 
 We use some standard conventions to name the nodes in the tree.
 
-A ** branch node** that contains the transforms will have a name like this:
+A **branch node** that contains the transforms will have a name like this
 
     XXXXID_nodeName_B
 
-The name has four digits (e.g., 0031) followed by the string 'ID'.  The four digits are the node number in the tree. 
+The name has four digits (e.g., 0031) followed by the string 'ID'.  The four digits are the node number in the @tree. 
 
-Following the underscore, there is a name that tells us something about the object the transforms will be applied to. Then '_B' at the end indicates that this is a branch node, not a leaf that would represent the data in a shape.
+Following the underscore, the nodeName tells us something about the object the transforms will be applied to. The '_B' at the end indicates that this is a branch node, not a leaf of the tree.  The redundancy in the naming is something we are not really proud of.
 
-**Object nodes** represent the shape.  They have this format
+**Object nodes** represent the shapes. They are the leafs of the tree. They have this format
 
     XXXXID_YYY_nodeName_O
 
 The four digits and 'ID' are the same. The object nodes have an extra three-digit number (YYY) that describes how this shape might be part of a bigger object. For example, the branch with the transforms might contain several components that are all part of a car.  In that case the **YYY_nodeName** part of the name might look like this
 
-    001_windshield, 002_tire, 003_trunk ...
+    001_fordCar, 002_fordCar, 003_fordCar ...
 
-The branch with the transforms might have the name 0012ID_Ford_B
+A **branch node** that contains the transforms applied to all of these objects might have the name 0012ID_fordCar_B.  This convention arises because of the way Blender exports information.  Once you read in the assets to an ISET3d @recipe, it is possible to rename the object nodes, without serious problems.  You must preserve the ID, but you can change the (YYY_nodeName) part to be anything.
 
 
