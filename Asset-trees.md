@@ -34,4 +34,53 @@ The four digits and 'ID' are the same. The object nodes have an extra three-digi
 
 A **branch node** that contains the transforms applied to all of these objects might have the name 0012ID_fordCar_B.  This convention arises because of the way Blender exports information.  Once you read in the assets to an ISET3d @recipe, it is possible to rename the object nodes, without serious problems.  You must preserve the ID, but you can change the (YYY_nodeName) part to be anything.
 
+Lights and marker nodes are leaves of the three.  
+
+## The node structs
+
+You can see what is in a node struct by running piAssetCreate.  For example
+
+```
+>> piAssetCreate('type','branch')
+
+ans = 
+
+  struct with fields:
+
+               type: 'branch'
+               name: 'branch'
+               size: [1×1 struct]
+              scale: [1 1 1]
+        translation: [0 0 0]
+           rotation: [4×3 double]
+    concattransform: []
+             motion: []
+
+>> 
+```
+
+## The marker node
+
+This is a special construct that we use in combination with creating scenes from Blender.
+
+When we are in Blender, we place a marker (hence the name) at positions where we want to view the scene.  Blender exports these markers, and we read the marker positions using piRead(). The marker nodes are placed in the asset tree so we can later find a camera position for rendering.
+
+```
+>> piAssetCreate('type','marker')
+
+ans = 
+
+  struct with fields:
+
+               type: 'marker'
+               name: 'marker'
+               size: [1×1 struct]
+              scale: [1 1 1]
+        translation: [0 0 0]
+           rotation: [4×3 double]
+    concattransform: []
+             motion: []
+
+>> 
+```
 
