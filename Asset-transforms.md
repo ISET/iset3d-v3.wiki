@@ -20,7 +20,7 @@ The cube is defined by its six sides that are each defined in the leaf of a tree
 <img src="https://github.com/isetcam/iset3d/wiki/images/treeCubeObject.png" width="557" height="444">
 </p>
 
-Clicking on one of the nodes in the image brought up by `thisR.show` will print the node struct into your command window.  For example, here is the result of clicking on the Cube_B node
+Clicking on one of the nodes in the image prints the node struct into your command window.  Here is the result of clicking on the 0003ID_Cube_B node
 
 ```
 --------Selected Node-----------
@@ -37,11 +37,11 @@ Clicking on one of the nodes in the image brought up by `thisR.show` will print 
          transorder: 'TRS'
 ```
 
-To read the node from the tree, you can use this command
+We can read the node from the tree with a thisR.get() command.  To read a node, we can use either the whole name - including the ID - or just the part of the name after the 'XXXXID_' string.
 
 ```
-assetName = 'Cube_B';    % Notice that this is the part after the XXXXID_ component of the name.
-thisNode = thisR.get('asset',assetName);
+nodeName = 'Cube_B';    % Notice that this is the part after the XXXXID_ component of the name.
+thisNode = thisR.get('asset',nodeName);
 ```
 
 Please notice that the name of the node was specified WITHOUT using the ID.  The value of the ID of the node change as we edit the recipe.  But the part after the ID should say the same.
