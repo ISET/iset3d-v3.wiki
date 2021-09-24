@@ -58,6 +58,23 @@ ans =
 
 >> 
 ```
+Or
+```
+>> piAssetCreate('type','object')
+
+ans = 
+
+  struct with fields:
+
+               type: 'object'
+               name: 'object'
+    mediumInterface: []
+           material: []
+              shape: []
+              index: []
+
+>> 
+```
 
 ## The marker node
 
