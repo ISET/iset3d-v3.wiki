@@ -12,7 +12,7 @@ The tree representing a scene has four types of nodes (see piAssetCreate).  Thes
 
 We use the methods in @tree to modify and search through the assets.
 
-## Asset naming
+## Node naming
 
 We use some standard conventions to name the nodes in the tree.
 
@@ -36,7 +36,7 @@ A **branch node** that contains the transforms applied to all of these objects m
 
 Lights and marker nodes are leaves of the three.  
 
-## The node structs
+## Node structs
 
 You can see what is in a node struct by running piAssetCreate.  For example
 
