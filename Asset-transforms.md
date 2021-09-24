@@ -8,13 +8,34 @@ For a tutorial script on using transforms see t_piIntro_transforms.m
 
 (The examples here follow the script t_piIntro_transforms.)
 
-Here is an example of a branch node that specifies the transformations that will be applied to a cube.  The cube is defined by its six sides.  So underneath this branch node there are 6 different object nodes.  We can see the simple organization of the asset true for this colored cube using the command `**thisR.show;**`
+We are working with a very simple scene of a colored cube. `thisR = piRecipeDefault('scene name','coloredCube');`
+
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/sceneColoredCube.png" width="500" height="281">
+</p>
+
+The cube is defined by its six sides that are each defined in the leaf of a tree.  The 6 sides are all underneath a branch node. We can visualize the tree organization with the command `thisR.show;`
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/treeCubeObject.png" width="500" height="281">
 </p>
 
-General comments.  Define the entries and the cell arrays in the node.
+Clicking on one of the nodes in the image brought up by thisR.show will print the node struct into your command window.  For example, here is the result of clicking on the Cube_B node
+
+```
+--------Selected Node-----------
+  struct with fields:
+
+               type: 'branch'
+               name: '0003ID_Cube_B'
+               size: [1×1 struct]
+              scale: {[1.0000 1.0000 1.0000]}
+        translation: {[3×1 double]}
+           rotation: {[4×3 double]}
+    concattransform: []
+             motion: []
+         transorder: 'TRS'
+```
 
 ### Translations
 
