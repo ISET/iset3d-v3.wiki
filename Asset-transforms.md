@@ -1,13 +1,20 @@
+## Asset transforms
 
-Relative and world coordinates.
+The asset tree includes definitions of the shapes and the transforms that position, rotate, and scale these shapes.  The information about the transformations is contained in the 'branch' nodes of the tree.  The transformations specified in each branch node apply to all of the objects beneath that branch node in the tree.
 
-Rotations and translations.
+## Transform node structs
 
-Not clear the rest below here is still relevant.
+General comments.  Define the entries and the cell arrays in the node.
 
-* In which we explain TL's new methods for finding and editing objects within a scene. Maybe we can illustrate with the teapot-area-light example.
+### Translations
 
-* The texture stuff is super useful, too. See the script example
+### Rotations 
 
-* We are considering always writing an #include command for the WorldBegin/WorldEnd content.  This may save us a lot of space and time when we rendered with multiple camera positions.  The World can be big, and this method would allow us to only write it once rather than copy it for every camera view.
+### Scale
+
+### Sequencing the operations
+
+
+
+
 
