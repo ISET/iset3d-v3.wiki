@@ -16,7 +16,7 @@ We use the methods in @tree to modify and search through the assets.
 
 We use some standard conventions to name the nodes in the tree.
 
-A branch node that contains the transforms will have a name like this:
+A ** branch node** that contains the transforms will have a name like this:
 
     XXXXID_nodeName_B
 
@@ -24,11 +24,14 @@ The name has four digits (e.g., 0031) followed by the string 'ID'.  The four dig
 
 Following the underscore, there is a name that tells us something about the object the transforms will be applied to. Then '_B' at the end indicates that this is a branch node, not a leaf that would represent the data in a shape.
 
-Object nodes represent the shape.  They have 
-%
-%   XXXXID_YYY_nodeName_O
-%
-% The same ID numbering.  But there is an extra three-digit number (YYY) 
-% that says which part this is within the node name.  So the top might
-% be car, and the car might have 001_car, 002_car, ... and so forth.
-% 
+**Object nodes** represent the shape.  They have this format
+
+    XXXXID_YYY_nodeName_O
+
+The four digits and 'ID' are the same. The object nodes have an extra three-digit number (YYY) that describes how this shape might be part of a bigger object. For example, the branch with the transforms might contain several components that are all part of a car.  In that case the **YYY_nodeName** part of the name might look like this
+
+    001_windshield, 002_tire, 003_trunk ...
+
+The branch with the transforms might have the name 0012ID_Ford_B
+
+
