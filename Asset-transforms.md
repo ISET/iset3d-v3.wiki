@@ -46,6 +46,10 @@ thisNode = thisR.get('asset',nodeName);
 
 Please notice that the name of the node was specified WITHOUT using the ID.  The value of the ID of the node change as we edit the recipe.  But the part after the ID should say the same.
 
+The branch nodes containing the transforms specify multiple translations, rotations and scales.  The parameters for each of these is stored in a cell array with the corresponding name.
+
+The nodes also specify the order of these operations in the slot 'transorder'.  When we write out the PBRT file we read the transorder slot string and we write out the relevant transformation (S for scale, T for translate, R for rotate).   The first scale uses the parameters in the first cell array entry of scale, and so forth.  Just like you would do it.
+
 ### Translations
 
 ### Rotations 
