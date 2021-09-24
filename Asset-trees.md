@@ -12,7 +12,7 @@ The tree representing a scene has four types of nodes (see piAssetCreate).  Thes
 
 We use the methods in @tree to modify and search through the assets.
 
-## Asset names
+## Asset naming
 
 We use some standard conventions to name the nodes in the tree.
 
