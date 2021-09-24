@@ -61,9 +61,9 @@ ans =
 
 ## The marker node
 
-This is a special construct that we use in combination with creating scenes from Blender.
+This is a special construct that we use in combination with Blender.
 
-When we are in Blender, we place a marker (hence the name) at positions where we want to view the scene.  Blender exports these markers, and we read the marker positions using piRead(). The marker nodes are placed in the asset tree so we can later find a camera position for rendering.
+When we are designing a scene in Blender, we place a Blender marker (hence the name) at positions we want to remember, say for later viewing the scene.  Blender exports these markers, and we read the marker positions and put them in the asset tree using piRead(). We can later find these positions and place the PBRT camera there to render.
 
 ```
 >> piAssetCreate('type','marker')
