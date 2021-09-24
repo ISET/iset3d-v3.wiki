@@ -17,7 +17,7 @@ We are working with a very simple scene of a colored cube. `thisR = piRecipeDefa
 The cube is defined by its six sides that are each defined in the leaf of a tree.  The 6 sides are all underneath a branch node. We can visualize the tree organization with the command `thisR.show;`
 
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/treeCubeObject.png" width="500" height="281">
+<img src="https://github.com/isetcam/iset3d/wiki/images/treeCubeObject.png" width="557" height="444">
 </p>
 
 Clicking on one of the nodes in the image brought up by thisR.show will print the node struct into your command window.  For example, here is the result of clicking on the Cube_B node
