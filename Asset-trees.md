@@ -1,7 +1,7 @@
 
 ## Assets are represented in a tree class
 
-The set of objects (shapes) and the transformations applied to those objects are stored in a tree.  The @tree methods are part of the ISET3d distribution.
+The set of objects (shapes) and the transformations applied to those objects are stored in a tree.  The [@tree methods](https://github.com/ISET/iset3d/tree/master/external/matlab-tree) are part of the ISET3d distribution.
 
 The tree representing a scene has four types of nodes (see piAssetCreate).  These are
 
