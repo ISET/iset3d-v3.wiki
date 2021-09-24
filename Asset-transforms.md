@@ -10,7 +10,9 @@ For a tutorial script on using transforms see t_piIntro_transforms.m
 
 Here is an example of a branch node that specifies the transformations that will be applied to a cube.  The cube is defined by its six sides.  So underneath this branch node there are 6 different object nodes.
 
-
+<p align="center">
+<img src="https://github.com/isetcam/iset3d/wiki/images/treeCubeObject.png" width="500" height="281">
+</p>
 
 
 General comments.  Define the entries and the cell arrays in the node.
