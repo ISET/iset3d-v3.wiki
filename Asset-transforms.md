@@ -11,7 +11,7 @@ For a tutorial script on using transforms see t_piIntro_transforms.m
 We are working with a very simple scene of a colored cube. `thisR = piRecipeDefault('scene name','coloredCube');`
 
 <p align="center">
-<img src="https://github.com/isetcam/iset3d/wiki/images/sceneColoredCube.png" width="500" height="281">
+<img src="https://github.com/isetcam/iset3d/wiki/images/sceneColoredCube.png" width="765" height="498">
 </p>
 
 The cube is defined by its six sides that are each defined in the leaf of a tree.  The 6 sides are all underneath a branch node. We can visualize the tree organization with the command `thisR.show;`
