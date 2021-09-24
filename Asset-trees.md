@@ -12,6 +12,14 @@ The tree representing a scene has four types of nodes (see piAssetCreate).  Thes
 
 We use the methods in @tree to modify and search through the assets.
 
+## Node concepts
+
+All of the scenes have a root node that is just a placeholder - we need to start somewhere. 
+
+In general the object nodes are the leafs of the tree.  Above each object node is a 'branch' node that describes the transform that will be applied to the object.  (The next section of this wiki page describes how to use these transforms.)
+
+We illustrate more examples of asset trees (meaning transforms and objects) [in this page](Asset_tree_examples).
+
 ## Node naming
 
 We use some standard conventions to name the nodes in the tree.
