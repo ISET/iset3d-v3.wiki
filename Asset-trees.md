@@ -18,7 +18,7 @@ We use some standard conventions to name the nodes in the tree.
 
 A branch node that contains the transforms will have a name like this:
 
-   XXXXID_nodeName_B
+    XXXXID_nodeName_B
 
 The name has four digits (e.g., 0031) followed by the string 'ID'.  The four digits are the node number in the tree. 
 
