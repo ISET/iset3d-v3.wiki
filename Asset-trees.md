@@ -17,11 +17,11 @@ We use the methods in @tree to modify and search through the assets.
 
 ## Nodes
 
-All of the scenes have a root node. The root is just a placeholder - we need to start somewhere. 
+Asset trees all start with a root node that is just a reliable placeholder. 
 
 The object nodes are the leafs of the tree - there are no nodes below an object.  The parent node of an object node is a 'branch node' that describes the geometric transform that will be applied to the object.  (See the [asset transform page](Asset_transforms).)
 
-The tree structure is simple, consisting of two cell arrays. Here is a very simple asset tree.
+The tree structure in the assets slot is simple, consisting of two cell arrays. Here is a very simple asset tree.
 
 ```
 >> thisR.assets
@@ -33,13 +33,13 @@ ans =
       Node: {3×1 cell}
     Parent: [3×1 double]
 ```
-This tree has only three nodes.  Each node has a Parent, which is no more than an integer that indicates which node is its parent.
+The @tree class assigns each Node an ID, which is simply the index of the node in the tree. This tree has three nodes; each has a Parent. The Parent is an integer that is the ID of its parent node. 
 
 We illustrate examples of [asset trees in this page](Asset_tree_examples).
 
 ## Node naming
 
-We use certain conventions to name the nodes in the tree.  First, every node has an ID.  The ID is used by the @tree class.  It only refers to the index of the node in the list of assets.
+Nodes in the tree have names. ISET3d uses a naming convention for the nodes.
 
 A **branch node** that contains the transforms will have a name like this
 
@@ -47,23 +47,25 @@ A **branch node** that contains the transforms will have a name like this
 
 The name has four digits (e.g., 0031) followed by the string 'ID'.  The four digits are the node number in the @tree. 
 
-Following the underscore, the nodeName tells us something about the object the transforms will be applied to. The '_B' at the end indicates that this is a branch node, not a leaf of the tree.  The redundancy in the naming is something we are not really proud of.
+Following the underscore, the nodeName tells us something about the object that is the target of the transforms. The '_B' at the end indicates that this is a branch node, not a leaf of the tree (object node).  The redundancy encoded in the naming makes our lives as programmers simpler, though it is not something we are proud of.
 
-**Object nodes** represent the shapes. They are the leafs of the tree. They have this format
+**Object nodes** represent the shapes and materials. They are the leafs of the tree. They have this format
 
     XXXXID_YYY_nodeName_O
 
-The four digits and 'ID' are the same. The object nodes have an extra three-digit number (YYY) that describes how this shape might be part of a bigger object. For example, the branch with the transforms might contain several components that are all part of a car.  In that case the **YYY_nodeName** part of the name might look like this
+The four digits and 'ID' are the same as for branches. The object nodes have an extra three-digit number (YYY) that describes how this shape might be part of a bigger object. For example, a branch might contain several objects that are all part of a car (tire, windshield, trunk ...).  The **YYY_nodeName** part of the name might look like this
 
     001_fordCar, 002_fordCar, 003_fordCar ...
 
-A **branch node** that contains the transforms applied to all of these objects might have the name 0012ID_fordCar_B.  This convention arises because of the way Blender exports information.  Once you read in the assets to an ISET3d @recipe, it is possible to rename the object nodes, without serious problems.  You must preserve the ID, but you can change the (YYY_nodeName) part to be anything.
+A **branch node** that transforms all of these parts might have the name 0012ID_fordCar_B.  This convention arises because of the way we are working with Blender.  
 
-Lights and marker nodes are leaves of the three.  
+Once you read assets into an ISET3d @recipe, it is possible to rename the object nodes.  You must preserve the ID, but you can change the (YYY_nodeName) part to be anything.
+
+Lights and marker nodes are also leaves of the three.  
 
 ## Node structs
 
-You can see what is in a node struct by running piAssetCreate.  For example
+You can see the slots in a node struct by running piAssetCreate.  For example
 
 ```
 >> piAssetCreate('type','branch')
