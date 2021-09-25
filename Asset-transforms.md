@@ -96,11 +96,22 @@ To print a list of the positions and other object properties use `thisR.show('ob
     0009ID_006_Cube_O    {'CyanMaterial'  }    {'0.41 -0.11 3.06'}    {'0.65 0.00 0.65'}
 ```
 
-### Rotations 
+### Rotations
+
+Rotations are applied to an object in its own coordinate frame.  The rotation angles are specified in degrees (positive is counter clockwise).
+
+    thisR.set('node', thisNode.name, 'translate', [0 0 45]);  % X,Y,Z Units are deg
 
 ### Scale
 
+The scale transformation applies to all actions below this branch, meaning both the object size and the translation size.  It is best to have the scale be last because it applies to both size and translation.  That's how PBRT works.
+
+    thisR.set('node', thisNode.name, 'scale', [1.5 1.5 1.5]);  % X,Y,Z factors
+
 ### Sequencing the operations
+
+The node.transorder defines the sequence of transformations that will be printed in the PBRT file. 
+
 
 
 
