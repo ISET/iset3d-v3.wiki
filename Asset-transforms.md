@@ -1,5 +1,3 @@
-## Asset transforms
-
 The asset tree includes definitions of the shapes and the transforms that position, rotate, and scale these shapes.  The information about the transformations is contained in the 'branch' nodes of the tree.  The transformations specified in each branch node apply to all of the objects beneath that branch node in the tree.
 
 For a tutorial script on using transforms see t_piIntro_transforms.m
