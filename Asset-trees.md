@@ -3,26 +3,43 @@
 
 The set of objects (shapes) and the transformations applied to those objects are stored in a tree.  The [@tree methods](https://github.com/ISET/iset3d/tree/master/external/matlab-tree) are part of the ISET3d distribution.
 
-The tree representing a scene has four types of nodes (see piAssetCreate).  These are
+The tree representing a scene has four types of nodes (see piAssetCreate).  The two most important are
 
 * object - Represents the data in a shape, such as a car
 * branch - Represents the transforms that will be applied to everything below this node
-* light -  You guess
-* marker - An world coordinate we want to remember; usually to look up the camera position
+
+We also include two special types of nodes
+
+* light -  Yes, it represents information about a light source
+* marker - A world coordinate we want to remember; usually to store a useful camera position
 
 We use the methods in @tree to modify and search through the assets.
 
-## Node concepts
+## Nodes
 
-All of the scenes have a root node that is just a placeholder - we need to start somewhere. 
+All of the scenes have a root node. The root is just a placeholder - we need to start somewhere. 
 
-In general the object nodes are the leafs of the tree.  Above each object node is a 'branch' node that describes the transform that will be applied to the object.  (The next section of this wiki page describes how to use these transforms.)
+The object nodes are the leafs of the tree - there are no nodes below an object.  The parent node of an object node is a 'branch node' that describes the geometric transform that will be applied to the object.  (See the [asset transform page](Asset_transforms).)
 
-We illustrate more examples of asset trees (meaning transforms and objects) [in this page](Asset_tree_examples).
+The tree structure is simple, consisting of two cell arrays. Here is a very simple asset tree.
+
+```
+>> thisR.assets
+
+ans = 
+
+  tree with properties:
+
+      Node: {3×1 cell}
+    Parent: [3×1 double]
+```
+This tree has only three nodes.  Each node has a Parent, which is no more than an integer that indicates which node is its parent.
+
+We illustrate examples of [asset trees in this page](Asset_tree_examples).
 
 ## Node naming
 
-We use some standard conventions to name the nodes in the tree.
+We use certain conventions to name the nodes in the tree.  First, every node has an ID.  The ID is used by the @tree class.  It only refers to the index of the node in the list of assets.
 
 A **branch node** that contains the transforms will have a name like this
 
