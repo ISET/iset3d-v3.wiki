@@ -1,17 +1,30 @@
 * **tls_assets.mlx**
-* **t_assets.m**
 
-The livescript and script above contain many examples of reading and modifying the assets in a scene.  Please refer to those scripts for specific information.  Please note that t_
+The livescript contain many examples of reading and modifying the assets in a scene.
 
 ## Overview
 
-Assets refer to the meshes that represent objects in the scene.  A mesh might represent a car, or a part of car.  It might be a simple sphere, a table, a person, and so forth.  
+In ISET3d we represent that graphics assets (e.g., cars, buildings, bikes, lights) in a [matlab tree structure](https://github.com/ISET/iset3d/tree/master/external/matlab-tree).  The asset tree is stored within the rendering recipe in the slot **thisR.assets**.
 
-We represent the assets within the rendering recipe in the slot **thisR.assets**.  The assets are stored as a class tree.  Each tree has a root and all of the assets are stored under the root of the tree.
+Certain tree nodes contain information about the object shapes and materials (object nodes); other nodes contain information about the transformations that position, rotate, and scale these objects (branch nodes).  The object nodes are leaves on the tree, and the branch nodes are, well, branches. 
 
-The methods for managing the tree class are part of the ISET3d software (see the external/matlab-tree directory). The asset tree stores multiple Nodes and each Node also has a Parent. The nodes are of two types.  Some contain an asset itself (meaning information about its mesh and material properties).  These are the leafs.  Other nodes contain information about the position, rotation, and scale of the asset.  When we change some properties of an asset, say where it is in the scene, we do so by inserting a translation, rotation or scale node in the proper place within the asset tree.  When we change the material properties of an asset, we find the name of its material (stored in the leaf) and adjust the material representation.  The material representations are stored in a separate slot within the recipe (**thisR.materials**). 
+Typically an object, say a car or a building, is represented by a branch node that is the parent of one or several object nodes.  More complex organizations are possible.  It may be that the car as a whole has one branch node, and then the parts of the car can have their own separate branch nodes.
 
-There are a number of methods that specifically help visualize the asset tree.  You can see all of the asset slots and methods by typing thisR.assets<TAB>, as usual.  Those are described in separate wiki pages.  Two of particular help for visualization are thisR.assets.showUI and thisR.assets.show.  But note:  There are many methods and properties.
+## Asset management
+
+The methods for managing the assets in the @tree class are integrated into the ISET3d software. In general, you will be able to manage the material properties and transformations of an object using @recipe.set commands.  These commands adjust the parameters in the objet node itself or in the branch nodes above the object that control its position, orientation, and size.
+
+Many objects can have the same material - think of the pieces in a chess set.  The material representations are stored in a separate slot within the recipe (**thisR.materials**). We store the material name in the object node.  To change the material properties of an object, we find the name of its material (stored in the object node) and adjust the material representation (stored in thisR.materials).  
+
+## Understanding the asset tree
+
+You can see all of the asset data slots and asset methods by typing thisR.assets<TAB>. There are many methods and properties. To visualize the tree, it is helpful to use these commands
+
+    thisR.show('objects');
+    thisR.show;
+
+The first method prints out a list of the shapes, their positions, and properties.   The second method opens up an interactive window that you can use to see the tree organization.  Clicking on nodes in that window will print the node values into the command window.
+
 
 
 
