@@ -5,13 +5,13 @@ The set of objects (shapes) and the transformations applied to those objects are
 
 The tree representing a scene has four types of nodes (see piAssetCreate).  The two most important are
 
-* object - Represents the data in a shape, such as a car
-* branch - Represents the transforms that will be applied to everything below this node
+* **object** - Represents the data in a shape, such as a car
+* **branch** - Represents the transforms that will be applied to everything below this node
 
 We also include two special types of nodes
 
-* light -  Yes, it represents information about a light source
-* marker - A world coordinate we want to remember; usually to store a useful camera position
+* **light** -  Yes, it represents information about a light source
+* **marker** - A world coordinate we want to remember; usually to store a useful camera position
 
 We use the methods in @tree to modify and search through the assets.
 
