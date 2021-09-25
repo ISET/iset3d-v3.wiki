@@ -14,7 +14,7 @@ Simple objects might be a single object node. Some more complex objects, say a c
 
 ## Asset management
 
-The methods for managing the assets in the @tree class are integrated into the ISET3d software. In general, you will be able to manage the material properties and transformations of an object using @recipe.set commands.  These commands adjust the parameters in the objet node itself or in the branch nodes above the object that control its position, orientation, and size.
+Methods for managing the assets in the @tree class are integrated into the ISET3d software. In general, you will be able to manage the material properties and transformations of an object using @recipe.set commands.  These commands adjust the parameters in the objet node itself or in the branch nodes above the object that control its position, orientation, and size.
 
 Many objects can have the same material - think of the pieces in a chess set.  The material representations are stored in a separate slot within the recipe (**thisR.materials**). We store the material name in the object node.  To change the material properties of an object, we find the name of its material (stored in the object node) and adjust the material representation (stored in thisR.materials).  
 
