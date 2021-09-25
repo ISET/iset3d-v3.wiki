@@ -2,9 +2,9 @@
 
 The livescript contain many examples of reading and modifying the assets in a scene.
 
-## Overview
+***
 
-In ISET3d we represent that graphics assets (e.g., cars, buildings, bikes, lights) in a [matlab tree structure](https://github.com/ISET/iset3d/tree/master/external/matlab-tree).  The asset tree is stored within the rendering recipe in the slot **thisR.assets**.
+ISET3d represents graphics assets (e.g., cars, buildings, bikes, lights) in a [matlab tree structure](https://github.com/ISET/iset3d/tree/master/external/matlab-tree).  The asset tree is stored within the rendering recipe in the slot **thisR.assets**.
 
 Certain tree nodes contain information about the object shapes and materials (object nodes); other nodes contain information about the transformations that position, rotate, and scale these objects (branch nodes).  The object nodes are leaves on the tree, and the branch nodes are, well, branches. 
 
