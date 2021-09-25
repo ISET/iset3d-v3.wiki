@@ -16,7 +16,7 @@ The methods for managing the assets in the @tree class are integrated into the I
 
 Many objects can have the same material - think of the pieces in a chess set.  The material representations are stored in a separate slot within the recipe (**thisR.materials**). We store the material name in the object node.  To change the material properties of an object, we find the name of its material (stored in the object node) and adjust the material representation (stored in thisR.materials).  
 
-## Understanding the asset tree
+## Visualizing the asset tree
 
 You can see all of the asset data slots and asset methods by typing thisR.assets<TAB>. There are many methods and properties. To visualize the tree, it is helpful to use these commands
 
