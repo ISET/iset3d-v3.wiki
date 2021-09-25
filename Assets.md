@@ -6,9 +6,11 @@ The livescript contain many examples of reading and modifying the assets in a sc
 
 ISET3d represents graphics assets (e.g., cars, buildings, bikes, lights) in a [matlab tree structure](https://github.com/ISET/iset3d/tree/master/external/matlab-tree).  The asset tree is stored within the rendering recipe in the slot **thisR.assets**.
 
-Certain tree nodes contain information about the object shapes and materials (object nodes); other nodes contain information about the transformations that position, rotate, and scale these objects (branch nodes).  The object nodes are leaves on the tree, and the branch nodes are, well, branches. 
+Certain tree nodes contain information about object shapes and materials (object nodes); other nodes contain information about the transformations that position, rotate, and scale these objects (branch nodes).  The object nodes are leaves of the tree, the branch nodes are, well, branches. 
 
-Typically an object, say a car or a building, is represented by a branch node that is the parent of one or several object nodes.  More complex organizations are possible.  It may be that the car as a whole has one branch node, and then the parts of the car can have their own separate branch nodes.
+Simple objects might be a single object node. Some more complex objects, say a car or a building, might be defined by several object nodes.  The Parent node of these object nodes is a branch node.  The tree organization can be as simple as a single object node and single branch.  Or, a car may have multiple nodes that all share one branch node.  Or, each car part may have its own branch node, and then another node will be the parent to each of those.
+
+> ( Good place for a picture)
 
 ## Asset management
 
