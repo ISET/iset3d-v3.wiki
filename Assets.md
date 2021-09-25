@@ -22,7 +22,7 @@ You can see all of the asset data slots and asset methods by typing thisR.assets
 
     thisR.show('objects');
     thisR.show;
-    thisR.print;
+    thisR.assets.print;
 
 The first method prints out a list of the shapes, their positions, and properties.   The second method opens up an interactive window that you can use to see the tree organization.  Clicking on nodes in that window will print the node values into the command window. The third method prints a tree representation in the command window.
 
