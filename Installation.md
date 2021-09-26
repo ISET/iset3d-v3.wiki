@@ -6,7 +6,7 @@ N.B. We have started an installation for [ISET3D-V4](ISET3d-V4).  We expect to t
 
 ### Matlab
 
-We think we only rely on Matlab's image processing toolbox.  (To check!)
+ISET3d relies on Matlab's image processing toolbox and signal processiing toolbox.
 
 ### Docker
 To render, you must be able to run docker commands on your computer. 
@@ -26,7 +26,7 @@ We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISE
 * **ISETCam** is downloaded using: ```git clone http://github.com/ISET/isetcam.git```
 * **ISETBio** is downloaded using: ```git clone https://github.com/isetbio/isetbio.git```
 
-ISET3d will not run when both are on your path. You can determine which is on your path using _ieCamOrBio_.
+ISET3d will not run when both are on your path. You can determine which is on your path using the ISET3d routine _ieCamOrBio_.
 
 ### JSONio
 The Remote Data Toolbox and possibly other portions of the code use Guillaume Flandin's code to read and write JSON files (JSONio).  You can install this toolbox using
@@ -41,15 +41,4 @@ The [ISETLens](https://github.com/ISET/isetlens/wiki) toolbox is used from time-
 ### Lightfield Toolbox
 
 Donald Dansereau has written a very useful [Lightfield Toolbox for Matlab](https://github.com/doda42/LFToolbox).  We are organizing our data to take advantage of Donald's work, and we typically clone his repository into the external/ directory.  We suggest that you use Donald's directory rather than the one placed on github by [Hazirbas](https://github.com/hazirbas).
-
-### Remote Data Toolbox (optional)
-
-> _The methods still work, but we may have a simpler solution relying on the Stanford Cardinal online resources.  See the the ISETCam function ieWebGet() for what we think will be the future method (DJC/BW)._
-
-The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is used to store large data files that are not appropriate for inclusion in the ISET3d or ISETCam github repositories. Most people will only need to use these two functions to download files stored on the cloud. 
-
-    piPBRTList;     % Returns the list of current scene names
-    piPBRTFetch("sceneName")
-
-We appear to be phasing out our use of this toolbox because it is somewhat brittle and complex to use.  The Remote Data Toolbox requires Java JDK/JRE to be installed. The most recent version does not seem to work with the version of Gradle used with the toolbox. If you run into gradle errors, try uninstalling your current version of JDK/JRE and install [version 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).  
 
