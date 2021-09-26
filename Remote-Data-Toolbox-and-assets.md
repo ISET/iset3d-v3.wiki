@@ -1,8 +1,6 @@
 ### Remote Data Toolbox (optional)
 
-(We are starting to move more towards Flywheel.)
-
-> _The methods still work, but we may have a simpler solution relying on the Stanford Cardinal online resources.  See the the ISETCam function ieWebGet() for what we think will be the future method (DJC/BW)._
+> _These methods still work, but we may have a simpler solution relying on the Stanford Cardinal online resources.  See the the ISETCam function ieWebGet() for what we think will be the future method (DJC/BW)._
 
 The [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) is used to store large data files that are not appropriate for inclusion in the ISET3d or ISETCam github repositories. Most people will only need to use these two functions to download files stored on the cloud. 
 
