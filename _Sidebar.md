@@ -18,7 +18,7 @@
 * [Textures](Textures)
 * [Lights](Lights)
 * [Rendering](Rendering)
-  * [Metadata](Rendering-pixel-labels)
+  * [Labeling](Rendering-pixel-labels)
 * [Scene data](Scene-overview)
    * [ISET3d scenes](Database-ISET3d)
    * [Driving scenes](Database-driving-scenes)
