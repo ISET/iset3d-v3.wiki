@@ -18,7 +18,6 @@
 * [Textures](Textures)
 * [Lights](Lights)
 * [Rendering](Rendering)
-  * [Depth](Rendering-depth)
   * [Metadata](Rendering-pixel-labels)
 * [Scene data](Scene-overview)
    * [ISET3d scenes](Database-ISET3d)
