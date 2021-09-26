@@ -1,8 +1,6 @@
-The **ISET3d** toolbox dependencies are here.  
+The **ISET3d** toolbox dependencies are described here.  
 
-Remember that ISET3d is designed to work with ISETCam and ISETBio.
-
-We have started an installation for [ISET3D-V4](ISET3d-V4).  But we aren't quite sure how that will settle yet.  
+N.B. We have started an installation for [ISET3D-V4](ISET3d-V4).  We expect to transition around February, 2022.
 
 # Required 
 
