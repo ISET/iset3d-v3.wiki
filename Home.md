@@ -23,12 +23,10 @@ When the recipe specifies pinhole optics, piRender returns a scene spectral radi
 
 We use the name space pi<X> for functions in this repository. The two letters refer to **P**BRT and **I**SET. (The original name of this repository was pbrt2iset).
 
-### Current information
+### Ongoing activities
 
-As of December 2020, we are still using PBRT Version 3 as the default throughout ISET3d.  We no longer support the V2 legacy functions.   
-
-We are now working on integrating the methods we added to PBRT V3 into PBRT V4. We are working to understand how we might take advantage of the new GPU features in the Docker environment and on Macs, which do not have NVidia GPUs.  Let us know if you want to help.
-
-We are reorganizing the representation of graphics objects (assets) in the Matlab code.  This work is well under-way in the _dev_ branch. We hope to merge that work into the master branch in April, 2021.
+* December 2020 - We are using PBRT Version 3 as the default throughout ISET3d.  We no longer support the V2 legacy functions.   
+* April 2021 - We reorganized the representation of graphics assets (objects and transformations) into a tree.
+* October 2021 - Led by Zhenyi Liu, we are moving from PBRT V3 to PBRT V4. We have a working version of that implementation;  our current research still uses V3. 
 
 
