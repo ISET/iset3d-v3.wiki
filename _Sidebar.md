@@ -35,6 +35,5 @@
     * [GCP replication](Cloud-replication)
 
 ***
-* [Examples](Examples)
 * [Notes](Notes)
 * [TODO](TODO)
