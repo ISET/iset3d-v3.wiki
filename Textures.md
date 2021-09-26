@@ -4,6 +4,6 @@
 
 ## Standard RGB textures
 
-## Controlling reflectance for texture maps
+## Controlling reflectance for RGB texture maps
 
-
+Basis function ideas with Zheng.
