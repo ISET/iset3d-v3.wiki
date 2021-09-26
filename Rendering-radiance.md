@@ -1,1 +1,0 @@
-Parameters for rendering radiance.  Explain how we set the mean level.  Also, difference between radiance and irradiance.
