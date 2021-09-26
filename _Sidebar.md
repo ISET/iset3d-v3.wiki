@@ -17,7 +17,6 @@
   * [Fluorescence](Materials-fluorescence)
 * [Textures](Textures)
 * [Lights](Lights)
-  * [Points, area, spot, skymap](Lights-types)
 * [Rendering](Rendering)
   * [Radiance](Rendering-radiance)
   * [Irradiance](Rendering-irradiance)
