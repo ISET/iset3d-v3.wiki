@@ -1,1 +1,0 @@
-Explain the different types of light sources.
