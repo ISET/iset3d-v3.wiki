@@ -1,5 +1,5 @@
-* We use the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) to store and retrieve PBRT scene files and their associated data.  These data sets are too large to store in the github repository.
-* To use the PBRT scene data on our site, install the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) and add it to your path. You do not need an account (the site is open for download).
+* We use the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) to store and retrieve some PBRT scene files and their associated data.  These data sets are too large to store in the github repository. We also use RDT for other data, but we are starting to shift to Flywheel.  All the really big stuff is already done using Flywheel.
+* To use the PBRT scene data on the Remote Data Toolbox site, install the [RemoteDataToolbox](https://github.com/isetbio/RemoteDataToolbox/wiki) and add it to your path. You do not need an account (the site is open for download).
 
 [Return to Assets Database](Asset-database-and-scenes)
 ***
