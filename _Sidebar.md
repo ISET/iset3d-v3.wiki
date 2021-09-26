@@ -16,7 +16,6 @@
   * [Spectral representations](Materials-wavelength)
   * [Fluorescence](Materials-fluorescence)
 * [Textures](Textures)
-  * [Spectral representations](Textures-wavelength)
 * [Lights](Lights)
   * [Points, area, spot](Lights-types)
   * [Skymaps](Lights-skymaps)
