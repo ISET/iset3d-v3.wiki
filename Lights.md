@@ -15,11 +15,10 @@ piLightCreate('list env lights');     % Lists the EXR files we have for environm
 
 ## Create
 
-### Environment
-Environmental lights (meaning they surround the whole scene and are far away) are on important class.
+### Environment (skymaps)
+Environmental lights (meaning they surround the whole scene and are far away) are an important class.
 
 ### Spot lights
-
 
 ## Add a light to a recipe
 
