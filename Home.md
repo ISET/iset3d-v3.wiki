@@ -5,7 +5,9 @@ The **ISET3d** repository contains methods to render PBRT files into **isetcam**
 <img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene.png" width="500" height="281">
 </p>
 
-We are developing this toolbox to enable vision scientists and engineers to work with quantitative graphics methods, specifying three-dimensional scenes with physical units.  Further, because these scenes are synthetic they can be labeled precisely and accurately, and thus be used for Machine Learning applications. The ability to create physically realistic complex scenes, with labels, that accurately represent natural scene properties (illumination, surface reflectance, multiple bounces) will advance science and engineering. 
+We are developing this toolbox to enable vision scientists and engineers to work with quantitative graphics methods, specifying three-dimensional scenes with physical units.  ISET3d is fully integrated with [ISETCam](https://github.com/isetcam/isetcam/wiki) and [ISETBio](https://github.com/isetbio/isetbio/wiki). Further, because these scenes are synthetic they can be labeled precisely and accurately, and thus be used for Machine Learning applications. 
+
+The ability to create physically realistic complex scenes, with labels, that accurately represent natural scene properties (illumination, surface reflectance, multiple bounces) will advance science and engineering. 
 
 A goal of the ISET3d software is to make the ideas clear. Computational efficiency is valuable, but a secondary concern.  Please let us know if you have a clearer way to implement an idea, or please propose a clarifying comment in the code or wiki.  Double thanks if you can speed up a calculation and still keep it clear!
 
