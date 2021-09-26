@@ -1,4 +1,4 @@
-[**t_piIntro_assetmotion**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_assetmotion.m).  
+[**t_assetsMotion**](https://github.com/ISET/iset3d/blob/master/tutorials/assets/t_assetsMotion.m).  
 
 
 ***
