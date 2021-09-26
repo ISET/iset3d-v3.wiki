@@ -18,8 +18,6 @@
 * [Textures](Textures)
 * [Lights](Lights)
 * [Rendering](Rendering)
-  * [Radiance](Rendering-radiance)
-  * [Irradiance](Rendering-irradiance)
   * [Depth](Rendering-depth)
   * [Metadata](Rendering-pixel-labels)
 * [Scene data](Scene-overview)
