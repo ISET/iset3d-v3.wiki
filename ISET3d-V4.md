@@ -38,7 +38,7 @@ For **Mac/Linux** or if you want to build the binaries on Windows: To build assi
 Note that even after installing Visual Studio cmake and make may not be in your path unless you launch a Terminal session from VS.
 On Linux 'make install' may require being launched with sudo.
 
-3. We need the proper version of OpenExr libraries.
+3. We need the proper version of OpenExr libraries. [NOTE: We are now using python bindings via OpenEXR. You'll need Python, the openexr package for python, and pyexr, which comes from the package OpenEXR. This is a work in progress, but avoids having to build the Matlab .mex binaries].
 
 NOTE: As of the current (:latest) version of the docker container it should be possible not to have to do anything directly with OpenEXR, as the needed functionality should be in the docker container. So we think this step is not currently necessary.
   
