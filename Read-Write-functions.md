@@ -1,7 +1,7 @@
-> The iset3D logical flow is 
-(a) read in the PBRT scene and its auxiliary files, 
-(b) specify the rendering parameters, and 
-(c) write out the PBRT scene with adjusted parameters into a directory that will be mounted and rendered by the docker container. 
+The iset3D logical flow is 
+>(a) read in the PBRT scene and its auxiliary files, 
+>(b) specify the rendering parameters, and 
+>(c) write out the PBRT scene with adjusted parameters into a directory that will be mounted and rendered by the docker container. 
 
 ## piRead 
 The piRead function takes the name of the PBRT scene file as input and returns a rendering recipe (@recipe) as output.  
