@@ -1,5 +1,5 @@
-* We are storing assets and scenes in two databases (Archiva and Flywheel)
-* We use Cinema4D to create quantitative assets (dimensions in meters, labeled components)
+* We are storing assets and scenes on public websites, Archiva, and Flywheel)
+* We use Cinema4D and Blender to create quantitative assets (dimensions in meters, labeled components)
 
 ***
 
