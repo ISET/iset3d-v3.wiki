@@ -1,1 +1,1 @@
-ISET3d was developed by ImageEval and Brian Wandell's [Vistalab group](https://vistalab.stanford.edu/) at [Stanford University](stanford.edu).
+ISET3d was originally developed by ImageEval and development is now led Brian Wandell's [Vistalab group](https://vistalab.stanford.edu/) at [Stanford University](stanford.edu), along with co-contributors from other research institutions and industry.
