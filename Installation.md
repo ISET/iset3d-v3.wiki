@@ -28,11 +28,6 @@ We use **ISET3d** with **ISETCam** (for engineers working with cameras) or **ISE
 
 ISET3d will not run when both are on your path. You can determine which is on your path using the ISET3d routine _ieCamOrBio_.
 
-### JSONio
-The Remote Data Toolbox and possibly other portions of the code use Guillaume Flandin's code to read and write JSON files (JSONio).  You can install this toolbox using
-
-    git clone https://github.com/gllmflndn/JSONio
-
 # Optional 
 
 ### ISETLens
