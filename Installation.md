@@ -13,7 +13,7 @@ To render, you must be able to run docker commands on your computer.
 
 [Docker installation instructions are here](https://docs.docker.com/).
 
-The tutorial ISET3d scripts automatically pull the correct docker container, as long as you have Docker installed and running on your machine. We are now relying PBRT version 3 as the default.  The Docker containers that we use can be downloaded from dockhub directly using the following command:
+The tutorial ISET3d scripts automatically pull the correct docker container, as long as you have Docker installed and running on your machine. We are now relying on PBRT version 3 as the default.  The Docker containers that we use can be downloaded from dockerhub directly using the following command:
 
     docker pull vistalab/pbrt-v3-spectral
 
