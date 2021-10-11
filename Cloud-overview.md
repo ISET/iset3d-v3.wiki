@@ -2,9 +2,13 @@
 * [Cloud computing](Cloud-compute) - Using kubernetes to compute at scale
 ***
 
-### Cloud data
+### Cloud data via ieWebGet
 
-We use the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) to download scenes from the cloud. You will have to add that toolbox to your path to download data from our site.  The key functon for downloading data from that site is piPBRTFetch().  See [Cloud data](Cloud-data) for more detailed information.
+Some common pbrt scenes (and other image assets) are stored on publically-accessible web servers. To make working with them easier, isetcam includes a wrapper function, ieWebGet, that knows how to find, download, and if needed unpack them into the data folder of iset3d (or of isetcam if appropriate). Most of our tutorials and scripts use this function already, so you can look at them for examples of pulling down scenes for yourself.
+
+### Cloud data via Remote Data Toolbox
+
+You can also use the [Remote Data Toolbox](https://github.com/isetbio/RemoteDataToolbox) to download scenes from the cloud. You will have to add that toolbox to your path to download data from our site.  The key functon for downloading data from that site is piPBRTFetch().  See [Cloud data](Cloud-data) for more detailed information.
 
 ### Cloud compute
 We have an interface in this repository that permits HB to upload his jobs and run them on a Kubernetes (k8s) cluster on GCP.  We plan to use the more general repository that ZL has built, [isetcloud](https://github.com/iset/isetcloud/wiki).
