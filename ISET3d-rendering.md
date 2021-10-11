@@ -7,11 +7,11 @@
 
 The **piWrite** and **piRender** functions are often executed in series.  The piWrite(thisR) command uses the information in the recipe to write the files PBRT will render. By default these files are written in the user's ISET3d/local directory. The location of these files is stored in the recipe itself. 
 
-The piRender(thisR) command invokes the Docker container that runs PBRT on these output files. The piRender command returns an ISETCam (ISETBio) struct or different types of metadata.  If the recipe includes a lens, the return will typically include an optical image of the irradiance at the film.  If the recipe uses a pinhole, the return will typically be a scene that defines the scene radiance.
+The piRender(thisR) command invokes the Docker container that runs PBRT on these output files. The piRender command returns an ISETCam (or ISETBio) struct or various types of metadata.  If the recipe includes a lens, the return will typically include an optical image of the irradiance at the film.  If the recipe uses a pinhole (denoted by the 'perspective' camera class), the return will typically be a scene that defines the scene radiance.
 
 This is a quick overview of how piRender command returns different types of radiance, irradiance, or metadata.  More information is provided in the [Rendering](Rendering) section of the wiki.
 
-## Radiance render type
+## Example: Rendering a Scene
 
 This example is a chess set that we found online.  We cannot parse the file. Still, we can read it in.  By default the camera is set to a 'perspective', which means a pinhole camera.  
 ```
@@ -43,7 +43,7 @@ sceneWindow(scene);
 
 ## Metadata render types
 
-By default, the piRender returns a scene and its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
+By default, piRender returns a scene and its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/depthMap.png" width="400" height="300">
@@ -53,7 +53,7 @@ Using the 'render type' keyword, piRender can be set to return different quantit
 ```
 piRender(thisR,'render type','radiance')
 piRender(thisR,'render type','both')
-piRender(thisR,'render type','illuminant')
+piRender(thisR,'render type','depth')
 piRender(thisR,'render type','illuminant')
 ```
 You can specify 'render type' as 'depth', or 'material'.  The first is a pixel map of the depth and the second is an image where each pixel is a label for the material type.
