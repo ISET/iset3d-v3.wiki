@@ -1,6 +1,6 @@
-**s_piReadRenderLookAt** - change the camera position and lookat direction
+**s_piReadRenderLookAt** -- Change the camera position and the direction it faces (aka lookat).
 
-Also, moving the camera and showing camera blur/shake ... in t_piIntroduction05 for the moment.  We might separate that out into a separate file.
+This script also illustrates moving the camera and showing camera blur/shake ... in t_piIntroduction05 for the moment.  We might separate that out into a separate file.
 
 ### Camera position and direction
 To adjust the position of the camera or the direction that it is looking towards, we vary the lookAt variable.  This type of code can be used to create a stereo pair.
