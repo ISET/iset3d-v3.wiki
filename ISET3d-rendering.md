@@ -1,9 +1,9 @@
-##Tutorials related to Rendering:
+## Tutorials related to Rendering:
 * t_piIntro_fisheyelens
 * t_piCamera
 
 ***
-##Introduction to Rendering with ISET3d
+## Introduction to Rendering with ISET3d
 
 The **piWrite** and **piRender** functions are often executed in series.  The piWrite(thisR) command uses the information in the recipe to write the files PBRT will render. By default these files are written in the user's ISET3d/local directory. The location of these files is stored in the recipe itself. 
 
