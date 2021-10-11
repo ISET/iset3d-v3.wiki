@@ -9,7 +9,7 @@ We are developing this toolbox to enable vision scientists and engineers to work
 ISET3d provides the ability to create physically-realistic complex scenes -- with labels -- that accurately represent natural scene properties (illumination, surface reflectance, multiple bounces) which we hope will advance science and engineering. 
 
 ISET3d is fully integrated with [ISETCam](https://github.com/isetcam/isetcam/wiki) and [ISETBio](https://github.com/isetbio/isetbio/wiki). 
-A goal of the whole ISET software collection, just as with PBRT, is to make the ideas clear. Computational efficiency is valuable, but a secondary concern.  
+A goal of the whole ISET software collection, just as with PBRT, is for the code to make the ideas clear. Computational efficiency is valuable, but a secondary concern.  
 
 [NOTE: Please let us know if you have a clearer way to implement an idea, or please propose a clarifying comment in the code or wiki.  Double thanks if you can speed up a calculation and still keep it clear!]
 
