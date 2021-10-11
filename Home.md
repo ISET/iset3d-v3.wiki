@@ -1,4 +1,4 @@
-The **ISET3d** repository contains code that allows Matlab users to render PBRT files into **isetcam** (or **isetbio**) scenes and optical images.  As an example here is a synthetic image rendered using ISET3d:
+The **ISET3d** repository is an imaging toolbox that contains code allowing Matlab users to render PBRT files into **isetcam** (or **isetbio**) scenes and optical images.  As an example here is a synthetic image rendered using ISET3d:
 
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/drivingScene.png" width="500" height="281">
