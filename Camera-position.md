@@ -28,6 +28,7 @@ The three ISETCam camera motion scenes, without the labels, that will appear in 
 ### Example: Stereo
 
 You can move the camera around.  This illustrates how to generate a stereo pair.
+(Asset code needs to be updated to new API)
 
 ```
 thisR = piRecipeDefault('scene name','SimpleScene');
