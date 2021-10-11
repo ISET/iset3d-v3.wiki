@@ -1,3 +1,5 @@
+An ISET3d recipe contains a PBRT scene (including assets, materials, lights, and textures). We provide ways to edit a recipe once it is created, by manipulating its various components. These tutorial scripts help show how to do it:
+
 * **t_materials.m**
 * **t_piIntro_assets.m**
 * **t_piIntro_materials.m**
