@@ -49,9 +49,9 @@ By default, the piRender returns a scene and its depth map.  You can plot the de
 
 Using the 'render type' keyword, piRender can be set to return different quantities. The default is ('both') which means radiance and depth.  Here are some other settings (check 'doc piRender' from time to time in case we update the function).
 ```
-piRender(thisR,'render type','radiance only')
+piRender(thisR,'render type','radiance')
 piRender(thisR,'render type','both')
-piRender(thisR,'render type','illuminant only')
+piRender(thisR,'render type','illuminant')
 piRender(thisR,'render type','illuminant')
 ```
 You can specify 'render type' as 'depth', or 'material'.  The first is a pixel map of the depth and the second is an image where each pixel is a label for the material type.
