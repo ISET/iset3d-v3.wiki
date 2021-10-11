@@ -43,20 +43,21 @@ sceneWindow(scene);
 
 ## Metadata render types
 
-By default, piRender returns a scene and its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
+By default, piRender returns both a scene and its depth map.  You can plot the depth map from the 'Plot' pulldown in the scene window or by running `scenePlot(scene,'depth map');`
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/depthMap.png" width="400" height="300">
 </p>
 
-Using the 'render type' keyword, piRender can be set to return different quantities. The default is ('both') which means radiance and depth.  Here are some other settings (check 'doc piRender' from time to time in case we update the function).
+Using the 'render type' keyword, piRender can be set to return different quantities. The default is ('both') which means radiance and depth.
+Here are some other settings (check 'doc piRender' from time to time in case we update the function).
 ```
 piRender(thisR,'render type','radiance')
 piRender(thisR,'render type','both')
 piRender(thisR,'render type','depth')
 piRender(thisR,'render type','illuminant')
 ```
-You can specify 'render type' as 'depth', or 'material'.  The first is a pixel map of the depth and the second is an image where each pixel is a label for the material type.
+You can also specify 'render type' as 'material' that returns an image where each pixel is a label for the material type.
 ```
 material = piRender(thisR,'render type','material');
 ieNewGraphWin;
@@ -68,7 +69,7 @@ imagesc(material); colormap(hsv); axis image
 </p>
 
 ## Irradiance 
-When you add a lens to the render recipe, the returned value describes the light falling on the sensor after passing through the lens.  This is the spectral irradiance at the sensor. Here is how we render the chess set scene with a fisheye lens.
+When you add a lens to the render recipe, the returned value describes the light falling on the sensor after passing through the lens (instead of the scene's radiance).  This is the spectral irradiance at the sensor. Here is how we render the chess set scene with a fisheye lens.
 
 ```
 lensfile = 'fisheye.87deg.6.0mm.json';
@@ -76,7 +77,7 @@ thisR.camera = piCameraCreate('omni','lensFile',lensfile);
 thisR.set('focus distance',0.45);
 thisR.set('film diagonal',10);
 thisR.set('aperture diameter',3);
-piWrite(thisR,'create materials',true);
+piWrite(thisR,'create materials',true); % needs to be updated
 
 oi = piRender(thisR,'render type','radiance');
 oiWindow(oi);
