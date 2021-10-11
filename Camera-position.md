@@ -46,7 +46,7 @@ thisR.set('camera',c);
 thisR.set('fov',35);
 
 %% Look at the blue stick figure
-blueStick = thisR.get('asset','figure_3m_O','world position');
+blueStick = thisR.get('asset','figure_3m_B','world position');
 to   = thisR.set('to',blueStick);
 
 piWrite(thisR); oi = piRender(thisR);
