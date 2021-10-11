@@ -13,7 +13,7 @@ A goal of the whole ISET software collection, just as with PBRT, is for the code
 
 [NOTE: Please let us know if you have a clearer way to implement an idea, or please propose a clarifying comment in the code or wiki.  Double thanks if you can speed up a calculation and still keep it clear!]
 
-We assume that **ISET3d** will be used as a toolbox (library) on the user's path; the user's project will be in a separate repository. 
+We assume that **ISET3d** will be used as a toolbox (library) and placed on the user's Matlab path. Users should keep their projects in a separate directory, and if you use git, into a separate repository. 
 
 ## Workflow
 
