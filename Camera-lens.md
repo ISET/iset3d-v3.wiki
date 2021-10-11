@@ -37,5 +37,5 @@ thisR.set('autofocus',true);
 
 ### Notes
 
-In 2019 we added significant functionality to the lens modeling. We added functionality for detailed modeling of certain aspherical lenses and microlenses (thanks Michael Mara!).  You can read much more about this in the [lightfield](Lightfield) section of this wiki.
+In 2019 we added significant functionality to the lens modeling. We added functionality for detailed modeling of certain aspherical lenses and microlenses (thanks Michael Mara!).  You can read much more about this in the [Lightfield](https://github.com/ISET/iset3d/wiki/Camera-lightfield) section of this wiki.
 
