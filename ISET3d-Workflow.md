@@ -1,11 +1,12 @@
-The purpose of **ISET3d** is to enable the user to programmatically control the parameters and rendering of PBRT files from within Matlab.
+The purpose of **ISET3d** is to enable the user to programmatically control the parameters and rendering of PBRT files from within Matlab. ISET3d relies heavily on the Recipe class. Recipes encapsulate PBRT scenes that have been read in, along with information about how they should be modified and then rendered through an optical system.
+
 The ISET3d workflow is:
 
 * Read a PBRT scene text file into an ISET3d recipe (piRead)
   [By convention we use thisR as the variable name for the current recipe. That's not required, but will help you understand the code and documentation.]
 * Inspect and edit the scene and asset properties (thisR.set/get)
 * Write out and render the recipe into a set of PBRT scene files (piWrite)
-* Render the files, returning ISETCam scene and oi structs of radiance, depth, labels, illumination (piRender)
+* Render the files, returning ISETCam scene and oi structs that can include radiance, depth, labels, illumination (piRender)
 
 The PBRT scene text file syntax and properties are readable and well-described in the PBRT Book. 
 
