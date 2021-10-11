@@ -1,0 +1,1 @@
+ISET3d was developed by ImageEval and Brian Wandell's Vistalab group at Stanford University.
