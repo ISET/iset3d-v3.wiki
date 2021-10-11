@@ -3,6 +3,9 @@
 
 ***
 
+### Getting Scenes via ieWebGet
+Some common pbrt scenes (and other image assets) are stored on publicly-accessible web servers. To make working with them easier, isetcam includes a wrapper function, ieWebGet, that knows how to find, download, and if needed unpack them into the data folder of iset3d (or of isetcam if appropriate). Most of our tutorials and scripts use this function already, so you can look at them for examples of pulling down scenes for yourself.
+
 ### Archiva database
 We store about 20 PBRT scenes on an Archiva webserver. Read about how to list and download these scene on the [Archiva database page](Archiva-database).   
 
