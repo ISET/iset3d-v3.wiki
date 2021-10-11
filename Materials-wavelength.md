@@ -1,10 +1,10 @@
-There are many materials in ISET3D with various properties. Sometimes it can be difficult to visualize how changing a property will change your scene. The purpose of this page is to expose you to 4 important materials (matte, uber, plastic, and glass) and explore their properties. Additionally, the two ways to change spectral properties of a material are shown: 
+There are many materials provided for you in ISET3D with various properties. Sometimes it can be difficult to visualize how changing a property will change your scene. Here we introduce you to 4 important materials (matte, uber, plastic, and glass) and explore their properties. Additionally, the two ways to change spectral properties of a material are shown: 
 1. Assigning RGB values
-2. Assigning Spectral Reflectance Values
+1. Assigning Spectral Reflectance Values
 
 This page uses images created in the tutorial [`t_materials_properties.m`](https://github.com/ISET/iset3d/blob/dev/tutorials/materials/t_materials_properties.m). More information about the properties each material type has can be found in the [`piMaterialCreate.m`](https://github.com/ISET/iset3d/blob/dev/utilities/material/piMaterialCreate.m) function. 
 
-A video supplement to this page can be found [here](https://youtu.be/-nUJBhDSeSk). 
+> A video supplement to this page can be found [here](https://youtu.be/-nUJBhDSeSk). 
 
 ## Background Information
 ### Reflections
