@@ -1,4 +1,5 @@
-## Tutorials related to Rendering:
+Relevant tutorials:
+
 * **t_piIntro_fisheyelens**
 * **t_piCamera**
 
