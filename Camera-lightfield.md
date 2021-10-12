@@ -76,7 +76,7 @@ if ~piDockerExists, piDockerConfig; end
 % Read the scene pbrt file
 % We organize the pbrt files with its includes (textures, brdfs, spds, geometry)
 % in a single directory.
-fname = fullfile(piRootPath,'data','teapot-area','teapot-area-light.pbrt');
+fname = fullfile(piRootPath,'data','V3','teapot','teapot-area-light.pbrt');
 if ~exist(fname,'file'), error('File not found'); end
 
 % Read the main scene pbrt file.  Return it as a recipe
