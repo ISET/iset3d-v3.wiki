@@ -1,8 +1,5 @@
-**s_piReadRenderLookAt** -- Change the camera position and the direction it faces (aka lookat).
 
-This script also illustrates moving the camera and showing camera blur/shake ... in t_piIntroduction05 for the moment.  We might separate that out into a separate file.
-
-### Camera position and direction
+## Camera position and direction
 To adjust the position of the camera or the direction that it is looking towards, we vary the lookAt variable.  This type of code can be used to create a stereo pair.
   
 ```
@@ -25,7 +22,7 @@ The three ISETCam camera motion scenes, without the labels, that will appear in 
 <img src="https://github.com/iset/iset3d/wiki/images/motioncamera.png" width="800" height="200">
 </p>
 
-### Example: Stereo
+## Example: Stereo
 
 You can move the camera around.  This illustrates how to generate a stereo pair.
 
