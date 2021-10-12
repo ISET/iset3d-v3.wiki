@@ -1,3 +1,9 @@
+* ** tls_Camera.mlx **
+* ** t_cameraPosition **
+
+Reading in a lens, adjusting the focal length, pointing the camera, and moving the camera are basic manipulations that are illustrated in these tutorial scripts.
+
+Each camera has a position ('from') and looks at a position ('to').  Further, there is a direction that points up ('up').  These three parameters are stored in the lookAt slot of the recipe.
 
 ## Camera position and direction
 To adjust the position of the camera or the direction that it is looking towards, we vary the lookAt variable.  This type of code can be used to create a stereo pair.
