@@ -2,9 +2,9 @@ Relevant tutorials:
 
 * **t_piIntro_start**
 
-***
-
 To get started quickly, we walk through **t_piIntro_start** in the sub-directory 'Introduction' of the tutorials folder. 
+
+***
 
 ## ISET3d recipe
 The most important ISET3d object is a rendering **recipe**, a Matlab class that has many different methods. The tutorial **t_piIntro_start** begins by calling **piRecipeDefault** to read a very simple scene, the sphere, and return a recipe (**thisR**).  (There are about 15 different scenes stored in the repository: ISET3d/data/V3).
