@@ -4,7 +4,7 @@
 PBRT renders scenes onto the film through a camera. There are four different types of cameras implemented in ISET3d.
 
 * perspective (also called 'pinhole' in the documentation)
-* omni - Elaboration of realistic that permits us to place microlenses on the sensor surface
+* omni - Elaboration of realistic that permits us to model certain aspherics and to place microlenses on the sensor surface
 * realistic - Basic camera model from PBRT
 * realisticEye (special case for the sceneEye class in ISETBio; models the human eye)
 
