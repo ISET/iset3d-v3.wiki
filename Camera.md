@@ -12,6 +12,3 @@ Normally for ISETCam/ISET3d we use either a pinhole camera or the omni camera.  
 
 To add a camera with a specific lens to the rendering recipe, we first create a camera piCameraCreate(), then specify its parameters, and finally add it to the recipe.  These actions are illustrated in the scripts.
 
-[Camera advanced](Camera-advanced)
-
-
