@@ -9,7 +9,7 @@ PBRT is left-handed co-ordinate system. The Z-axis is up.
 There are a variety of sources for PBRT scenes that can be used with ISET3d. Here are some of them:
 
 *   [ISET3d scenes](https://github.com/ISET/iset3d/wiki/Database-ISET3d)
-*   [Driving scenes](https://github.com/ISET/iset3d/wiki/Database-driving-scenes)
+*   [Driving scenes](https://github.com/ISET/iset3d/wiki/Database-driving-scenes) (currently require use of Flywheel)
 *   [Stanford database](https://github.com/ISET/iset3d/wiki/Database-Stanford)
 *   [Flywheel database](https://github.com/ISET/iset3d/wiki/Database-Flywheel)
 *   [Cinema4D](https://github.com/ISET/iset3d/wiki/Cinema4d)
