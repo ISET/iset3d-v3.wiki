@@ -38,7 +38,6 @@ To create an lens with the double Gauss lens and an array of 256 x 256 microlens
 
     docker run lenstool insertmicrolens dgauss.22deg.100.0mm.json 2elLens.json outputOfCombined.JSON <parameters>
 
-[This paper from Peter has some microlens dimensions](https://www.osapublishing.org/DirectPDFAccess/A259CD22-0533-36C3-A78BEACF0F37266C_196475/oe-18-6-5861.pdf?da=1&id=196475&seq=0&mobile=no)
 ***
 
 **s_piReadRenderLF** - Script illustrating how to build a light field camera simulation
