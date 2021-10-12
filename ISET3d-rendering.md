@@ -1,6 +1,6 @@
 ## Tutorials related to Rendering:
-* t_piIntro_fisheyelens
-* t_piCamera
+* **t_piIntro_fisheyelens**
+* **t_piCamera**
 
 ***
 ## Introduction to Rendering with ISET3d
