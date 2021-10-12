@@ -51,22 +51,22 @@ To create a lens with the double Gauss lens and an array of 256 x 256 microlense
 
 Specifying these additional parameters creates a light field camera (implicitly).
 ```
-    thisR.set('n microlens',[128 128]);
-    thisR.set('n subpixels',[7, 7]);
+thisR.set('n microlens',[128 128]);
+thisR.set('n subpixels',[7, 7]);
 ```
 The 'n microlens' parameter specifies the number of row/col microlenses (or pinholes) in the microlens array.  The 'n subpixels' parameter specifies the number of pixels illuminated by each microlens (or pinhole). Together, these parameters set the spatial sampling of the spectral irradiance.  
 
 It is possible to simulate either a pinhole or a microlens by setting this parameter.
 
 ```
-    thisR.set('microlens',1);   % Determines whether we are simulating a pinhole or lens
+thisR.set('microlens',1);   % Determines whether we are simulating a pinhole or lens
 ```
 
 The microlens f/# is set to bring the image into focus on the sensor/film plane, which is always XX mm behind the microlens array (we think).
 
 ### Creating a light field camera (better to go to the script)
 
-Initialize ISET, Docker, and load the teapot-area data into a recipe.
+Here we initialize ISET, Docker, and load the teapot-area data into a recipe:
 
 ```
 %% Set up ISET and Docker
