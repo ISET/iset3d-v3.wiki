@@ -96,7 +96,7 @@ thisR.set('light field film resolution',true);
 
 % Move the camera far enough away for a focus.
 thisR.set('object distance',35);   % I guess about 10 mm away because the scene is tiny
-thisR.set('autofocus',true);
+% Deprecated: thisR.set('autofocus',true);
 ```
 #### Render
 Rendering at this resolution can take 10 minutes or so on an older Mac
