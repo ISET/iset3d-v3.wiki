@@ -1,5 +1,5 @@
-* ** tls_Camera.mlx **
-* ** t_cameraPosition **
+* **tls_Camera.mlx**
+* **t_cameraPosition**
 
 Reading in a lens, adjusting the focal length, pointing the camera, and moving the camera are basic manipulations that are illustrated in these tutorial scripts.
 
