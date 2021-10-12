@@ -14,13 +14,15 @@ Download an ISET zip or mat-file file from the web.  The type of file   and th
 
 ### Key/val pairs:
 
-op:            The operation to perform {'fetch','read','list','browse'}                  (default: 'fetch')     
-resource type: 'pbrt', 'hyperspectral', 'multispectral', 'hdr'                  (default: 'pbrt')     
-resource name: File name of the remote file     
+```
+op:                 The operation to perform {'fetch','read','list','browse'}  (default: 'fetch')     
+resource type:      {'pbrt', 'hyperspectral', 'multispectral', 'hdr'}          (default: 'pbrt')     
+resource name:      File name of the remote file     
 remove temp files:  Remove local temp file (zip)     
-unzip:           :  Unzip the file     
-verbose          :  Print a report to the command window  Output      
+unzip:              Unzip the file     
+verbose             Print a report to the command window  Output      
 localFile:  Name of the local download file  
+```
 
 ## Description:
 
