@@ -40,7 +40,7 @@ To create an lens with the double Gauss lens and an array of 256 x 256 microlens
 
 ***
 
-**s_piReadRenderLF** - Script illustrating how to build a light field camera simulation
+**tls_cameraLightField.mlx** - Script illustrating how to build a light field camera simulation
 
 ***
 
