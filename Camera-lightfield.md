@@ -43,7 +43,7 @@ The lenstool takes an existing mainLens in JSON format and a definition of the m
 
     docker run lenstool insertmicrolens mainLens.JSON microLens.JSON outputOfCombined.JSON <parameters>
 
-To create an lens with the double Gauss lens and an array of 256 x 256 microlenses over the sensor surface, for example, we would use the command
+To create a lens with the double Gauss lens and an array of 256 x 256 microlenses over the sensor surface, for example, we would use the command
 
     docker run lenstool insertmicrolens dgauss.22deg.100.0mm.json 2elLens.json outputOfCombined.JSON <parameters>
 
