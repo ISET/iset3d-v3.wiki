@@ -1,4 +1,9 @@
-For microlens we need a version of pbrt-v3-spectral after May 31, 2019. 
+* **tls_cameraLightField.mlx** - Illustrates how to build a light field camera with microlenses
+
+We can simulate light field cameras based on a microlens array with multiple pixels behind each microlens.  This relies on the omni camera model and special tools for adding a microlens array to the lens model.
+
+## Creating microlens array
+
 We convert a normal lens file into a microlens file using the lenstool inside of the docker container.
 
 To see the options run
@@ -37,10 +42,6 @@ The lenstool takes an existing mainLens in JSON format and a definition of the m
 To create an lens with the double Gauss lens and an array of 256 x 256 microlenses over the sensor surface, for example, we would use the command
 
     docker run lenstool insertmicrolens dgauss.22deg.100.0mm.json 2elLens.json outputOfCombined.JSON <parameters>
-
-***
-
-**tls_cameraLightField.mlx** - Script illustrating how to build a light field camera simulation
 
 ***
 
