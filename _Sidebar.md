@@ -22,7 +22,7 @@
 * [Scene data](Scene-overview)
    * [ISET3d scenes](Database-ISET3d)
    * [Driving scenes](Database-driving-scenes)
-   * [Archiva and Stanford database](Database-Archiva)
+   * [Stanford database](Database-Stanford)
    * [Flywheel database](Database-Flywheel)
    * [Cinema4D](Cinema4d)
    * [Blender](Blender)
