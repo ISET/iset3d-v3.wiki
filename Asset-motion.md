@@ -1,6 +1,6 @@
 ## Relevant Tutorials
 
-** **t_assetsMotion** 
+* **t_assetsMotion** 
 
 
 ***
