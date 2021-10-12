@@ -1,1 +1,5 @@
-In which Dave Cardinal describes the piWebGet() functions and scenes.
+Download a resource from the Stanford web site  Synopsis    localFile = **ieWebGet**(varargin)  Brief description   Download an ISET zip or mat-file file from the web.  The type of file   and the remote file name define how to get the file.  Inputs   N/A  Key/val pairs   op:            The operation to perform {'fetch','read','list','browse'}                  (default: 'fetch')   resource type: 'pbrt', 'hyperspectral', 'multispectral', 'hdr'                  (default: 'pbrt')   resource name: File name of the remote file   remove temp files:  Remove local temp file (zip)   unzip:           :  Unzip the file   verbose          :  Print a report to the command window  Output    localFile:  Name of the local download file  Description    We store various data sets (resources) as zip- and mat-files on the    Stanford resource, cardinal.stanford.edu/~SOMEONE.  This routine is a    gateway that allows us to download the files (using fetch).    The types of resources are listed above.  To see the names of the    resources, use the 'list' operation.
+
+See also
+
+webImageBrowser\_mlapp
