@@ -51,14 +51,14 @@ thisR.set('fov',35);
 blueStick = thisR.get('asset','figure_3m_B','world position');
 to   = thisR.set('to',blueStick);
 
-piWrite(thisR); oi = piRender(thisR);
+oi = piWRS(thisR);
 oiWindow(oi);
 oiSet(oi,'render flag','hdr');
 
 % Move the camera to the left
 from = thisR.get('from');
 thisR.set('from',from + [0.1 0 0]);
-piWrite(thisR); oi = piRender(thisR);
+oi = piWRS(thisR);
 oiWindow(oi);
 ```
 
