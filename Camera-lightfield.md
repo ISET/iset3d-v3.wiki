@@ -2,7 +2,7 @@
 
 We can simulate light field cameras based on a microlens array with multiple pixels behind each microlens.  This relies on the omni camera model and special tools for adding a microlens array to the lens model.
 
-## Creating microlens array
+## The microlens docker tool
 
 We convert a normal lens file into a microlens file using the lenstool inside of the docker container.
 
@@ -33,7 +33,7 @@ The 'convert' option converts old 'dat' format lens files to the newer 'JSON' fo
 
 The insertmicrolens adds an array of microlenses, as illustrated below.
 
-### Examples
+### Adding a microlens array to a lens file
 
 The lenstool takes an existing mainLens in JSON format and a definition of the microlens, which is usually quite simple such as a lens with a spherical and flat surface, and inserts the microlens definition into the imaging lens at multiple positions as defined by the parameters
 
@@ -58,7 +58,7 @@ It is possible to simulate either a pinhole or a microlens by setting this param
 
 The microlens f/# is set to bring the image into focus on the sensor/film plane, which is always XX mm behind the microlens array (we think).
 
-### Example
+### Creating a light field camera (better to go to the script)
 
 Initialize ISET, Docker, and load the teapot-area data into a recipe.
 
