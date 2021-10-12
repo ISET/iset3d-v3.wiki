@@ -1,5 +1,9 @@
+Relevant tutorials:
+
 * **t_piIntro_camera**
 * **tls_Camera.mlx**
+
+***
 
 PBRT renders scenes onto the film through a camera. There are four different types of cameras implemented in ISET3d.
 
