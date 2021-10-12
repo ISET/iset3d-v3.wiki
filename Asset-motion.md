@@ -1,4 +1,6 @@
-[**t_assetsMotion**](https://github.com/ISET/iset3d/blob/master/tutorials/assets/t_assetsMotion.m).  
+## Relevant Tutorials
+
+** **t_assetsMotion** 
 
 
 ***
