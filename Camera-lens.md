@@ -33,6 +33,6 @@ thisR.set('autofocus',true);
 
 [Lens Chromatic aberration](Lens-Chromatic-Aberration)
 
-[Lightfield camera](Lightfield)
+[Lightfield camera](Camera-lightfield)
 
 
