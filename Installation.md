@@ -1,6 +1,6 @@
 The **ISET3d** toolbox dependencies are described here.  
 
-N.B. We have started an installation for [ISET3D-V4](ISET3d-V4).  We expect to transition around February, 2022.
+N.B. We have started an installation for [ISET3d-v4](ISET3d-V4).  We expect to transition around February, 2022.
 
 # Required 
 
