@@ -1,4 +1,4 @@
-## Relevant Tutorials:
+## Relevant tutorials
 
 * **tls_Camera.mlx**
 * **t_cameraPosition**
