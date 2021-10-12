@@ -19,7 +19,7 @@
 * [Lights](Lights)
 * [Rendering](Rendering)
   * [Labeling](Rendering-pixel-labels)
-* [Scene data](Scene-overview)
+* [Scene data](Scene-data-overview)
    * [ISET3d scenes](Database-ISET3d)
    * [Driving scenes](Database-driving-scenes)
    * [Stanford database](Database-Stanford)
