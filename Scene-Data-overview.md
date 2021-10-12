@@ -1,8 +1,8 @@
 How we make and get scenes.
 
-### PBRT Coordinate frames
+### Note on PBRT Coordinate frames
 
-PBRT is left handed. Z is up.
+PBRT is left-handed co-ordinate system. The Z-axis is up.
 
 ## Getting Scenes
 
