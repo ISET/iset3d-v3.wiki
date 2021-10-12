@@ -30,18 +30,18 @@ The three ISETCam camera motion scenes, without the labels, that will appear in 
 
 ## Example: Stereo
 
-You can move the camera around.  This illustrates how to generate a stereo pair.
+You can adjust the camera position.  This code fragment illustrates how to generate a stereo pair.
 
 ```
 thisR = piRecipeDefault('scene name','SimpleScene');
 
-% Modify it here
+% Low resolution rendering poarameters
 thisR.set('film resolution',[200 150]);
 thisR.set('rays per pixel',64);
 thisR.set('fov',45);
 thisR.set('nbounces',5);
 
-% Instead of perspective (pinhole) let's put in a camera lens
+% Let's put in a camera lens
 lensname = 'dgauss.22deg.12.5mm.json';
 c = piCameraCreate('omni','lens file',lensname);
 thisR.set('camera',c);
@@ -56,8 +56,7 @@ oiWindow(oi);
 oiSet(oi,'render flag','hdr');
 
 % Move the camera to the left
-from = thisR.get('from');
-thisR.set('from',from + [0.1 0 0]);
+thisR = piCameraTranslate(thisR, 'xshift',0.2,'fromto','both');
 oi = piWRS(thisR);
 oiWindow(oi);
 ```
