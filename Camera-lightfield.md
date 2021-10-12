@@ -86,6 +86,7 @@ thisR = piRead(fname);
 Specifying how many microlenses and the number of sub-pixels behind each microlens. (Ask OVT about this issue).
 ```
 %% Modify the recipe for a light field camera
+%% Needs to be updated for v3!
 thisR.set('camera','light field');
 thisR.set('n microlens',[128 128]);
 thisR.set('n subpixels',[7, 7]);
@@ -96,7 +97,7 @@ thisR.set('light field film resolution',true);
 
 % Move the camera far enough away for a focus.
 thisR.set('object distance',35);   % I guess about 10 mm away because the scene is tiny
-% Deprecated: thisR.set('autofocus',true);
+thisR.set('autofocus',true);
 ```
 #### Render
 Rendering at this resolution can take 10 minutes or so on an older Mac
