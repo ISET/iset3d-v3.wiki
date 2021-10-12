@@ -1,12 +1,18 @@
+## Relevant tutorials
+
 * **s_piReadRenderLens** - renders with a lens and autofocus, generating an ISET optical image
-* [Lens file format](lens-description) 
-* To work with lenses beyond the minimal features implemented in **isetcam**, download the [**isetlens toolbox**](https://github.com/isetcam/isetlens/wiki)
-* TODO - setting focus and depth of field
-
-We link from there to [ISETlens](https://github.com/ISET/isetlens/wiki) also, where there are more Matlab based lens tools and some descriptions of the diffraction-limited algorithm we use in ISET3d.
-
+* **t_piIntro_lens** - Illustrates how to create a realistic camera to render an optical image.
 ***
-[**t_piIntro_lens**](https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro_lens.m).  Illustrates how to create a realistic camera to render an optical image.  This script uses the RDT to download the ChessSet.  It then loads in the lens (dgauss.22deg.50.0mm.dat) and renders three times with three different aperture sizes.  Notice that the small pawn on the right remains in focus.  As the lens aperture increases, the depth of field narrows.
+
+The [lens file format](lens-description) is a json file.
+* To work with lenses beyond the features implemented in **isetcam**, use the [isetlens toolbox](https://github.com/isetcam/isetlens/wiki)
+
+
+## Lens and depth of field
+
+Describes the t_piIntro_lens.  More words here.
+
+It loads in the lens (dgauss.22deg.50.0mm.dat) and renders three times with three different aperture sizes.  Notice that the small pawn on the right remains in focus.  As the lens aperture increases, the depth of field narrows.
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/depthOfField.png" width="780" height="150">
