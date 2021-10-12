@@ -1,7 +1,9 @@
-# Relevant Tutorials:
+## Relevant Tutorials:
 
 * **tls_Camera.mlx**
 * **t_cameraPosition**
+
+## Overview of Manipulating the Camera
 
 Reading in a lens, adjusting the focal length, pointing the camera, and moving the camera are basic manipulations that are illustrated in these tutorial scripts.
 
