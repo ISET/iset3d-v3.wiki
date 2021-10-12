@@ -1,7 +1,7 @@
 * [Introduction](Home)
 * [Installation](Installation)
 * [Workflow](ISET3d-workflow)
-  * [Quick start](ISET3d-starting)
+  * [Quick start](ISET3d-Quick-Start)
   * [Recipe editing](ISET3d-editing)
   * [Rendering](ISET3d-rendering)
 * [Camera](Camera)
