@@ -176,14 +176,14 @@ And then we change it to a mirror, shifting the camera position a little along t
 
 ```
 % Where is the sphere ...
-assetPosition = thisR.get('asset','Sphere_O','world position');
+assetPosition = thisR.get('asset','001_Sphere_O','world position');
 thisR.set('to',assetPosition);
 thisR.set('from',assetPosition + [0 100 -400]);  % Set the camera from position a little higher and closer
 
 mirrorName = 'mirror2';
 mirror = piMaterialCreate(mirrorName, 'type', 'mirror');
 thisR.set('material', 'add', mirror);
-thisR.set('asset', 'Sphere_O', 'material name', mirrorName);
+thisR.set('asset', '001_Sphere_O', 'material name', mirrorName);
 ```
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/material/mirrorSphere.png" width="512">
