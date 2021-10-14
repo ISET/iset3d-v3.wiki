@@ -165,7 +165,7 @@ After adding an environmental light, which creates the background image, and sca
 glassName = 'glass';
 glass = piMaterialCreate(glassName, 'type', 'glass');
 thisR.set('material', 'add', glass);
-thisR.set('asset', 'Sphere_O', 'material name', glassName);
+thisR.set('asset', '001_Sphere_O', 'material name', glassName);
 ```
 
 <p align="center">
