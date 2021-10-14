@@ -114,6 +114,12 @@ thisR.set('film resolution',[200 150]);
 thisR.set('rays per pixel',32);
 thisR.set('fov',45);
 thisR.set('nbounces',5);
+
+% Render
+piWrite(thisR);
+scene = piRender(thisR,'render type','radiance');
+scene = sceneSet(scene,'name',sprintf('Uber %s',sceneName));
+sceneWindow(scene);
 ```
 <p align="center">
 <img src="https://github.com/isetcam/iset3d/wiki/images/workflow/sphere.png" width="512">
