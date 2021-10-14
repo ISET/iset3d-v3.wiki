@@ -102,9 +102,13 @@ sceneName = 'sphere';
 thisR = piRecipeDefault('scene name',sceneName);
 % thisR = piLightAdd(thisR, 'type', 'point', 'camera coordinate', true);
 
-thisR = piLightAdd(thisR, 'type', 'distant', ...
-    'light spectrum', [9000 0.001],...
-    'camera coordinate', true);
+% Create an environmental light source (distant light) that is a 9K
+% blackbody radiator.
+distLight = piLightCreate('new dist light',...
+                            'type', 'distant',...
+                            'spd', [9000 0.001],...
+                            'cameracoordinate', true);
+thisR.set('light','add', distLight
 
 thisR.set('film resolution',[200 150]);
 thisR.set('rays per pixel',32);
