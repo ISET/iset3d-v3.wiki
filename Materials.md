@@ -10,7 +10,8 @@
 ***
 
 ## Material
-Each recipe has a slot where it stores a list of materials.
+Each recipe has a slot where it stores a list of materials. This page is a walkthrough of some of the code in t_piIntro_material.m. The tutorial contains additional code for rendering all the images shown here, as well as illustrating other attributes of materials.
+
 ```
 >> thisR.materials
 
