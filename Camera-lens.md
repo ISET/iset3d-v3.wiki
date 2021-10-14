@@ -9,9 +9,7 @@ The [lens file format](lens-description) is a json file.
 
 ## Lens and depth of field
 
-Describes the t_piIntro_lens.  More words here.
-
-It loads in the lens (dgauss.22deg.50.0mm.dat) and renders three times with three different aperture sizes.  Notice that the small pawn on the right remains in focus.  As the lens aperture increases, the depth of field narrows.
+The t_piIntro_lens creates an omni camera using the dgauss.22deg.50.0mm lens. The script renders the image.  You can try adjusting a lens parameter, such as the aperture, to achieve different effects.  The images below were rendered at high resolution with three different aperture sizes.  Notice that the small pawn on the right remains in focus.  As the lens aperture increases, the depth of field narrows.
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/depthOfField.png" width="780" height="150">
@@ -24,18 +22,13 @@ For more detail, paste the image into PowerPoint or Keynote.
 The lenses are stored in [data/lens](https://github.com/RenderToolbox/pbrt2ISET/tree/master/data/lens).  That directory includes both lens files and information about how their focal length varies with object distance.
 
 #### Set the focus
-For this particular case, we wanted to hold the focus on the pawn in the image
+To set the focus at a particular distance in the image you can use this type of call
 
-    thisR.set('focus distance',0.45);
+    thisR.set('focus distance',0.45); % meters
 
-We can also use autofocus to set up the camera distance
-```
-% We need to move the camera far enough away so we get a decent view.
-objDist = thisR.get('object distance');
-thisR.set('object distance',3.5*objDist);
-thisR.set('autofocus',true);
-```
+This is the distance to the pawn. The film distance is derived by PBRT from this parameter. 
 
+***
 [Lens Chromatic aberration](Lens-Chromatic-Aberration)
 
 [Lightfield camera](Camera-lightfield)
