@@ -1,7 +1,6 @@
 ## Relevant tutorials
 
-* **s_piReadRenderLens** - renders with a lens and autofocus, generating an ISET optical image
-* **t_piIntro_lens** - Illustrates how to create a realistic camera to render an optical image.
+* **t_piIntro_lens** - Illustrates how to create and modify parameters of an omni camera
 ***
 
 The [lens file format](lens-description) is a json file.
