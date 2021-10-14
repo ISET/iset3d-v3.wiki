@@ -143,6 +143,16 @@ spdRef = piMaterialCreateSPD(wave, reflectance);
 % Store the reflectance as the diffuse reflectance of the redMatte
 % material
 thisR.set('material', redMatte, 'kd value', spdRef);
+
+%% Set the material 
+assetName = '001_Sphere_O';
+thisR.set('asset',assetName,'material name',redMatte.name);
+
+%% Let's have a look
+piWrite(thisR);
+scene = piRender(thisR,'render type','radiance');
+scene = sceneSet(scene,'name',sprintf('Red %s',sceneName));
+sceneWindow(scene);
 ```
 
 <p align="center">
