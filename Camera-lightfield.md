@@ -1,8 +1,6 @@
 ## Relevant tutorials
 
-* [**tls_cameraLightField.mlx**](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/master/tutorials/camera/tls_cameraLightField.html) - Illustrates how to build a light field camera with microlenses
-
-(Currently also at: (http://stanford.edu/~wandell/data/tutorials/tls_cameraLightField.html)
+* [**tls_cameraLightField.mlx**](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/master/tutorials/camera/tls_cameraLightField.html) - Illustrates how to build a light field camera with microlenses.
 
 We can simulate light field cameras based on a microlens array with multiple pixels behind each microlens.  This relies on the omni camera model and special tools for adding a microlens array to the lens model.
 
