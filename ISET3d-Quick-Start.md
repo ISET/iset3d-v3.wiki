@@ -1,6 +1,6 @@
 ## Relevant tutorials
 
-* **t_piIntro_start**
+* [** t_piIntro.mlx](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/master/tutorials/camera/t_piIntro.html)
 
 To get started quickly, we walk through **t_piIntro_start** in the sub-directory 'Introduction' of the tutorials folder. 
 
