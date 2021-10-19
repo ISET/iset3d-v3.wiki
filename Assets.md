@@ -1,6 +1,6 @@
 ## Relevant tutorials
 
-* **tls_assets.mlx**
+* **tls_assets.mlx**(https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/master/tutorials/assets/t_assets.html)
 
 The livescript contain many examples of reading and modifying the assets in a scene.
 
