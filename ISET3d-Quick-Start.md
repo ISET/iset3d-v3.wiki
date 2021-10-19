@@ -2,7 +2,7 @@
 
 * [**t_piIntro.mlx**](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/master/tutorials/introduction/t_piIntro.html)
 
-To get started quickly, we walk through **t_piIntro_start** in the sub-directory 'Introduction' of the tutorials folder. 
+To get started quickly, walk through **t_piIntro* ** in the sub-directory 'Introduction' of the tutorials folder. 
 
 ***
 
