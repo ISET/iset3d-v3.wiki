@@ -6,7 +6,7 @@ N.B. We have started an installation for [ISET3d-v4](ISET3d-V4).  We expect to t
 
 ### Matlab
 
-ISET3d relies on Matlab's image processing toolbox and signal processiing toolbox.
+ISET3d relies on Matlab's image processing and signal processing toolboxes.
 
 ### Docker
 To render, you must be able to run docker commands on your computer. 
