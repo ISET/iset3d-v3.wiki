@@ -1,7 +1,7 @@
 ## Relevant tutorials
 
 * [**t_assets.mlx**](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/master/tutorials/assets/t_assets.html)
-* **t_piIntro_materials.m**
+* [**t_materials.mlx**](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/master/tutorials/materials/t_materials.html)
 
 An ISET3d recipe contains a PBRT scene (including assets, materials, lights, and textures). We provide ways to edit a recipe once it is created, by manipulating its various components. These tutorial scripts help show how to do it:
 
