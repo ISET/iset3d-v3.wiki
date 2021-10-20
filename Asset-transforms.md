@@ -4,9 +4,11 @@
 
 ***
 
-The nodes of the **asset tree** specify the object properties and the geometric transforms that position, rotate, and scale these objects. Generally, the objects are in the leafs of the tree while the transformations are in a branch node.  The branch node transforms apply to all of the objects beneath that node. 
+The nodes of the **asset tree** specify the object properties and the geometric transforms that translate, rotate, and scale these objects. Generally, the objects are in the leafs of the tree; the transformations are stored in a branch node.  The branch node can store multiple transformations of each type. 
 
-The information specified in a transform node is written into a PBRT file by piWrite.  Remember that the order of the transformations matters, most importantly the order of the scale transformations.  To help the user understand the impact of the transformations we hae added recipe.set() and recipe.get() methods that ask for the 'world position', which accounts for the combination of transformations.
+The combination of transforms is applied to all of the objects beneath that node in the order specified in the node. The information specified in a transform node is written into a PBRT file by piWrite.  Remember that the order of the transformations matters, most importantly the order of the scale transformations.  
+
+To help the user understand the impact of the transformations we hae added recipe.set() and recipe.get() methods that ask for the 'world position', which accounts for the combination of transformations.
 
 ## Transform node structs
 
