@@ -3,7 +3,7 @@ The purpose of **ISET3d** is to enable the user to programmatically control the 
 The ISET3d workflow is:
 
 * Read a PBRT scene text file into an ISET3d recipe (piRead)
-  [By convention we use **thisR** as the variable name for the current recipe.]
+  [By convention we use the variable name **thisR** for the current recipe.]
 * Inspect and edit the scene and asset properties (thisR.set/get)
 * Write out and render the recipe into a set of PBRT scene files (piWrite)
 * Render the files, returning ISETCam scene and oi structs that can include radiance, depth, labels, illumination (piRender)
