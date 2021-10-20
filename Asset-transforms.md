@@ -2,11 +2,11 @@
 
 * **t_piIntro_transforms.m**
 
-A tutorial script on using transforms; this page uses material from that script.
-
 ***
 
-The asset tree defines shapes and materials in object nodes, and transforms that position, rotate, and scale these shapes in branch nodes.  The transformations specified in each branch node apply to all of the objects beneath that branch node in the tree.
+The nodes of the **asset tree** specify the object properties and the geometric transforms that position, rotate, and scale these objects. Generally, the objects are in the leafs of the tree while the transformations are in a branch node.  The branch node transforms apply to all of the objects beneath that node. 
+
+The information specified in a transform node is written into a PBRT file by piWrite.  Remember that the order of the transformations matters, most importantly the order of the scale transformations.  To help the user understand the impact of the transformations we hae added recipe.set() and recipe.get() methods that ask for the 'world position', which accounts for the combination of transformations.
 
 ## Transform node structs
 
