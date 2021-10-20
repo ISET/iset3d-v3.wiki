@@ -4,15 +4,15 @@ The ISET3d workflow is:
 
 * Read a PBRT scene text file into an ISET3d recipe (piRead)
   [By convention we use the variable name **thisR** for the current recipe.]
-* Inspect and edit the scene and asset properties (thisR.set/get)
-* Write out and render the recipe into a set of PBRT scene files (piWrite)
+* Inspect and edit the scene and rendering properties (thisR.set/get)
+* Write the recipe into a set of PBRT scene files (piWrite)
 * Render the files, returning ISETCam scene and oi structs that can include radiance, depth, labels, illumination (piRender)
 
 The PBRT scene text file syntax and properties are readable and well-described in the PBRT Book. 
 
 ## Reading
 
-ISET3d processing starts by reading a scene file (text) using **piRead**. A wrapper function (piRecipeDefault) can be used to read in one of the 15 or so PBRT scenes that are stored in ISET3d (data/V3). The **piRead** function returns an **ISET3d recipe**.  The recipe is a Matlab class that contains information from the PBRT files. The user edits the recipe to adjust the rendering, geometry, material, and lighting parameters.
+ISET3d processing starts by reading a scene file (text) using **piRead**, returning a recipe that contains the information necessary to render the PBRT files. The user uses Matlab methods to edit the recipe, adjusting the rendering, geometry, material, and lighting parameters.
 
 The syntax of PBRT scenes is specified in the PBRT book. A simple PBRT scene file is **ISET3d/data/V3/sphere/sphere.pbrt**. 
 
@@ -31,23 +31,22 @@ WorldBegin
 WorldEnd
 ```
 
-This scene file contains information about the camera, rendering, and film. The file also contains Include calls to auxiliary files about the assets (sphere_geometry), materials and textures (sphere_materials).  Sometimes there is an Include about lights.  The Include files contain information that can be very large (geometry) or group specialized information that apply to the whole scene (materials, textures, and lights).
+This scene file contains information about the camera, rendering, and film. The file also Includes auxiliary files describing the assets (sphere_geometry), materials and textures (sphere_materials).  Sometimes there is an Include about lights.  The Include files contain information that can be very large (geometry) or information that applies to the whole scene (materials, textures, and lights).
 
 ### Limitations
-PBRT scenes files created in the wild can be very complex. Parsing these files to create their assets and other rendering parameters into a recipe is not straightforward. At this moment we can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). 
+PBRT scenes files created in the wild can be very complex. Parsing these files to create their assets and rendering parameters into a recipe is not straightforward. At this moment we can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). 
 
-We have a plan to significantly expand the range of PBRT scenes we read into recipes.  We plan use PBRT with the 'toply' option to read in the file.  In that case PBRT re-writes the original PBRT scene into a standard format.  We will parse the files that are written by the PBRT -toply option.  In this way, we should be able to load any file that PBRT can read and write out. This idea has some challenges for us, and the method is not yet implemented.  Thus, we can't be sure how well it will work.  Hope springs eternal.
+We have a plan to significantly expand the range of PBRT scenes we read into recipes.  Hope springs eternal.
 
 ## Editing
-
-The ISET3d representation of the information the PBRT scene files is contained in a Matlab class we call a **recipe**.  The recipe parameters specify the rendering, camera, sensor, assets, and material properties. The [Quick Start](ISET3d-starting) and related workflow sections provide information about how you can inspect and edit the recipe parameters.  We are trying to make all edits available via the set and get methods of the recipe.  If a recipe is thisR, the parameters can be revealed or edited using thisR.set(...) and thisR.get(...).
+ISET3d stores the information from the PBRT scene files in a Matlab class we call a **recipe**. The [Quick Start](ISET3d-starting) and related workflow sections provide information about how you can inspect and edit the recipe parameters.  We are trying to make all edits available via the thisR.set and thisR.get methods.
 
 ## Writing
 
-When the user is done editing, **piWrite** creates new versions of the original PBRT files but with the modified parameters.  These files are usually written out in the ISET3d local/ directory. The locations of these modified files are stored in the recipe.  These files will be rendered by the PBRT Docker container.  
+The function **piWrite** creates new versions of the original PBRT files with the modified parameters.  These files are usually written out in the ISET3d local/ directory. These files will be rendered.  
 
 ## Rendering
-The modified PBRT files in the ISET3d/local directory are rendered by **piRender**.  The piRender parameters specify the data to be returned, which can include radiance or irradiance, a depth, and metadata labels about the scene objects and materials. 
+The modified PBRT files in the ISET3d/local directory are rendered by **piRender**.  The piRender parameters specify the data to be returned, which can include radiance or irradiance, a depth map, and metadata labels about the scene objects and materials. 
 
 If the recipe includes a lens, then the returned data are irradiance in the format of an ISETCam optical image (oi).  If the recipe specifies a pinhole, then the returned data are radiance in the format of an ISETCam scene (scene).
 
