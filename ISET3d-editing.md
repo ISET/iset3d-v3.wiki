@@ -25,7 +25,7 @@ sceneWindow(scene);       % This is an ISETCam window
 
 The scene has a collection of assets - the human-like figures, the dark plane at the top, the red sphere. The assets and their transformations are stored in the recipe, and we can visualize the asset tree this way.
 
-    thisR.assets.show;
+    thisR.assets.print;
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleSceneAssets.png" width="650" >
@@ -60,7 +60,7 @@ piWrite(thisR); scene = piRender(thisR); sceneWindow(scene);
 Recipes have methods for editing the tree branches in many ways, including chopping and grafting on branches.
 
 ## Materials
-Each of the leaves of the tree represents an object.  The leaves have material and shapes encoded. The blue stick figure has a blue material, and we can change the color with a set.  First, we find the blue figure's material, and then we set it to a shade of green.
+The leaves of the tree always represent an object.  The objects have material and shapes. The blue stick figure has a blue material, and we can change the color with a set.  First, we find the blue figure's material, and then we set it to a shade of green.
 ```
 >> matName = thisR.get('asset','figure_3m_O','material name')
 matName =
