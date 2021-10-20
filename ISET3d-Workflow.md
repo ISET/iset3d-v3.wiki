@@ -10,6 +10,11 @@ The ISET3d workflow is:
 
 The PBRT scene text file syntax and properties are readable and well-described in the PBRT Book. 
 
+### Limitations
+PBRT scenes files created in the wild can be very complex. Parsing these files to create their assets and rendering parameters into a recipe is not straightforward. At this moment we can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). 
+
+We have a plan to significantly expand the range of PBRT scenes we read into recipes.  Hope springs eternal.
+
 ## Reading
 
 ISET3d processing starts by reading a scene file (text) using **piRead**, returning a recipe that contains the information necessary to render the PBRT files. The user uses Matlab methods to edit the recipe, adjusting the rendering, geometry, material, and lighting parameters.
@@ -32,11 +37,6 @@ WorldEnd
 ```
 
 This scene file contains information about the camera, rendering, and film. The file also Includes auxiliary files describing the assets (sphere_geometry), materials and textures (sphere_materials).  Sometimes there is an Include about lights.  The Include files contain information that can be very large (geometry) or information that applies to the whole scene (materials, textures, and lights).
-
-### Limitations
-PBRT scenes files created in the wild can be very complex. Parsing these files to create their assets and rendering parameters into a recipe is not straightforward. At this moment we can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). 
-
-We have a plan to significantly expand the range of PBRT scenes we read into recipes.  Hope springs eternal.
 
 ## Editing
 ISET3d stores the information from the PBRT scene files in a Matlab class we call a **recipe**. The [Quick Start](ISET3d-starting) and related workflow sections provide information about how you can inspect and edit the recipe parameters.  We are trying to make all edits available via the thisR.set and thisR.get methods.
