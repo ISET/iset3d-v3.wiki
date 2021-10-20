@@ -7,7 +7,7 @@ To get started quickly, walk through **t_piIntro** in the sub-directory 'Introdu
 ***
 
 ## ISET3d recipe
-The most important ISET3d object is a rendering **recipe**, a Matlab class that has many different methods. The tutorial **t_piIntro_start** begins by calling **piRecipeDefault** to read a very simple scene, the sphere, and return a recipe (**thisR**).  (There are about 15 different scenes stored in the repository: ISET3d/data/V3).
+The most important ISET3d object is a rendering **recipe**, a Matlab class that has many different methods. The tutorial **t_piIntro** calls **piRecipeDefault** to read a very simple scene, the sphere, and return a recipe (**thisR**).
 
 ```
 thisR = piRecipeDefault('scene name','sphere');
@@ -55,37 +55,29 @@ thisR =
 In addition to storing parameters, the recipe class has many methods. The most important ones are the 'set' and 'get' methods, as in
 
 ```
-thisR.get('parameter')
-thisR.set('parameter',val)
+thisR.get('parameter name')
+thisR.set('parameter name',val)
 ```
 
-Notice that when we read the 'sphere' recipe, the slot for 'lights' is empty.  So, to render a visible image, we need to add a light. We do that with the 'set' command:
+This type of object-oriented programming makes the code relatively easy to read and modify.
 
-```
-% Add a point light, needed by this scene.
-pointLight = piLightCreate('point','type','point','cameracoordinate', true);
-thisR.set('light','add',pointLight);
-```
+## Writing a recipe
 
-You can change many different recipe parameters using thisR.set(), and read many recipe values using thisR.get(). This type of object-oriented programming makes the code relatively easy to read and also means that the correct way to address parameters is confined to the set/get methods.
-
-## Rendering a recipe
-
-To render the scene, you write the recipe to disk and then render it. 
-
-**piWrite** converts the recipe into a PBRT scene text file in a directory specified in the recipe itself (outputFile).  By default the output file is placed in the 'local' directory of ISET3d.
+To render the scene, you write the recipe to disk using **piWrite**. By default the output file is placed in a 'local' directory of ISET3d.
 ```
 piWrite(thisR);
 ```
 
-**piRender** calls the PBRT Docker container to render the new scene text file in ISET3d/local/
+## Rendering a recipe
+
+**piRender** calls the PBRT Docker container to render the scene that is in ISET3d/local/
 ```
 scene = piRender(thisR);
 ```
 
 By default the piRender function returns the radiance (or irradiance if the recipe includes a lens) as well as a depth map.  These are in the format used by ISETCam (or ISETBio if you're using that instead).
 
-You can bring the scene up in a window using
+You can view the scene and its parameters in a window using
 ```
 sceneWindow(scene);
 ```
