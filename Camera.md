@@ -1,7 +1,6 @@
 ## Relevant tutorials
 
-* **t_piIntro_camera**
-* **tls_Camera.mlx**
+* [**t_camera.mlx**]()
 
 ***
 
