@@ -8,6 +8,7 @@
   * [Position/motion](Camera-position)
   * [Lens](Camera-lens)
   * [Light field](Camera-lightfield)
+  * [Dual-Pixel AF](Dual-Pixel-AutoFocus)
 * [Assets](Assets)
   * [Asset trees](Asset-trees)
   * [Asset transforms](Asset-transforms)
