@@ -41,7 +41,7 @@ WorldEnd
 This scene file contains information about the camera, rendering, and film. The file also Includes auxiliary files describing the assets (sphere_geometry), materials and textures (sphere_materials).  Sometimes there is an Include about lights.  The Include files contain information that can be very large (geometry) or information that applies to the whole scene (materials, textures, and lights).
 
 ## Editing
-ISET3d stores the information from the PBRT scene files in a Matlab class we call a **recipe**. The [Quick Start](ISET3d-starting) and related workflow sections provide information about how you can inspect and edit the recipe parameters.  We are trying to make all edits available via the thisR.set and thisR.get methods.
+ISET3d stores the information from the PBRT scene files in a Matlab class we call a **recipe**. The [Quick Start](https://github.com/ISET/iset3d/wiki/ISET3d-Quick-Start) and related workflow sections provide information about how you can inspect and edit the recipe parameters.  We are trying to make all edits available via the thisR.set and thisR.get methods.
 
 ## Writing
 
