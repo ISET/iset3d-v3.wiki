@@ -6,7 +6,7 @@ NOTE: We have started development on [ISET3d-v4](ISET3d-V4) -- using PBRT-v4.  W
 
 ### Matlab
 
-ISET3d relies on Matlab's image processing and signal processing toolboxes.  ISETBio and V4 will require the parallel computing toolbox.
+ISET3d relies on Matlab's image processing and signal processing toolboxes.  ISETBio and ISET3d-v4 will require the parallel computing toolbox.
 
 ### Docker
 To render, you must be able to run docker commands on your computer. 
