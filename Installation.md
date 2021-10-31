@@ -17,7 +17,7 @@ The tutorial ISET3d scripts automatically pull the correct docker image, as long
 
     docker pull vistalab/pbrt-v3-spectral
 
-**Note**: Increase the resources available to Docker Engine when rendering a larger (or high resolution) scene.
+**Note**: If needed,  you can increase the resources available to Docker Engine when rendering a larger (or high resolution) scene.
       (Preferences -> Advanced -> Memory).  One configuration that seems OK is CPUs 4, Memory 12 GB, Swap 2GB.
 
 ### ISETCam or ISETBio
