@@ -10,7 +10,7 @@ The ISET3d workflow is:
 * Write the recipe into a set of PBRT scene files (piWrite)
 * Render the files, returning ISETCam scene and oi structs that can include radiance, depth, labels, illumination (piRender)
 
-The PBRT scene text file syntax and properties are readable and well-described in the PBRT Book. 
+The PBRT scene text file syntax and properties are readable and well-described in the [PBRT v3 Book](https://www.pbr-book.org/). 
 
 ### Limitations
 PBRT scenes files created in the wild can be very complex. Parsing these files to create their assets and rendering parameters into a recipe is not straightforward. At this moment we can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). 
