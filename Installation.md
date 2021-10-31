@@ -9,7 +9,7 @@ NOTE: We have started development on [ISET3d-v4](ISET3d-V4) -- using PBRT-v4.  W
 ISET3d relies on Matlab's image processing and signal processing toolboxes.  ISETBio and ISET3d-v4 will require the parallel computing toolbox.
 
 ### Docker
-To render, you must be able to run docker commands on your computer. 
+To render, you must be able to run Linux Docker containers on your computer. They can be run on Linux (of course) Mac, and Window using WSL2. On Windows, however there are some file path issues. We've addressed many of them, but there are still a few that can pop up.
 
 [Docker installation instructions are here](https://docs.docker.com/).
 
