@@ -1,4 +1,6 @@
-The purpose of **ISET3d** is to enable the user to programmatically control the parameters and rendering of PBRT files from within Matlab. ISET3d relies heavily on the Recipe class. Recipes encapsulate PBRT scenes that have been read in, along with information about how they should be modified and then rendered through an optical system.
+PBRT is a Physically-Based Ray-Tracing program designed to transform 3D descriptions of scenes -- including objects, their materials and textures, and lights, into a ray-traced representation of the scene. 
+
+The purpose of **ISET3d** is to enable the user to programmatically control how PBRT renders scenes from within Matlab. ISET3d relies heavily on the Recipe class. Recipes encapsulate PBRT scenes that have been read in, along with information about how they should be modified and then rendered through an optical system.
 
 The ISET3d workflow is:
 
