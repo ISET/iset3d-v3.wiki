@@ -13,13 +13,13 @@ The ISET3d workflow is:
 The PBRT scene text file syntax and properties are readable and well-described in the [PBRT v3 Book](https://www.pbr-book.org/). 
 
 ### Limitations
-PBRT scenes files created in the wild can be very complex. Parsing these files to create their assets and rendering parameters into a recipe is not straightforward. At this moment we can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). 
+PBRT scenes files created in the wild can be very complex. Parsing those files to transform their assets and rendering parameters into a recipe is not straightforward. At this moment we can read files that are exported from a [Cinema 4d](Cinema4d) plugin which is part of the PBRT distribution, as well as files that are exported from [Blender](Blender). 
 
-We have a plan to significantly expand the range of PBRT scenes we read into recipes.  Hope springs eternal.
+We are working on continuing to expand the range of PBRT scenes we are able to read into recipes.
 
 ## Reading
 
-ISET3d processing starts by reading a scene file (text) using **piRead**, returning a recipe that contains the information necessary to render the PBRT files. The user uses Matlab methods to edit the recipe, adjusting the rendering, geometry, material, and lighting parameters.
+ISET3d processing starts by reading a scene file (in text format) using **piRead**, returning a recipe (@Recipe) that contains the information needed to render the PBRT output files. ISET3d methods are then used to edit the recipe, including adjusting the rendering, geometry, material, and lighting parameters.
 
 The syntax of PBRT scenes is specified in the PBRT book. A simple PBRT scene file is **ISET3d/data/V3/sphere/sphere.pbrt**. 
 
