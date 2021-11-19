@@ -46,6 +46,8 @@ sudo apt install gcc-10 gcc-10-base gcc-10-doc g++-10
 sudo apt install libstdc++-10-dev libstdc++-10-doc 
 ```
 
+After they are installed, you'll also need to make the new versions the default version. For reference, the steps are available here: [How to switch between multiple GCC and G++ compiler versions on Ubuntu 20.04 LTS Focal Fossa - Linux Tutorials - Learn Linux Configuration](https://linuxconfig.org/how-to-switch-between-multiple-gcc-and-g-compiler-versions-on-ubuntu-20-04-lts-focal-fossa)
+
 ## Getting Started:
 
 For simplicity, we recommend creating a dedicated 'iset' directory, unless you already have one you can use. You can then change to that directory and work through the steps we outline here:
