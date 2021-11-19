@@ -4,7 +4,8 @@ We hope that almost all users can take advantage of a pbrt-v4-gpu Docker contain
 
 ## Requirements:
 
-*   Nvidia GPU with compute capability of at least 5.3 (might even need 6.0+, but not sure)
+*   Nvidia GPU with compute capability of at least 5.3 (might even need 6.0+, but not sure)  
+    (needed for Optix 7.2+, and for half-precision math support)
 *   Linux/Ubuntu 20.04LTS (not a hard requirement, but the only one we've tested)
 *   Python 3
 *   Docker & docker.io (tyically via sudo apt get) -- Make sure and add yourself to the Docker group
