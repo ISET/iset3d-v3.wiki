@@ -57,6 +57,14 @@ After they are installed, you'll also need to make the new versions the default 
 
 N.B: I noticed that this doesn't update cpp. Testing whether that matters.
 
+## Verify or Install GSL (GNU Scientific Library)
+
+Needed by our version of pbrt. 
+
+```
+sudo apt-get install libgsl-dev
+```
+
 ## Getting Started:
 
 For simplicity, we recommend creating a dedicated 'iset' directory, unless you already have one you can use. You can then change to that directory and work through the steps we outline here:
