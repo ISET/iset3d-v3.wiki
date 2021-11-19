@@ -26,9 +26,9 @@ Docker run hello-world
 
 You need a gcc, g++, etc. that support C++ 17. Version 9.3 that ships with Ubuntu 20.04 should work.
 
-## Optional?? Update to v10 build system 
+## LEGACY: Update to v10 build system 
 
-This is something I tried when getting compiler crashes, but not clear it helped:
+This is something I tried when getting compiler crashes, but not clear it helped. The Docker Ubuntu image seems to use v9 anyway!
 
 You can check to see if you have gcc & g++ v10 or later using:
 
