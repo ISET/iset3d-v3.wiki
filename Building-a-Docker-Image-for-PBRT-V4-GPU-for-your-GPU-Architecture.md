@@ -22,11 +22,14 @@ Docker run hello-world
 ```
 
 *   gcc (typically 'sudo apt get gcc' if not already installed
-*   Openexr:
+*   Openexr 2.5.3  
+    ???  I think we might get the wrong version this way, as we need 2.5.3, not the newer one:
 
 ```
 sudo pip install openexr
 ```
+
+ (I have also had success by literally replacing the openexr that ships with pbrt-v4 with version 2.5.3)
 
 *   Openexr bindings for python
 
