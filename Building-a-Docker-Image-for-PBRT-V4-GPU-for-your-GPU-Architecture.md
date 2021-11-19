@@ -8,14 +8,42 @@ We hope that almost all users can take advantage of a pbrt-v4-gpu Docker contain
 *   Linux/Ubuntu 20.04LTS (not a hard requirement, but the only one we've tested)
 *   Python 3
 *   Docker & docker.io (tyically via sudo apt get) -- Make sure and add yourself to the Docker group
+
+```
+sudo groupadd docker (might already have been created)
+sudo usermod -aG docker $USER
+newgrp docker
+```
+
+Test via:
+
+```
+Docker run hello-world
+```
+
 *   gcc (typically 'sudo apt get gcc' if not already installed
 *   Openexr (sudo pip install openexr)
 *   Openexr bindings for python ('sudo apt-get install -y libopenexr-dev)
 
 ## Getting Started:
 
-*   Clone iset3d-v4 and isetcam
-*   Clone [https://github.com/scienstanford/pbrt-v4](https://github.com/scienstanford/pbrt-v4) with --recursive
+*   Clone isetcam
+
+```
+git clone https://github.com/iset/isetcam
+```
+
+*   Clone iset3d-v4
+
+```
+git clone https://github.com/iset/iset3d-v4
+```
+
+*   Clone Spectral version of pbrt-v4
+
+```
+git clone --recursive https://github.com/scienstanford/pbrt-v4 
+```
 
 ## Setting Up the Nvidia Environment:
 
@@ -31,3 +59,9 @@ Some of those are not the current version, so you need to dig them up. 
 *   CUDA 11.4 is not the current version any more. A newer version might work, but would require a newer driver, which causes other complications. You can find the archived version of CUDA 11.4.1 using:   
     `wget` [`https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.run`](https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.run)  
     [`sudo`](https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.runsudo) `sh cuda_11.4.1_470.57.02_linux.run`
+
+## Setting up Optix
+
+NOTE: Need to set Docker to Nvidia Runtime!: [docker build with nvidia runtime - Stack Overflow](https://stackoverflow.com/questions/59691207/docker-build-with-nvidia-runtime)
+
+Then, running "sh ./build.sh" should invoke the baseline Docker image context and compile the CUDA Architecture-specific portions.
