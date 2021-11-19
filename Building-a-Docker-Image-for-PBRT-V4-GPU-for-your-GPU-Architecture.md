@@ -1,3 +1,7 @@
+## Monsters, Ahoy!
+
+We hope that almost all users can take advantage of a pbrt-v4-gpu Docker container that has already been built. Our assumption is that a single container can serve all GPUs of an architecture (Kepler, Pascal, Tesla, Volta, and Ampere (??)). But if you are in the unenviable position of needing to create a Docker container for your GPU, here are our notes on what has worked so far. This adventure isn't for the faint of heart, unfortunately.
+
 ## Requirements:
 
 *   Nvidia GPU with compute capability of at least 5.3 (might even need 6.0+, but not sure)
