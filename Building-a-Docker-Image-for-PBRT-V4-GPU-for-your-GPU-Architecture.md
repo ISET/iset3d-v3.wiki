@@ -21,27 +21,6 @@ Test via:
 Docker run hello-world
 ```
 
-*   gcc, g++, etc. that support C++ 17:  
-      
-`sudo apt-get update`
-`apt list libstdc++-10*`
-`apt list gcc-10*`
-`apt list g++-10*`
-
-If you do not find the packages, you might need to run the following commands to add the Ubuntu Toolchain repository:
-
-```
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-sudo apt-get update
-```
-
-Once updated the apt, you can install them with the following command:
-
-```
-sudo apt install gcc-10 gcc-10-base gcc-10-doc g++-10
-sudo apt install libstdc++-10-dev libstdc++-10-doc 
-```
-
 *   Openexr 2.5.3  
     ???  I think we might get the wrong version this way, as we need 2.5.3, not the newer one:
 
@@ -55,6 +34,31 @@ sudo pip install openexr
 
 ```
 sudo apt-get install -y libopenexr-dev
+```
+
+## Verify your Build Environment
+
+You need a gcc, g++, etc. that support C++ 17. You can check to see if you have gcc & g++ v10 or later using:
+
+```
+sudo apt-get update
+apt list libstdc++-10*
+apt list gcc-10*
+apt list g++-10*
+```
+
+If you do not find the packages, you might need to run the following commands to add the Ubuntu Toolchain repository:
+
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+```
+
+Once updated the apt, you can install them with the following command:
+
+```
+sudo apt install gcc-10 gcc-10-base gcc-10-doc g++-10
+sudo apt install libstdc++-10-dev libstdc++-10-doc 
 ```
 
 ## Getting Started:
