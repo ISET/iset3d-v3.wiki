@@ -50,7 +50,8 @@ git clone https://github.com/iset/isetcam
 git clone https://github.com/iset/iset3d-v4
 ```
 
-*   Clone Spectral version of pbrt-v4
+*   Create a sub-directory for your Docker build, called something like "pbrt-docker" and cd to it
+*   Clone Spectral version of pbrt-v4 into that folder
 
 ```
 git clone --recursive https://github.com/scienstanford/pbrt-v4 
@@ -104,4 +105,10 @@ We've only tested with Nvidia Optix 7.2, which you can download from their devel
 
 You can then place the un-zipped Optix release in your pbrt-v4 folder.
 
-Then, running "sh ./build.sh" should invoke the baseline Docker image context and compile the CUDA Architecture-specific portions.
+## Building the Docker Image:
+
+Get the Dockerfile & build.sh from (??), and place in your iset folder
+
+Consider editing the build.sh to specify the Docker image as one specific to your GPU architecture. For example: "pbrt-v4-gpu-volta" We know for sure that the Docker containers need to be built per Nvidia GPU architecture, but we are hopeful that all GPUs of a particular architecture can share the same Docker container.
+
+Running "sh ./build.sh" should invoke the baseline Docker image context and compile the CUDA Architecture-specific portions.
