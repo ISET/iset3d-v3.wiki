@@ -124,6 +124,21 @@ To build the binaries: Change to the assimp directory and install using:
 `make install`
 ```
 
+## Getting the Correct Version of OpenEXR
+
+```
+% Use this version openexr2.5.3:
+%
+% https://github.com/AcademySoftwareFoundation/openexr/archive/refs/tags/v2.5.3.zip
+%
+% To install, download and unzip and in a terminal run
+%   mkdir build
+%   cd build
+%   cmake ../
+%   make
+%   make install
+```
+
 ## Building the Docker Image:
 
 Get the Dockerfile & build.sh from (??), and place in your iset folder
