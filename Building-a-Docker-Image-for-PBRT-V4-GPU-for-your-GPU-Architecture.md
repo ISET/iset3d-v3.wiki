@@ -122,7 +122,9 @@ We've only tested with Nvidia Optix 7.2, which you can download from their devel
 
 You can then place the un-zipped Optix release in your pbrt-v4 folder.
 
-## Build a Custom Version of assimp
+## LEGACY: Build a Custom Version of assimp
+
+This is part of the current Dockerfile, so these instructions are here "just in case."
 
 Build assimp from source using:
 
