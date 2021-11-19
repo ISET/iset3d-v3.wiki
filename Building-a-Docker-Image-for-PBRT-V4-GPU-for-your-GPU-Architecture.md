@@ -36,6 +36,8 @@ sudo apt-get install -y libopenexr-dev
 
 ## Getting Started:
 
+For simplicity, we recommend creating a dedicated 'iset' directory, unless you already have one you can use. You can then change to that directory and work through the steps we outline here:
+
 *   Clone isetcam
 
 ```
