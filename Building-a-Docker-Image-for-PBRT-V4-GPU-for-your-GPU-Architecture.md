@@ -22,8 +22,17 @@ Docker run hello-world
 ```
 
 *   gcc (typically 'sudo apt get gcc' if not already installed
-*   Openexr (sudo pip install openexr)
-*   Openexr bindings for python ('sudo apt-get install -y libopenexr-dev)
+*   Openexr
+
+```
+sudo pip install openexr
+```
+
+*   Openexr bindings for python 
+
+```
+sudo apt-get install -y libopenexr-dev
+```
 
 ## Getting Started:
 
