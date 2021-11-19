@@ -98,6 +98,8 @@ Restart docker daemon:
 
 ## Setting up Optix
 
-We've only tested with Nvidia Optix 7.2, which you can download from their developer site (although it may require you signing up for a developer account): [NVIDIA OptiX™ Legacy Downloads | NVIDIA Developer](https://developer.nvidia.com/designworks/optix/downloads/legacy)
+We've only tested with Nvidia Optix 7.2, which you can download from their developer site (although it may require you signing up for a developer account): [NVIDIA OptiX™ Legacy Downloads | NVIDIA Developer](https://developer.nvidia.com/designworks/optix/downloads/legacy).
+
+You can then place the un-zipped Optix release in your pbrt-v4 folder.
 
 Then, running "sh ./build.sh" should invoke the baseline Docker image context and compile the CUDA Architecture-specific portions.
