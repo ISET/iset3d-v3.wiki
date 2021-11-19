@@ -21,5 +21,5 @@ Some of those are not the current version, so you need to dig them up. 
 
 *   For the Nvidia drivers, you should be able to select them from the Software/Additional Drivers app of your Ubuntu distribution. If not, you'll need to download and install from the Nvidia site.
 *   CUDA 11.4 is not the current version any more. A newer version might work, but would require a newer driver, which causes other complications. You can find the archived version of CUDA 11.4.1 using:   
-    \`\`\`wget [https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.run](https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.run)  
-    [sudo](https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.runsudo) sh cuda\_11.4.1\_470.57.02\_linux.run\`\`\`
+    `wget` [`https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.run`](https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.run)  
+    [`sudo`](https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.runsudo) `sh cuda_11.4.1_470.57.02_linux.run`
