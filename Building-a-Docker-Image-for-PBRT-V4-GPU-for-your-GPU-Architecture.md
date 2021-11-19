@@ -23,10 +23,10 @@ Docker run hello-world
 
 *   gcc, g++, etc. that support C++ 17:  
       
-    `sudo apt-get update`  
-    `apt list libstdc++-10*`  
-    `apt list gcc-10*`  
-    `apt list g++-10*`
+``    `sudo apt-get update`  ``
+    ```apt list libstdc++-10*`  ``
+    ```apt list gcc-10*`  ``
+    ```apt list g++-10*```
 
 If you do not find the packages, you might need to run the following commands to add the Ubuntu Toolchain repository:
 
