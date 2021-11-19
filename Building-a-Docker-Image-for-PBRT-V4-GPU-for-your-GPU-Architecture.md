@@ -14,9 +14,8 @@ We hope that almost all users can take advantage of a pbrt-v4-gpu Docker contain
 
 ## Getting Started:
 
-Clone iset3d-v4 and isetcam
-
-Clone [https://github.com/scienstanford/pbrt-v4](https://github.com/scienstanford/pbrt-v4) with --recursive
+*   Clone iset3d-v4 and isetcam
+*   Clone [https://github.com/scienstanford/pbrt-v4](https://github.com/scienstanford/pbrt-v4) with --recursive
 
 ## Setting Up the Nvidia Environment:
 
