@@ -2,6 +2,11 @@
 
 *   Nvidia GPU with compute capability of at least 5.3 (might even need 6.0+, but not sure)
 *   Linux/Ubuntu 20.04LTS (not a hard requirement, but the only one we've tested)
+*   Python 3
+*   Docker & docker.io (tyically via sudo apt get) -- Make sure and add yourself to the Docker group
+*   gcc (typically 'sudo apt get gcc' if not already installed
+*   Openexr (sudo pip install openexr)
+*   Openexr bindings for python ('sudo apt-get install -y libopenexr-dev)
 
 ## Getting Started:
 
