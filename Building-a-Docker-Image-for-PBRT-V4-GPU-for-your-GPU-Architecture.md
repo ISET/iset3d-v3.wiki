@@ -22,7 +22,7 @@ Docker run hello-world
 ```
 
 *   gcc (typically 'sudo apt get gcc' if not already installed
-*   Openexr
+*   Openexr:
 
 ```
 sudo pip install openexr
@@ -104,6 +104,22 @@ Restart docker daemon:
 We've only tested with Nvidia Optix 7.2, which you can download from their developer site (although it may require you signing up for a developer account): [NVIDIA OptiX™ Legacy Downloads | NVIDIA Developer](https://developer.nvidia.com/designworks/optix/downloads/legacy).
 
 You can then place the un-zipped Optix release in your pbrt-v4 folder.
+
+## Build a Custom Version of assimp
+
+Build assimp from source using:
+
+`git clone https://github.com/Zhenyi-Liu/assimp.git`
+
+To build the binaries: Change to the assimp directory and install using:
+
+```
+`mkdir build`
+`cd build`
+`cmake ..`
+`make`
+`make install`
+```
 
 ## Building the Docker Image:
 
