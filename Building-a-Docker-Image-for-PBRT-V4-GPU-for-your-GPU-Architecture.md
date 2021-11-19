@@ -21,21 +21,6 @@ Test via:
 Docker run hello-world
 ```
 
-*   Openexr 2.5.3  
-    ???  I think we might get the wrong version this way, as we need 2.5.3, not the newer one:
-
-```
-sudo pip install openexr
-```
-
- (I have also had success by literally replacing the openexr that ships with pbrt-v4 with version 2.5.3)
-
-*   Openexr bindings for python
-
-```
-sudo apt-get install -y libopenexr-dev
-```
-
 ## Verify your Build Environment
 
 You need a gcc, g++, etc. that support C++ 17. You can check to see if you have gcc & g++ v10 or later using:
