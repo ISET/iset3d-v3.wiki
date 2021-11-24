@@ -57,9 +57,9 @@ After they are installed, you'll also need to make the new versions the default 
 
 N.B: I noticed that this doesn't update cpp. Testing whether that matters.
 
-## Verify or Install GSL (GNU Scientific Library)
+## LEGACY? Verify or Install GSL (GNU Scientific Library)
 
-Needed by our version of pbrt. 
+Needed by our version of pbrt, but is now installed inside the Dockerfile
 
 ```
 sudo apt-get install libgsl-dev
@@ -103,12 +103,29 @@ Some of those are not the current version, so you need to dig them up. 
 
 ```
 wget https://developer.download.nvidia.com/compute/cuda/11.4.1/local_installers/cuda_11.4.1_470.57.02_linux.run
-sudo sh cuda_11.4.1_470.57.02_linux.run
+chmod +x cuda_11.4.1_470.57.02_linux.run
+sudo ./cuda_11.4.1_470.57.02_linux.run
 ```
+
+Note: This will likely complain that you already have cuda & a driver installed. What I did was uninstall cuda from apt, but not the driver, and then re-ran the cuda .run file but only selected CUDA when it gave me options. That also complains, but ...
 
 ### Set Docker to Nvidia Runtime
 
 Install nvidia-container-runtime:
+
+First, add the needed repo:
+
+```
+distribution=$(. /etc/os-release;echo $ID$VERSION_ID) \
+  && curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add - \
+  && curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+```
+
+Then, update your package list:
+
+```
+sudo apt-get update
+```
 
 `sudo apt-get install nvidia-container-runtime`
 
@@ -159,14 +176,15 @@ To build the binaries: Change to the assimp directory and install using:
 ```
 % Use this version openexr2.5.3:
 %
-% https://github.com/AcademySoftwareFoundation/openexr/archive/refs/tags/v2.5.3.zip
-%
+wget https://github.com/AcademySoftwareFoundation/openexr/archive/refs/tags/v2.5.3.zip
+unzip openexr-2.5.3.zip
+cd openexr-2.5.3
 % To install, download and unzip and in a terminal run
-%   mkdir build
-%   cd build
-%   cmake ../
-%   make
-%   make install
+mkdir build
+cd build
+cmake ../
+make
+sudo make install
 ```
 
 ## Building the Docker Image:
