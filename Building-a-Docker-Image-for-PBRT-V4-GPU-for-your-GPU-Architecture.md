@@ -26,45 +26,6 @@ Docker run hello-world
 
 You need a gcc, g++, etc. that support C++ 17. Version 9.3 that ships with Ubuntu 20.04 should work.
 
-## LEGACY: Update to v10 build system 
-
-This is something I tried when getting compiler crashes, but not clear it helped. The Docker Ubuntu image seems to use v9 anyway!
-
-You can check to see if you have gcc & g++ v10 or later using:
-
-```
-sudo apt-get update
-apt list libstdc++-10*
-apt list gcc-10*
-apt list g++-10*
-```
-
-If you do not find the packages, you might need to run the following commands to add the Ubuntu Toolchain repository:
-
-```
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-sudo apt-get update
-```
-
-Once updated the apt, you can install them with the following command:
-
-```
-sudo apt install gcc-10 gcc-10-base gcc-10-doc g++-10
-sudo apt install libstdc++-10-dev libstdc++-10-doc 
-```
-
-After they are installed, you'll also need to make the new versions the default version. For reference, the steps are available here: [How to switch between multiple GCC and G++ compiler versions on Ubuntu 20.04 LTS Focal Fossa - Linux Tutorials - Learn Linux Configuration](https://linuxconfig.org/how-to-switch-between-multiple-gcc-and-g-compiler-versions-on-ubuntu-20-04-lts-focal-fossa)
-
-N.B: I noticed that this doesn't update cpp. Testing whether that matters.
-
-## LEGACY? Verify or Install GSL (GNU Scientific Library)
-
-Needed by our version of pbrt, but is now installed inside the Dockerfile
-
-```
-sudo apt-get install libgsl-dev
-```
-
 ## Getting Started:
 
 For simplicity, we recommend creating a dedicated 'iset' directory, unless you already have one you can use. You can then change to that directory and work through the steps we outline here:
@@ -189,8 +150,51 @@ sudo make install
 
 ## Building the Docker Image:
 
-Get the Dockerfile & build.sh from (??), and place in your iset folder
+Get the Dockerfile & build.sh from the iset3d-v4 repo, and place in your iset folder
 
 Consider editing the build.sh to specify the Docker image as one specific to your GPU architecture. For example: "pbrt-v4-gpu-volta" We know for sure that the Docker containers need to be built per Nvidia GPU architecture, but we are hopeful that all GPUs of a particular architecture can share the same Docker container.
 
 Running "sh ./build.sh" should invoke the baseline Docker image context and compile the CUDA Architecture-specific portions.
+
+# BELOW ARE TASKS THAT I EITHER THOUGHT WERE NEEDED, OR WERE NEEDED WHEN BUILDING WITH OLDER VERSIONS OF the DOCKERFILE & BASE CONTAINER
+
+They're (hopefully) only here in case they pop up again.
+
+## LEGACY: Update to v10 build system 
+
+This is something I tried when getting compiler crashes, but not clear it helped. The Docker Ubuntu image seems to use v9 anyway!
+
+You can check to see if you have gcc & g++ v10 or later using:
+
+```
+sudo apt-get update
+apt list libstdc++-10*
+apt list gcc-10*
+apt list g++-10*
+```
+
+If you do not find the packages, you might need to run the following commands to add the Ubuntu Toolchain repository:
+
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+```
+
+Once updated the apt, you can install them with the following command:
+
+```
+sudo apt install gcc-10 gcc-10-base gcc-10-doc g++-10
+sudo apt install libstdc++-10-dev libstdc++-10-doc 
+```
+
+After they are installed, you'll also need to make the new versions the default version. For reference, the steps are available here: [How to switch between multiple GCC and G++ compiler versions on Ubuntu 20.04 LTS Focal Fossa - Linux Tutorials - Learn Linux Configuration](https://linuxconfig.org/how-to-switch-between-multiple-gcc-and-g-compiler-versions-on-ubuntu-20-04-lts-focal-fossa)
+
+N.B: I noticed that this doesn't update cpp. Testing whether that matters.
+
+## LEGACY? Verify or Install GSL (GNU Scientific Library)
+
+Needed by our version of pbrt, but is now installed inside the Dockerfile
+
+```
+sudo apt-get install libgsl-dev
+```
