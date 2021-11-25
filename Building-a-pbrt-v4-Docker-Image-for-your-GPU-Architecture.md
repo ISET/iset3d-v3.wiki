@@ -112,7 +112,9 @@ Restart docker daemon:
 
 We've only tested with Nvidia Optix 7.2, which you can download from their developer site (although it may require you signing up for a developer account): [NVIDIA OptiX™ Legacy Downloads | NVIDIA Developer](https://developer.nvidia.com/designworks/optix/downloads/legacy).
 
-You can then place the un-zipped Optix release in your pbrt-v4 folder.
+You can then place the un-zipped Optix release in your pbrt-v4 folder. Building requires a cmake process.
+
+Even once made there can be some wrinkles, per this note from the pbrt-v4 Readme: The build scripts automatically attempt to find a CUDA compiler, looking in the usual places; the cmake output will indicate whether it was successful. It is necessary to manually set the cmake `PBRT_OPTIX7_PATH` configuration option to point at an OptiX installation. 
 
 ## LEGACY: Build a Custom Version of assimp
 
