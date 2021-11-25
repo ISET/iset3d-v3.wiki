@@ -68,7 +68,7 @@ chmod +x cuda_11.4.1_470.57.02_linux.run
 sudo ./cuda_11.4.1_470.57.02_linux.run
 ```
 
-Note: This will likely complain that you already have cuda & a driver installed. What I did was uninstall cuda from apt, but not the driver, and then re-ran the cuda .run file but only selected CUDA when it gave me options. That also complains, but ...
+Note: This will likely complain that you already have cuda & a driver installed. This is one of the 'monster-ridden' areas. ...
 
 ### Set Docker to Nvidia Runtime
 
