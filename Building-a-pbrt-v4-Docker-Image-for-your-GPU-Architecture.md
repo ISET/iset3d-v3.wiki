@@ -158,6 +158,12 @@ Consider editing the build.sh to specify the Docker image as one specific to you
 
 Running "sh ./build.sh" should invoke the baseline Docker image context and compile the CUDA Architecture-specific portions.
 
+## Other Notes:
+
+We have had no luck building under Windows, and so far have not been able to use a pbrt-v4-gpu Linux container under WSL2.
+
+The dockerDev branch of iset uses an experimental image: pbrt-v4-gpu-ampere-bg -- that is specific to Linux & Ampere GPUs. It initializes a container & then re-uses it. That saves about 20 seconds of image load overhead for every pbrt call except the first one. 
+
 # BELOW ARE TASKS THAT I EITHER THOUGHT WERE NEEDED, OR WERE NEEDED WHEN BUILDING WITH OLDER VERSIONS OF the DOCKERFILE & BASE CONTAINER
 
 They're (hopefully) only here in case they pop up again.
