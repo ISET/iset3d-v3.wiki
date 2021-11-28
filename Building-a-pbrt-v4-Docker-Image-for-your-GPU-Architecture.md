@@ -42,7 +42,9 @@ git clone https://github.com/iset/isetcam
 git clone https://github.com/iset/iset3d-v4
 ```
 
-*   Create a sub-directory for your Docker build, called something like "pbrt-docker" and cd to it
+*   Either create a sub-directory for your Docker build, called something like "pbrt-docker", or:  
+    if you use the dockerDev branch of iset3d-v4, it includes a docker/build sub-directory already
+*   cd to whichever directory you've chosen
 *   Clone Spectral version of pbrt-v4 into that folder
 
 ```
@@ -114,25 +116,7 @@ We've only tested with Nvidia Optix 7.2, which you can download from their devel
 
 You can then place the un-zipped Optix release in your pbrt-v4 folder. Building requires a cmake process.
 
-Even once made there can be some wrinkles, per this note from the pbrt-v4 Readme: The build scripts automatically attempt to find a CUDA compiler, looking in the usual places; the cmake output will indicate whether it was successful. It is necessary to manually set the cmake `PBRT_OPTIX7_PATH` configuration option to point at an OptiX installation. 
-
-## LEGACY: Build a Custom Version of assimp
-
-This is part of the current Dockerfile, so these instructions are here "just in case."
-
-Build assimp from source using:
-
-`git clone https://github.com/Zhenyi-Liu/assimp.git`
-
-To build the binaries: Change to the assimp directory and install using:
-
-```
-`mkdir build`
-`cd build`
-`cmake ..`
-`make`
-`make install`
-```
+Even once made there can be some wrinkles, per this note from the pbrt-v4 Readme: The build scripts automatically attempt to find a CUDA compiler, looking in the usual places; the cmake output will indicate whether it was successful. It is necessary to manually set the cmake `PBRT_OPTIX7_PATH` configuration option to point at an OptiX installation.
 
 ## Getting the Correct Version of OpenEXR
 
@@ -140,7 +124,7 @@ To build the binaries: Change to the assimp directory and install using:
 % Use this version openexr2.5.3:
 %
 wget https://github.com/AcademySoftwareFoundation/openexr/archive/refs/tags/v2.5.3.zip
-unzip openexr-2.5.3.zip
+unzip openexr-2.5.3.zip % (or it may have downloaded as v.2.5.3.zip)
 cd openexr-2.5.3
 % To install, download and unzip and in a terminal run
 mkdir build
@@ -152,9 +136,9 @@ sudo make install
 
 ## Building the Docker Image:
 
-Get the Dockerfile & build.sh from the iset3d-v4 repo, and place in your iset folder
+Get the Dockerfile & build.sh from the iset3d-v4 repo, and place in your build folder
 
-Consider editing the build.sh to specify the Docker image as one specific to your GPU architecture. For example: "pbrt-v4-gpu-volta" We know for sure that the Docker containers need to be built per Nvidia GPU architecture, but we are hopeful that all GPUs of a particular architecture can share the same Docker container.
+Consider editing the build.sh to specify the Docker image as one specific to your GPU architecture. For example: "pbrt-v4-gpu-volta" We know for sure that the Docker containers need to be built per Nvidia GPU architecture, but we are hopeful that all GPUs of a particular architecture running on the same OS can share the same Docker container. \[This is pretty specific, as native Ubuntu images don't seem to run on Ubuntu under Windows using WSL2).
 
 Running "sh ./build.sh" should invoke the baseline Docker image context and compile the CUDA Architecture-specific portions.
 
@@ -168,7 +152,26 @@ The dockerDev branch of iset uses an experimental image: pbrt-v4-gpu-ampere-bg -
 
 They're (hopefully) only here in case they pop up again.
 
-## LEGACY: Update to v10 build system 
+## LEGACY: Build a Custom Version of assimp
+
+This is now part of the Dockerfile, so these instructions are here "just in case."
+
+Build assimp from source using:
+
+`git clone https://github.com/Zhenyi-Liu/assimp.git`
+
+To build the binaries: Change to the assimp directory and install using:
+
+```
+`mkdir build`
+`cd build`
+`cmake ..`
+`make`
+`make install`
+
+```
+
+## `LEGACY: Update to v10 build system` 
 
 This is something I tried when getting compiler crashes, but not clear it helped. The Docker Ubuntu image seems to use v9 anyway!
 
