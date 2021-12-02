@@ -8,15 +8,24 @@ To do this, we have undertaken the following:
 *   Add a dockerWrapper class with methods that will start a GPU container based on current GPU architecture and availability
 *   ... as well as fall back to CPU rendering when no adequate GPU is found
 *   ... replace the "guts" of piRender and its calls to piRunCommand with a .render() function
-*   ... (separately) wrap appropriate paths with dockerWrapper.pathToLinux() for the Windows case.j
-
-NOTE: To simplify the implementation, we _only_ use the new architecture for render(). All other docker pbrt calls still use pbrt-v4-cpu. So far there doesn't seem to be a good reason to move them as -cpu loads quickly, and it would mean more work. But something to think about.
+*   ... (separately) wrap appropriate paths with dockerWrapper.pathToLinux() for the Windows case.
 
 TODO:
 
-*   Better container management, including when to remove/restart
+*   _only_ use the new architecture for render(). All other docker pbrt calls can still use local pbrt-v4-cpu. So far there doesn't seem to be a good reason to move them as -cpu loads quickly, and it would mean more work. But something to think about.
+*   This means:
+    *   Setting up a remote context for docker
+    *   Exchanging keys
+    *   Using rsync to sync the local folder to the remote
+    *   Switching to the context prior to render & back after
+    *   Using rsync to pull the results back
+*   Actual container management!
+    *   Remove prior instances if needed
+    *   \[We do start new ones already\]
+    *   Potentially houseclean when ??
 
 ISSUES:
 
 *   Probably quite a few rough-edges
+*   pbrt-v4-gpu seems very brittle when it comes to updating any nvidia software (ouch!)
 *   Do we ever need to have more than local mounted? What are the other use cases?
