@@ -29,3 +29,7 @@ ISSUES:
 *   Probably quite a few rough-edges
 *   pbrt-v4-gpu seems very brittle when it comes to updating any nvidia software (ouch!)
 *   Do we ever need to have more than local mounted? What are the other use cases?
+
+NOTES:
+
+*   You'll need an ssh tunnel to the docker server, something like: [How to Set Up SSH Keys on Ubuntu 20.04 | DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-20-04)
