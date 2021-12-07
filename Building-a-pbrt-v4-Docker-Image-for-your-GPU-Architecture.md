@@ -70,7 +70,7 @@ chmod +x cuda_11.4.1_470.57.02_linux.run
 sudo ./cuda_11.4.1_470.57.02_linux.run
 ```
 
-Note: This will likely complain that you already have cuda & a driver installed. This is one of the 'monster-ridden' areas. ...
+Note: This will likely complain that you already have cuda & a driver installed. This is one of the 'monster-ridden' areas. ... By default you usually have package installed drivers that you need to un-install first. Here is a thread that might help: [apt - Ubuntu 18.10 : How can I install a specific NVIDIA drivers version? - Ask Ubuntu](https://askubuntu.com/questions/1097433/ubuntu-18-10-how-can-i-install-a-specific-nvidia-drivers-version)
 
 ### Set Docker to Nvidia Runtime
 
@@ -168,10 +168,9 @@ To build the binaries: Change to the assimp directory and install using:
 `cmake ..`
 `make`
 `make install`
-
 ```
 
-## `LEGACY: Update to v10 build system` 
+## `LEGACY: Update to v10 build system`
 
 This is something I tried when getting compiler crashes, but not clear it helped. The Docker Ubuntu image seems to use v9 anyway!
 
