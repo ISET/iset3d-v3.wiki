@@ -4,7 +4,8 @@ By combining the use of Docker containers on Linux servers, and pbrt-v4 running 
 *   You need key-validated ssh access to the remote machine. (e.g. you need to be able to issue the command "ssh \<username>@\<machinename> and not get asked for a password. (In addition to connecting to the Docker daemon on the server, we use ssh credentials for the rsync of data files). \[Depending on your OS, this involves some version of ssh-keygen & ssh-copy-id\].
 *   You need to create a Docker context that points at your ssh endpoint  
     This is done by something like "docker context create --docker host=ssh://\<username@hostname> remote-render
-*   You need to know what the appropriate docker image is on the rendering server. That gets plugged in to the render settings.
+*   You need to know what the appropriate docker image is on the rendering server. That gets plugged in to the render settings.  
+    For Vistalab users this is digitalprodev/pbrt-v4-gpu-mux
 *   Use "help dockerWrapper" to get a sense of the parameters you'll need to provide for the remote rendering.
 *   If you have different local & remote directories, usernames, or linux mount points, those need to get passed in to the dockerWrapper creation.
 
