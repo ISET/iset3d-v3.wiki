@@ -11,6 +11,8 @@ By combining the use of Docker containers on Linux servers, and pbrt-v4 running 
 
 If you get the parameters right, and the server is up and listening your renders should run there.
 
+s\_demoChess is a sample script that creates many image from the ChessSet scene, and generates an illlustrative video.
+
 NOTES:
 
 *   The remote render code sets your docker context to the remote. If your script errors out, the default docker context might be left pointed to the server. Eventually that will get cleaned up, but in the meantime make sure and use "docker container list" command to make sure it is set to default when you start a Matlab task.
