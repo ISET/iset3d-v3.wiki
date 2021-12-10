@@ -38,6 +38,7 @@
     * [GCP replication](Cloud-replication)
 * [Docker on the GPU](Docker-GPU)
   * [Dockerized PBRT as a Service](Dockerized-PBRT-as-a-Service)
+  * [Remote Rendering with PBRT-v4](Remote-Rendering-with-PBRT-v4)
   * [Building a pbrt v4 Docker Image for your GPU Architecture](Building-a-pbrt-v4-Docker-Image-for-your-GPU-Architecture)
 
 ***
