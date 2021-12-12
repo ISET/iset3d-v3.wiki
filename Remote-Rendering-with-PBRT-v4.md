@@ -11,4 +11,4 @@ By combining the use of Docker containers on Linux servers, and (the vistalab ve
 
 If you get the parameters right, and the server is up and listening your renders should run there.
 
-s\_demoChess is a sample script that creates many images from the ChessSet scene, and generates an illlustrative video. -- NOTE: Currently the Chess Set is only partially-ported from v3, so the lighting isn't right.
+s\_demoChess is a sample script that creates many images from the ChessSet scene, and generates an illlustrative video.
