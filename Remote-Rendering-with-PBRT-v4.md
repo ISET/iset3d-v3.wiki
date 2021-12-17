@@ -29,3 +29,23 @@ renderString = {'gpuRendering', true, ...
                 'whichGPU', <#>};
 setpref('docker', 'renderString', renderString);
 ```
+## Setting up the ssh key
+
+Many people who connect using ssh already have the first element of this - just a key.  So you don't need to do this, but in this example we did it told ssh-keygen not to overwrite what was there.
+
+```
+wandell % ssh-keygen 
+Generating public/private rsa key pair.
+Enter file in which to save the key (/Users/wandell/.ssh/id_rsa): 
+/Users/wandell/.ssh/id_rsa already exists.
+Overwrite (y/n)? n
+```
+
+Then we need to copy the key for the machine we use.
+
+```
+wandell % ssh-copy-id wandell@<machine-name-here>
+```
+
+You will be asked for a password for that machine.  Ask Brian/Zheng/Dave for the machines we use.
+
