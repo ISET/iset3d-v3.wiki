@@ -4,8 +4,7 @@ By combining the use of Docker containers on Linux servers, and (the vistalab ve
 *   You need key-validated ssh access to the remote machine. (e.g. you need to be able to issue the command "ssh \<username>@\<machinename> and not get asked for a password. (In addition to connecting to the Docker daemon on the server, we use ssh credentials for the rsync of data files). \[Depending on your OS, this involves some version of ssh-keygen & ssh-copy-id\].
 *   You need to create a Docker context that points at your ssh endpoint  
     This is done by running "docker context create --docker host=ssh://\<username@hostname> remote-render"
-*   You need to know what the appropriate docker image is on the rendering server. That gets plugged in to the render settings.  
-    For Vistalab users this is digitalprodev/pbrt-v4-gpu-mux
+*   You need to know what the appropriate docker image is on the rendering server. That gets plugged in to the render settings.  For example, Vistalab users on the machine in our distinguished colleague's room has digitalprodev/pbrt-v4-gpu-ampere-mux
 *   If you have different local & remote directories, usernames, or linux mount points, those need to get passed in to the dockerWrapper creation.  
     Help dockerWrapper is essential for making sure you have the right parameters.
 
