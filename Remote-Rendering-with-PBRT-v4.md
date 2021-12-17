@@ -3,7 +3,7 @@ By combining the use of Docker containers on Linux servers, and (the vistalab ve
 *   Currently all of this is in the dockerDev branch of iset3d-v4. So you need to do a checkout of it.
 *   You need key-validated ssh access to the remote machine. (e.g. you need to be able to issue the command "ssh \<username>@\<machinename> and not get asked for a password. (In addition to connecting to the Docker daemon on the server, we use ssh credentials for the rsync of data files). \[Depending on your OS, this involves some version of ssh-keygen & ssh-copy-id\].
 *   You need to create a Docker context that points at your ssh endpoint  
-    This is done by running "docker context create --docker host=ssh://\<username@hostname> remote-render
+    This is done by running "docker context create --docker host=ssh://\<username@hostname> remote-render"
 *   You need to know what the appropriate docker image is on the rendering server. That gets plugged in to the render settings.  
     For Vistalab users this is digitalprodev/pbrt-v4-gpu-mux
 *   If you have different local & remote directories, usernames, or linux mount points, those need to get passed in to the dockerWrapper creation.  
