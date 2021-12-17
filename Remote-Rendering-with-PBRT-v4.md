@@ -12,3 +12,17 @@ By combining the use of Docker containers on Linux servers, and (the vistalab ve
 If you get the parameters right, and the server is up and listening your renders should run there.
 
 s\_demoChess is a sample script that creates many images from the ChessSet scene, and generates an illlustrative video.
+
+
+## Matlab setprefs for executing piRender
+
+To run on a particular machine using the Docker GPU version you set up a Matlab 'pref'.  The basic look is this
+
+```
+renderString = {'gpuRendering', true, ...
+                'remoteMachine', <machine name>,...
+                'renderContext', <docker context>,'remoteImage', ...
+                'digitalprodev/pbrt-v4-gpu-ampere-mux', 'remoteRoot',<homedir>, ...
+                'remoteUser', uName, 'localRoot', <for WSL>, 'whichGPU', <#>};
+setpref('docker', 'renderString', renderString);
+```
