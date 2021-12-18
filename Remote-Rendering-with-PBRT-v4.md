@@ -10,7 +10,7 @@ These notes explain how to configure your computer and Matlab environment to ren
 
 If you get the parameters right, and the server is up and listening your renders should run there.
 
-s\_demoChess is a sample script that creates many images from the ChessSet scene, and generates an illlustrative video.
+s_demoChess is a sample script that creates many images from the ChessSet scene, and generates an illlustrative video.
 
 
 ## Matlab setprefs for executing piRender
@@ -33,7 +33,7 @@ setpref('docker', 'renderString', renderString);
 You need to be able to issue the command 
 
 ```
-ssh \<username>@\<machinename> 
+ssh <username>@<machinename> 
 ```
 
 and not get asked for a password. The ssh connects to the Docker daemon on the server and for the rsync of data files.
