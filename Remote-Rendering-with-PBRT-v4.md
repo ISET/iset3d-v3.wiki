@@ -56,3 +56,10 @@ wandell % ssh-copy-id wandell@<machine-name-here>
 
 You will be asked for a password for that machine.  Ask Brian/Zheng/Dave for the machines we use.
 
+## Create the docker context
+
+This is a single docker command. The renderContext should be the same one that you set in setpref.
+
+```
+docker context create --docker host=ssh://username@machineaddress renderContext
+```
