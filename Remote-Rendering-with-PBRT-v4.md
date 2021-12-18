@@ -1,8 +1,8 @@
-By combining the use of Docker containers on Linux servers, and (the vistalab version of) pbrt-v4 running on a GPU, we can use the version of pbrt-v4 required by ISET3d-v4 remotely. This assumes that some friendly person has actually set up a rendering server for you. Once you've found that person, fed them cookies, and gotten an account on their server, here is what needs to happen:
+These notes explain how to configure your computer and Matlab environment to render using a GPU on a remote machine.  We assume that you have access to a machine with a GPU and the a Docker container that will use it to render with PBRT.
 
-*   Currently all of this is in the dockerDev branch of iset3d-v4. So you need to do a checkout of it.
-*   You need key-validated ssh access to the remote machine. (e.g. you need to be able to issue the command "ssh \<username>@\<machinename> and not get asked for a password. (In addition to connecting to the Docker daemon on the server, we use ssh credentials for the rsync of data files). \[Depending on your OS, this involves some version of ssh-keygen & ssh-copy-id\].
-*   You need to create a Docker context that points at your ssh endpoint  
+*   At present, we use the dockerDev branch of iset3d-v4. This will move into the main branch later.
+*   You need key-validated ssh access to the remote machine (see how to below). 
+*   You need to create a Docker context on your machine that points at your ssh endpoint  
     This is done by running "docker context create --docker host=ssh://\<username@hostname> remote-render"
 *   You need to know what the appropriate docker image is on the rendering server. That gets plugged in to the render settings.  For example, Vistalab users on the machine in our distinguished colleague's room has digitalprodev/pbrt-v4-gpu-ampere-mux.  This is shown in the example below
 
@@ -29,6 +29,14 @@ renderString = {'gpuRendering', true, ...
 setpref('docker', 'renderString', renderString);
 ```
 ## Setting up the ssh key
+
+You need to be able to issue the command 
+
+```
+ssh \<username>@\<machinename> 
+```
+
+and not get asked for a password. The ssh connects to the Docker daemon on the server and for the rsync of data files.
 
 Many people who connect using ssh already have the first element of this - just a key.  So you don't need to do this, but in this example we did it told ssh-keygen not to overwrite what was there.
 
