@@ -9,7 +9,7 @@ Also the difference between rendering a scene (pinhole) and an optical image (le
 
 Some computational notes might go here.  For example,
 
-[Rendering noise analysis](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/dev/scripts/renderingnoise/tls_renderingNoise.html)
+* Here is a rendering noise analysis [tls_renderingNoise.mlx](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/dev/scripts/renderingnoise/tls_renderingNoise.html)
 ***
 
 ## Radiance
