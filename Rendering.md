@@ -1,6 +1,7 @@
 
-Describe the interface to piRender better.
+Once a recipe is fully defined, we use piWrite and piRender to create the scene or optical image. 
 
+[Rendering noise analysis](https://htmlpreview.github.io/?https://github.com/ISET/iset3d/blob/dev/scripts/renderingnoise/tls_renderingNoise.html)
 ***
 
 ## Radiance
