@@ -63,3 +63,7 @@ This is a single docker command. The renderContext should be the same one that y
 ```
 docker context create --docker host=ssh://username@machineaddress renderContext
 ```
+
+## Usage Notes:
+
+You may need to copy scene components like material/texture files to the scene's directory. Otherwise ISET3d may simply put full local pathnames for them into the relevant .pbrt file, but pbrt running on the remote machine won't have them. Everything in the scene's directory is copied to the rendering server by the remote rendering code automatically.
