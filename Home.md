@@ -15,6 +15,10 @@ A goal of the whole ISET software collection, just as with PBRT, is for the code
 
 We assume that **ISET3d** will be used as a toolbox (library) after being placed on a user's Matlab path. Users should keep their projects in a separate directory, and if you use git, into a separate repository. 
 
+## Docker
+
+While ISET3d relies on pbrt for rendering, more broadly it assumes that you have docker running and uses pre-built docker images that encapsulate pbrt. For ISET3d-v3, those images are fairly simple, but for v4 they contain a number of other important libraries.
+
 ## Workflow
 
 The **ISET3d** function **piRead** reads a PBRT scene file, and parses the contents into a Matlab class we call a **recipe**.  The user can adjust the recipe properties using **recipe.set()** to specify how the scene will be rendered. This includes specifying the spatial resolution, number of rays per pixel, the multi-element optics, the material properties, and the positions of objects. Recipe data is then written out to a PBRT scene file using **piWrite**.  Finally, **piRender** calls a docker image -- currently **vistalab/pbrt-v3-spectral** -- to render the recipe. Rendering options include generating (a) the radiance or irradiance, (b) the depth map, and (c) pixel-by-pixel labels for the material or object.
