@@ -40,5 +40,6 @@ We use the prefix pi<X> for functions in this repository. The two letters refer 
 * December 2020 - We are using PBRT Version 3 as the default throughout ISET3d.  We no longer support the V2 legacy functions.   
 * April 2021 - We reorganized the representation of graphics assets (objects and transformations) into a tree.
 * October 2021 - Led by Zhenyi Liu, we are moving from PBRT V3 to PBRT V4. We have a working version of that implementation;  our current research still uses V3. 
+* December, 2021 - We are working on remote rendering support using Nvidia GPUs and PBRT V4. Currently this work in progress is in the dockerDev branch of ISET3d-v4
 
 
