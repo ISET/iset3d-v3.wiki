@@ -1,9 +1,12 @@
 These notes explain how to configure your computer and Matlab environment to render using a GPU on a remote machine.  We assume that you have access to a machine with a GPU and the a Docker container that will use it to render with PBRT.
 
-*   At present, we use the dockerDev branch of iset3d-v4. This will move into the main branch later.
+*   At present, we use the syncIntoDocker branch of iset3d-v4. This will move into the main branch later.
 *   You need key-validated ssh access to the remote machine (see how to below). 
 *   You need to create a Docker context on your machine that points at your ssh endpoint  
-    This is done by running "docker context create --docker host=ssh://\<username@hostname> remote-render"
+    This is done by running 
+
+`docker context create --docker host=ssh://\<username@hostname> remote-render`
+
 *   You need to know what the appropriate docker image is on the rendering server. That gets plugged in to the render settings.  For example, Vistalab users on the machine in our distinguished colleague's room has digitalprodev/pbrt-v4-gpu-ampere-mux.  This is shown in the example below
 
 "Help dockerWrapper" is one good place for making sure you have the right parameters.  We might shift to keeping the master in piRender.  The examples here are current as of December 17 2021.
@@ -24,8 +27,8 @@ renderString = {'gpuRendering', true, ...
                 'remoteImage',  'digitalprodev/pbrt-v4-gpu-ampere-mux', ...
                 'remoteRoot',<homedir>, ...
                 'remoteUser', uName, ...
-                'localRoot', <for WSL>, ...
-                'whichGPU', <#>};
+                'localRoot', <should only be needed for Windows/WSL>, ...
+                'whichGPU', <#>}; % omit or set to -1 for any, otherwise from 0 up
 setpref('docker', 'renderString', renderString);
 ```
 ## Setting up the ssh key
