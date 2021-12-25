@@ -75,7 +75,7 @@ To get list of running containers:
 
 To see what's up on your Nvidia GPUs:
 
-`nvidia-smai`
+`nvidia-smi`
 
 To keep track of things on a remote server:
 
