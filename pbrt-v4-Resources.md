@@ -1,0 +1,1 @@
+Here's a great page on how to migrate from v3 to v4 in general: [shadeops/pbrt\_v3-to-v4\_migration: Notes on updating pbrt-v3 exporters to pbrt-v4 (github.com)](https://github.com/shadeops/pbrt_v3-to-v4_migration)
