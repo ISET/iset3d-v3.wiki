@@ -83,11 +83,11 @@ To keep track of things on a remote server:
 `nvidia-smi -l`
 
 Once you've created a dockerWrapper object, you can use its gpuReset() method to check the status of the remote GPU:
-`% For Example:
+```% For Example:
 renderPrefs = getpref('docker','renderString', {'gpuRendering', false});
 ourDocker = dockerWrapper(renderPrefs{:});
 [status, result] = ourDocker.gpuStatus();
-`
+```
 
 ## Usage Notes:
 
