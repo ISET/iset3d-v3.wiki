@@ -82,6 +82,13 @@ To keep track of things on a remote server:
 `ssh <remote-user>:<remote-server>`
 `nvidia-smi -l`
 
+Once you've created a dockerWrapper object, you can use its gpuReset() method to check the status of the remote GPU:
+`% For Example:
+renderPrefs = getpref('docker','renderString', {'gpuRendering', false});
+ourDocker = dockerWrapper(renderPrefs{:});
+[status, result] = ourDocker.gpuStatus();
+`
+
 ## Usage Notes:
 
 You may need to copy scene components like material/texture files to the scene's directory. Otherwise ISET3d may simply put full local pathnames for them into the relevant .pbrt file, but pbrt running on the remote machine won't have them. Everything in the scene's directory is copied to the rendering server by the remote rendering code automatically.
