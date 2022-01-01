@@ -15,24 +15,9 @@ To do this, we have undertaken the following:
 
 TODO:
 
-*   _only_ use the new architecture for render(). All other docker pbrt calls can still use local pbrt-v4-cpu. So far there doesn't seem to be a good reason to move them as -cpu loads quickly, and it would mean more work. But something to think about.
-*   This means:
-    *   Setting up a remote context for docker
-    *   Exchanging keys
-    *   Using rsync to sync the local folder to the remote
-    *   Switching to the context prior to render & back after
-    *   Using rsync to pull the results back
-*   Actual container management!
-    *   Remove prior instances if needed
-    *   \[We do start new ones already\]
-    *   Potentially houseclean when ??
+*   \-- Mostly good-to-go. See the page on how to use it.
 
 ISSUES:
 
 *   Probably quite a few rough-edges
-*   pbrt-v4-gpu seems very brittle when it comes to updating any nvidia software (ouch!)
-*   Do we ever need to have more than local mounted? What are the other use cases?
-
-NOTES:
-
-*   You'll need an ssh tunnel to the docker server, something like: [How to Set Up SSH Keys on Ubuntu 20.04 | DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys-on-ubuntu-20-04)
+*   pbrt-v4-gpu in our docker image is very brittle when it comes to updating any nvidia software (ouch!)
