@@ -50,7 +50,7 @@ By default, piRender returns both a scene and its depth map.  You can plot the d
 </p>
 
 Using the 'render type' keyword, piRender can be set to return different quantities. The default is ('both') which means radiance and depth.
-Here are some other settings (check 'doc piRender' from time to time in case we update the function).
+Here are some other settings (check 'doc piRender' from time to time in case we update the function). NOTE: With v4, it is much more efficient to ask for multiple results at once, if possible, as otherwise the scene needs to be rendered again for each additional call.
 ```
 piRender(thisR,'render type','radiance')
 piRender(thisR,'render type','both')
