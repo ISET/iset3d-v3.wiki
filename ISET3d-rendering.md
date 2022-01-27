@@ -58,6 +58,8 @@ piRender(thisR,'render type','depth')
 piRender(thisR,'render type','illuminant')
 ```
 You can also specify 'render type' as 'material' that returns an image where each pixel is a label for the material type.
+
+NOTE: This is not working in v4 yet!
 ```
 material = piRender(thisR,'render type','material');
 ieNewGraphWin;
