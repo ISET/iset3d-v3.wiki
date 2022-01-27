@@ -79,7 +79,7 @@ thisR.camera = piCameraCreate('omni','lensFile',lensfile);
 thisR.set('focus distance',0.45);
 thisR.set('film diagonal',10);
 thisR.set('aperture diameter',3);
-piWrite(thisR,'create materials',true); % needs to be updated
+piWrite(thisR);
 
 oi = piRender(thisR,'render type','radiance');
 oiWindow(oi);
