@@ -65,7 +65,7 @@ The leaves of the tree always represent an object.  The objects have material an
 >> matName = thisR.get('asset','figure_3m_O','material name')
 matName =
     'uber_blue'
->> thisR.set('material', matName, 'kd value', [0 0.5 0]);
+>> thisR.set('material', matName, 'reflectance', [0 0.5 0]);
 ```
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/workflow/simpleSceneGreen.png" width="450" >
