@@ -9,7 +9,7 @@ The [lens file format](lens-description) is a json file.
 
 ## Lens and depth of field
 
-The t_piIntro_lens creates an omni camera using the dgauss.22deg.50.0mm lens. The script renders the image.  You can try adjusting a lens parameter, such as the aperture, to achieve different effects.  The images below were rendered at high resolution with three different aperture sizes.  Notice that the small pawn on the right remains in focus.  As the lens aperture increases, the depth of field narrows.
+The t_piIntro_lens creates an omni camera using the dgauss.22deg.50.0mm lens. The script renders the image.  You can try adjusting a lens parameter, such as the aperture, to achieve different effects.  The images below were rendered at high resolution with three different aperture sizes.  Notice that the small pawn on the right becomes out of focus.  As the lens aperture increases, the depth of field narrows.
 
 <p align="center">
 <img src="https://github.com/iset/iset3d/wiki/images/depthOfField.png" width="780" height="150">
