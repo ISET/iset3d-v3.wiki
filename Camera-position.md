@@ -25,7 +25,7 @@ thisR.set('from',lookAt.from + [1 0 0]);
 </p>
 
 ## Camera motion
-[t_cameraMotion](https://github.com/ISET/iset3d-v4/blob/master/tutorials/camera/t_cameramotion.m). The camera can be assigned a translation or rotation during the simulated 'exposure' opening. This script shows how to set up the camera translation and rotation parameters.
+[t_cameraMotion](https://github.com/ISET/iset3d-v4/blob/master/tutorials/camera/t_cameraMotion.m). The camera can be assigned a translation or rotation during the simulated 'exposure' opening. This script shows how to set up the camera translation and rotation parameters.
 
 The three ISETCam camera motion scenes, without the labels, that will appear in the sceneWindow are:
 <p align="center">
