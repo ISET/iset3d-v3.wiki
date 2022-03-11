@@ -98,3 +98,15 @@ dockerWrapper.reset();
 ## Usage Notes:
 
 You may need to copy scene components like material/texture files to the scene's directory. Otherwise ISET3d may simply put full local pathnames for them into the relevant .pbrt file, but pbrt running on the remote machine won't have them. Everything in the scene's directory is copied to the rendering server by the remote rendering code automatically.
+
+## Technical notes on implementation:
+
+Basically, there are three filesystems involved for remote rendering via Docker. There is the local iset3d-v4 file system, the remote machine Linux filesystem, and the filesystem inside the Docker container. The first two are what they are, and we need to code to allow for that. The way the pbrt docker images have traditionally been constructed is with a /pbrt that has the pbrt code and related utilities, and /iset that has the files needed for rendering.
+
+In the “traditional” local case, only the specific scene to be rendered was mounted into /iset/iset3d-v4/local/<scenename>.
+
+But, for performance we added the ability to leave an image’s container running and use it for multiple renders. That meant that we needed to mount the entire /local directory, and then populate specific scenes when they are required. So we figure out the local and remote scene paths and use rsync to move over any files that aren’t already there. We also delete the <scene>/renderings folder on the server to get rid of any cruft from previous runs.
+
+After the render, we only pull back the <scene>/renderings directory, to save time. The un-written rule means that all outputs need to be in the renderings sub-folder. Typically this is a .exr file, although there could be others.
+
+In another bit of sleight of hand, we use a local version of pbrt on the CPU for further processing (typically imgtool –exr2bin or similar), as that saves us round-tripping to the server, and those conversions only need the CPU anyway. 
